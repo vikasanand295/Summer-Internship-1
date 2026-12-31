@@ -20,19 +20,7 @@ my learning journey and strengthen my understanding of AI/ML.
 - Total Days: 20
 - Domain: Artificial Intelligence & Machine Learning
 - Primary Language: Python
-
-## Learning Progress
-
-![Progress](https://img.shields.io/badge/Progress-1%2F20-2ea44f)
-
-| Week | Day | Topic | Status |
-|------|-----|-------|--------|
-| 01 | [Day 01](./Week-01/Day-01) | NumPy, Pandas & Data Exploration | Completed |
-| 01 | Day 02 | Linear Algebra & Gradient Descent | Pending |
-| 01 | Day 03 | Loan Default Prediction | Pending |
-| 01 | Day 04 | Linear & Logistic Regression | Pending |
-| 01 | Day 05 | Model Evaluation | Pending |
-
+- 
 ## Technologies
 
 - Python
