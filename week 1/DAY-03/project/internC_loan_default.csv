@@ -1,0 +1,1681 @@
+LN70307,date_of_birth,age,gender,marital_status,employment_type,monthly_income,credit_score,loan_amount_requested,loan_amount_approved,loan_tenure_months,existing_loans_count,residence_type,city_tier,emi_bounce_count,recovery_agent_assigned,account_status,defaulted
+LN71064,18/11/1977,48,Female,Divorced,Salaried,27798,733,185478,125288,48,0,Family Owned,2,1,No,Active,0
+LN70181,22/08/2000,25,Male,Married,Self-Employed,33618,702,953471,650510,12,1,Rented,1,8,Yes,NPA,1
+LN70399,30016,43,Female,Married,Salaried,59384,694,199318,124370,36,0,Owned,2,1,No,Closed,0
+LN70732,13/06/1967,58,Female,Married,,41286,900,428305,317553,120,1,Rented,1,0,No,Closed,0
+LN70397,16/04/1996,29,Female,Widowed,,71489,774,725795,609105,24,1,Owned,1,1,No,Active,0
+LN71257,23842,63,Female,Single,Contract,47116,760,165666,113449,48,1,Family Owned,2,0,No,Closed,0
+LN71521,29/06/1975,50,Female,Divorced,Salaried,18640,656,142296,105580,48,4,Company Provided,2,1,No,Closed,0
+LN71075,37013,24,Male,Married,,55742,667,365000,332966,36,1,Rented,2,1,No,Closed,0
+LN71466,26218,54,Female,Widowed,Contract,47685,683,167961,154203,48,1,Owned,3,0,No,Closed,0
+LN73894,25057,57,Male,Single,Contract,13849,0,156673,144552,36,1,Owned,2,4,No,Restructured,1
+LN79265,31/08/1995,30,Male,Widowed,Salaried,42750,0,168534,158231,120,0,Company Provided,2,0,No,Active,0
+LN70307,13/10/1974,51,Female,Widowed,Salaried,22047,709,25000,24675,24,1,Family Owned,1,1,No,Active,0
+LN71064,26/03/1993,32,Male,Divorced,Salaried,65305,539,55745,35222,120,0,Owned,3,1,No,Active,0
+LN70181,23929,60,Male,Married,Self-Employed,40169,560,703716,674958,12,2,rented ,2,6,Yes,Restructured,1
+LN70399,25/03/1967,58,Male,Single,Self-Employed,34539,769,115563,85494,84,0,Rented,1,1,No,Active,0
+LN70732,30/12/1979,46,Female,Married,Salaried,34845,690,71559,46006,120,0,Owned,2,1,No,Closed,0
+LN70397,33489,34,Female,Single,Salaried,25923,734,305150,188781,36,1,Company Provided,2,0,No,Closed,0
+LN71257,18/06/2002,23,Female,Married,Salaried,91484,0,431001,302733,24,0, Owned,1,3,Yes,NPA,1
+LN71521,29/12/1994,31,Female,Divorced,,92586,730,423826,334929,24,0,Owned,2,1,No,Closed,0
+LN71075,33149,35,Female,Widowed,Contract,16129,782,891711,763577,24,0,Family Owned,2,6,Yes,Restructured,1
+LN71466,23685,61,Male,Widowed,,56785,760,538966,336580,12,3,Rented,2,3,Yes,Written Off,1
+LN70551,30013,43,Male,Widowed,Salaried,29989,723,58692,49271,84,1,Company Provided,1,1,No,Closed,0
+LN70677,13/12/1977,48,Male,Widowed,,30675,806,233430,208134,84,1,Company Provided,3,1,No,Active,0
+LN70195,29/03/1996,29,Male,Divorced,Salaried,18759,765,117896,86027,60,0,Owned,1,1,No,Closed,0
+LN70408,24446,59,Male,Single,,43765,591,265515,235521,48,3,owned,1,0,No,Closed,0
+LN70446,36770,25,Female,Divorced,Salaried,77598,806,240785,237994,84,1,Company Provided,2,0,No,Closed,0
+LN70265,26698,52,Male,Widowed,Self-Employed,34922,740,887688,677403,12,3,Rented,2,1,No,Closed,0
+LN70429,27156,46,Female,Single,Salaried,65896,767,205176,147949,24,2,Family Owned,3,0,No,Active,0
+LN71027,24018,60,Female,Single,Contract,164832,697,734499,627199,24,2, Owned,1,1,No,Closed,0
+LN70637,32938,35,Male,Married,Contract,26012,0,170506,167533,48,0,Rented,2,0,No,Closed,0
+LN70674,25783,55,Female,Single,Salaried,33296,734,679492,498202,84,1,Owned,2,0,No,Active,0
+LN70350,15/05/1994,31,Male,Divorced,,35375,690,148881,113343,60,0,Rented,1,1,No,Closed,0
+LN71479,27211,51,Female,Married,,14300,0,196012,148282,48,0,Owned,2,0,No,Closed,0
+LN70439,18/08/1977,48,Male,Married,Salaried,34548,641,88295,82330,120,0,Company Provided,2,0,No,Closed,0
+LN70955,28/07/1990,35,Male,Married,Salaried,45898,743,121116,113985,24,0,Rented,2,0,No,Active,0
+LN70632,28163,48,Female,Single,Self-Employed,138051,0,183061,180585,84,0,Company Provided,2,1,No,Closed,0
+LN71315,23/08/1963,62,Female,Single,Salaried,43925,753,454782,415690,24,0,Family Owned,2,1,No,Active,0
+LN71483,29800,44,Male,Married,Salaried,74738,516,237092,169316,12,1,Rented,1,1,No,Active,0
+LN71450,25539,56,Female,Single,,73887,564,149005,91074,120,0, Owned,1,0,No,Closed,0
+LN71000,23/04/1996,29,Male,Married,Contract,94341,0,520194,487862,120,1,RENTED,1,1,No,Closed,0
+LN71598,20/05/1972,53,Male,Widowed,Salaried,45662,785,629670,516861,120,0,Company Provided,1,3,Yes,Written Off,1
+LN71077,21/11/1960,65,Female,Widowed,Salaried,82097,806,85230,57991,84,0,Company Provided,3,1,No,Closed,0
+LN71005,25547,56,Male,Divorced,Self-Employed,103059,709,299705,201123,12,1,RENTED,2,1,No,Active,0
+LN71335,34096,32,Female,Single,Contract,81501,720,348939,338378,120,0,Family Owned,1,1,No,Active,0
+LN71220,33180,35,Male,Divorced,Self-Employed,42060,744,154253,133117,84,0,owned,3,0,No,Active,0
+LN70970,27701,50,Female,Widowed,Salaried,71904,832,249308,164630,36,0,Company Provided,2,0,No,Closed,0
+LN70064,31656,39,Male,Married,Salaried,62936,687,462310,353945,24,1,owned,3,1,No,Active,0
+LN70372,30/12/1995,30,Male,Widowed,,114906,0,254350,219588,36,0,Family Owned,1,1,No,Active,0
+LN71290,32845,36,Female,Divorced,Contract,28603,648,274693,188723,36,2,Owned,1,0,No,Active,0
+LN70790,19/11/1972,53,Male,Divorced,Self-Employed,15155,680,216491,152185,48,1,Owned,2,0,No,Closed,0
+LN71243,31/10/1972,53,Female,Single,Self-Employed,45489,621,50829,32389,36,0,Owned,2,1,No,Active,0
+LN70108,24/03/2002,23,Female,Single,,31458,740,755951,671506,84,0, Owned,2,0,No,Active,0
+LN70894,32848,36,Male,Divorced,Salaried,35082,702,832515,760205,120,0,Owned,2,1,No,Active,0
+LN95052,28/07/1990,35,Female,Married,Self-Employed,80821,831,1482606,1072634,24,0,Owned,3,6,Yes,Written Off,1
+LN70282,28316,48,Male,Widowed,,110365,762,68264,60946,84,1,Company Provided,1,1,No,Active,0
+LN70238,26/12/1976,49,Male,Divorced,Contract,117889,684,404414,255291,84,1,Family Owned,2,1,No,Active,0
+LN70654,25/03/1961,64,Female,Single,,63054,822,200288,186774,120,1,Family Owned,1,0,No,Active,0
+LN71181,35800,27,Male,Married,,98587,664,646335,599572,84,0,Company Provided,1,0,No,Closed,0
+LN70794,16/07/1973,52,Female,Married,Contract,45600,751,89714,79935,48,0,Company Provided,2,8,Yes,NPA,1
+LN70639,26/03/1961,64,Male,Widowed,Salaried,24680,900,198341,163392,48,0,Rented,2,0,No,Closed,0
+LN70141,14/07/1985,40,Female,Widowed,Self-Employed,40796,831,28246,26681,84,2,Company Provided,1,0,No,Closed,0
+LN70412,22/08/1987,38,Female,Single,,38896,822,402843,356228,120,0,Family Owned,2,1,No,Active,0
+LN71088,14/01/1986,39,Female,Widowed,Salaried,69090,0,216099,196464,48,0,Family Owned,3,1,No,Closed,0
+LN70261,18/10/1983,42,Female,Single,Salaried,156287,667,35088,23867,48,1,Family Owned,1,0,No,Active,0
+LN71106,18/07/1965,60,Female,Single,Salaried,45578,710,276280,190154,120,0,Family Owned,2,1,No,Active,0
+LN71462,24/11/1992,33,Male,Single,Salaried,54244,0,240892,144881,36,1,Company Provided,1,0,No,Active,0
+LN71398,30/03/1991,34,Female,Married,Salaried,18277,762,985483,802059,24,1,Rented,3,3,Yes,Written Off,1
+LN71124,23/11/1986,39,Male,Married,Salaried,68972,751,337716,337146,24,0,Family Owned,1,1,No,Active,0
+LN70169,16/08/1991,34,Male,Single,,21227,832,231048,167371,36,2,Family Owned,1,1,No,Closed,0
+LN70292,23/06/1964,61,Female,Single,Contract,45071,757,41778,30182,12,1,Rented,2,0,No,Closed,0
+LN70512,26/04/1969,56,Female,Divorced,,46839,713,238920,196568,12,1,Company Provided,1,8,Yes,Written Off,1
+LN71125,26308,53,Male,Widowed,,49787,811,108271,75246,36,2, Owned,2,1,No,Closed,0
+LN70409,23652,61,Female,Single,Self-Employed,17791,651,323445,231742,120,1,Family Owned,1,1,No,Closed,0
+LN70060,28067,49,Female,Widowed,,33278,0,281198,270472,84,3,Family owned,1,0,No,Closed,0
+LN71546,26/05/2001,24,Male,Widowed,,0,684,135484,121724,12,2,Company Provided,2,0,No,Closed,0
+LN71010,23598,61,Female,Widowed,,171969,778,234943,220035,84,1,Company Provided,1,0,No,Closed,0
+LN70058,22343,64,Female,Married,,26929,747,77153,61738,36,3,Rented,1,0,No,Active,0
+LN95034,31/08/1986,39,Female,Divorced,,28949,536,235977,196928,24,1,Owned,2,0,No,Active,0
+LN70786,18/12/1984,41,Female,Divorced,,19222,900,108851,76016,60,2,Company Provided,2,2,Yes,Restructured,1
+LN70618,20/12/1965,60,Male,Widowed,Self-Employed,65870,900,352014,240022,48,0,Rented,1,0,No,Active,0
+LN70421,20/06/1984,41,Male,Widowed,Self-Employed,20270,0,1859995,1786482,84,0,Family Owned,1,0,No,Closed,0
+LN70616,25/06/1981,44,Male,Single,,44119,0,609406,410372,12,1,Rented,2,6,Yes,Written Off,1
+LN70521,16/10/1966,59,Male,Married,Salaried,30128,585,684172,441516,120,2,Company Provided,2,0,No,Active,0
+LN70969,26849,52,Female,Married,,54384,824,875485,757492,120,1,Family Owned,2,0,No,Active,0
+LN70919,24114,59,Female,Widowed,Salaried,23586,670,947709,744796,12,1,Family owned,3,3,Yes,Restructured,1
+LN71451,17/10/1969,56,Female,Widowed,Salaried,33113,564,144658,102541,48,1,Company Provided,1,0,No,Active,0
+LN70431,29502,45,Female,Widowed,Contract,29428,650,421481,415977,60,0,Owned,2,0,No,Active,0
+LN95048,30/03/1975,50,Male,Single,Salaried,17834,719,221496,171686,120,1,Company Provided,3,1,No,Active,0
+LN70414,36927,24,Female,Widowed,Salaried,58521,791,112702,99418,48,0,Rented,3,1,No,Active,0
+LN71059,30/08/1964,61,Female,Widowed,,32065,656,384866,370701,24,0,RENTED,1,0,No,Closed,0
+LN70956,24/04/1988,37,Male,Divorced,Salaried,35912,727,82451,68914,12,2,Owned,2,1,No,Active,0
+LN71043,30103,43,Male,Married,Salaried,37120,722,455205,442771,120,1, Owned,2,0,No,Active,0
+LN70401,14/05/1977,48,Female,Divorced,Salaried,197887,629,45706,33969,120,2,Family Owned,2,1,No,Closed,0
+LN70015,37257,23,Female,Divorced,Salaried,122265,791,267688,233735,36,0,owned,2,1,No,Active,0
+LN70157,35586,28,Female,Divorced,Contract,59142,801,173868,105929,48,1,Family Owned,2,0,No,Active,0
+LN70882,18/07/1977,48,Male,Single,,206908,667,308567,201669,48,1, Owned,2,0,No,Active,0
+LN70623,30/05/1995,30,Male,Divorced,Contract,38191,746,245166,154961,36,0,Family Owned,2,0,No,Closed,0
+LN71029,27247,51,Female,Widowed,Salaried,76576,702,695546,454331,36,1,Owned,2,1,No,Active,0
+LN70966,33482,34,Female,Widowed,Salaried,15932,0,876265,860040,60,3,Company Provided,2,3,Yes,NPA,1
+LN70523,24084,60,Male,Married,Salaried,137415,652,201304,127966,84,0,Family Owned,1,0,No,Active,0
+LN70117,15/03/1966,59,Female,Married,Salaried,38671,0,165243,101258,48,3,Company Provided,1,0,No,Closed,0
+LN70455,26/08/1988,37,Male,Married,Salaried,30737,619,254477,221536,120,1,Owned,2,1,No,Active,0
+LN70012,18/06/1980,45,Female,Married,Self-Employed,45182,704,141873,91652,12,0,Rented,3,1,No,Active,0
+LN95039,27/01/1995,30,Male,Married,Salaried,159437,655,54071,46458,84,0,Rented,1,1,No,Active,0
+LN70878,23/12/1992,33,Female,Single,Contract,10835,651,111110,86958,48,0,Owned,1,1,No,Closed,0
+LN71232,25/05/1963,62,Female,Married,,115201,708,104234,89072,24,2,Company Provided,1,0,No,Closed,0
+LN71155,26/05/1965,60,Male,Widowed,,141223,636,129330,119896,60,2,Company Provided,2,0,No,Closed,0
+LN70110,13/07/1972,53,Male,Single,Salaried,29763,531,537159,440513,36,0,Owned,1,1,No,Closed,0
+LN71200,28/01/1976,49,Male,Married,Salaried,36937,666,98541,84631,24,1,rented ,2,1,No,Closed,0
+LN70985,27/10/1987,38,Female,Single,,75335,631,133407,111905,120,1,Family Owned,3,0,No,Active,0
+LN70937,34400,31,Female,Single,Salaried,24310,783,272306,195249,36,1,Rented,1,1,No,Closed,0
+LN71235,27882,49,Male,Widowed,Salaried,14725,717,150797,129957,60,0,Owned,2,0,No,Active,0
+LN70051,23/07/1970,55,Female,Widowed,Contract,90538,780,141250,125588,120,2,Company Provided,1,0,No,Closed,0
+LN70675,27365,51,Male,Widowed,,105535,0,207804,159624,60,0,Family Owned,3,1,No,Active,0
+LN70574,35619,28,Female,Married,Salaried,22247,895,33149,29397,12,2,Rented,1,1,No,Closed,0
+LN70166,15/01/1985,40,Male,Widowed,,127723,728,835372,752194,12,1, Owned,2,1,No,Closed,0
+LN71395,34070,32,Female,Divorced,Salaried,38738,751,104899,64545,36,1,owned,2,0,No,Active,0
+LN70603,36349,26,Male,Single,,51675,816,179806,145920,60,2,Family Owned,2,1,No,Active,0
+LN70968,29567,45,Female,Married,Salaried,13247,678,105122,71296,24,1,Rented,2,1,No,Active,0
+LN71047,26911,52,Male,Married,Salaried,42962,796,417360,371628,12,1,Owned,1,6,Yes,NPA,1
+LN95022,20/03/1971,54,Male,Single,Salaried,61150,853,296107,261939,24,1,Rented,2,0,No,Closed,0
+LN95045,31199,40,Female,Married,,15076,860,681405,488896,84,1,Rented,2,1,No,Closed,0
+LN70267,23014,62,Female,Divorced,Self-Employed,24095,641,88040,69788,24,2,Owned,3,1,No,Closed,0
+LN70651,21/04/1970,55,Female,Divorced,,117816,813,128987,91665,84,2,Owned,2,1,No,Active,0
+LN70274,13/09/1979,46,Male,Divorced,Contract,52719,0,169383,105065,60,0,Company Provided,2,1,No,Closed,0
+LN70319,23/01/1988,37,Male,Married,,244342,756,305783,284753,24,0,Family Owned,2,1,No,Closed,0
+LN70580,15/07/1997,28,Male,Married,Salaried,79853,764,239302,231914,36,2,Family Owned,2,8,Yes,NPA,1
+LN71560,26/04/1965,60,Male,Married,,31660,880,225554,214023,36,1,Owned,2,0,No,Closed,0
+LN71198,30231,43,Female,Married,Self-Employed,25413,717,480170,418895,24,2,Rented,2,1,No,Closed,0
+LN70049,22/01/1992,33,Male,Married,Salaried,83485,0,91797,79293,60,0,Owned,1,1,No,Closed,0
+LN71482,30/01/1965,60,Male,Married,Salaried,105737,622,94036,90898,24,0,Owned,1,1,No,Closed,0
+LN71197,27368,51,Male,Divorced,Self-Employed,29038,772,320424,196469,60,1,Rented,1,1,No,Closed,0
+LN70224,22/07/1984,41,Male,Single,,14593,648,108141,78462,12,0,Rented,3,2,No,NPA,1
+LN70022,30/04/1991,34,Female,Widowed,,41346,550,456547,402163,84,0,Company Provided,1,8,Yes,Restructured,1
+LN70299,26671,52,Male,Divorced,Salaried,40720,0,90809,86020,120,0,Company Provided,1,1,No,Closed,0
+LN70987,36711,25,Female,Widowed,Self-Employed,80379,0,87802,63891,48,0,Rented,2,1,No,Closed,0
+LN70889,26364,53,Male,Divorced,Salaried,47450,0,218655,204661,24,2,Owned,2,0,No,Closed,0
+LN70230,24115,59,Male,Married,Salaried,10424,0,250365,188109,12,0,Company Provided,3,8,No,Written Off,1
+LN71314,29472,45,Male,Widowed,Salaried,28421,767,971372,888087,84,0,Family Owned,1,1,No,Active,0
+LN71508,23/03/1984,41,Male,Widowed,,19099,595,174711,159144,60,0,Owned,2,0,No,Closed,0
+LN71474,26/01/1997,28,Female,Divorced,Salaried,26136,641,300478,204075,84,1,Family Owned,3,0,No,Closed,0
+LN70243,37167,24,Male,Divorced,Salaried,18008,817,135296,81938,84,0,Rented,3,0,No,Closed,0
+LN71564,26301,53,Female,Widowed,Self-Employed,21127,750,248266,201156,120,1,Company Provided,2,1,No,Closed,0
+LN71084,23/06/1993,32,Male,Single,Self-Employed,32617,618,125734,92979,120,0,Rented,2,1,No,Closed,0
+LN71231,34589,31,Female,Divorced,Salaried,81763,827,522093,318822,60,0,rented ,2,0,No,Active,0
+LN70726,32001,38,Male,Married,Salaried,8548,769,83414,61422,48,0,Company Provided,3,0,No,Active,0
+LN70984,19/10/1978,47,Male,Widowed,Salaried,54799,0,122332,112572,120,0,Owned,2,1,No,Active,0
+LN70379,30/07/1981,44,Male,Married,,133655,769,353640,320698,48,0,Owned,2,1,No,Closed,0
+LN70640,36019,27,Male,Widowed,,42508,694,133001,130681,48,1,Owned,3,0,No,Closed,0
+LN95046,25/01/1976,49,Male,Single,Self-Employed,39927,556,292850,229804,120,1,Rented,2,8,No,NPA,1
+LN71580,35044,30,Male,Widowed,Salaried,8000,728,991320,622623,120,0,Rented,1,0,No,Closed,0
+LN71221,25210,56,Female,Married,Salaried,12300,635,374752,329649,24,3,Family Owned,2,7,Yes,NPA,1
+LN70075,24/07/1993,32,Male,Single,Salaried,31558,702,57718,47908,84,0,Family owned,1,3,Yes,NPA,1
+LN70126,36618,25,Male,Widowed,,124904,662,385420,335865,36,0,Rented,2,1,No,Active,0
+LN70705,33306,34,Male,Married,Salaried,33414,818,373088,281553,60,2,Owned,1,1,No,Closed,0
+LN71468,21/11/1985,40,Female,Single,Salaried,32362,687,46296,43834,60,1,Family Owned,3,0,No,Active,0
+LN70719,23/07/1962,63,Male,Widowed,Salaried,117013,725,120457,76230,120,0,Owned,2,1,No,Closed,0
+LN70085,20/09/1963,62,Female,Divorced,,42987,789,224037,138078,120,1,Owned,2,0,No,Closed,0
+LN71388,20/09/1965,60,Female,Married,Salaried,76818,684,58463,36976,84,3,Company Provided,2,8,Yes,NPA,1
+LN70655,27942,49,Female,Divorced,,56576,603,270369,171168,48,0,Family Owned,2,0,No,Active,0
+LN71305,32664,36,Male,Married,Salaried,28512,803,156950,141477,60,1,Rented,2,1,No,Active,0
+LN70826,23/10/1999,19,Male,Divorced,Contract,101505,847,218986,151448,12,2, Owned,2,0,No,Closed,0
+LN70778,23134,62,Female,Married,,68065,665,548717,362513,48,0,rented ,2,5,No,Restructured,1
+LN70415,22/05/1964,61,Female,Widowed,Self-Employed,78778,672,195828,156531,84,2,Company Provided,2,0,No,Closed,0
+LN71302,28/09/1962,63,Female,Divorced,,52641,696,543101,435589,60,0,Company Provided,1,0,No,Closed,0
+LN71149,32605,36,Male,Single,Self-Employed,63789,747,113785,106361,60,0,Family Owned,1,1,No,Active,0
+LN95007,18/01/1998,27,Male,Divorced,Self-Employed,46323,767,117488,110352,36,3,Owned,3,1,No,Active,0
+LN70353,26/05/1975,50,Female,Married,Salaried,42407,721,151884,140189,84,1,Family Owned,1,0,No,Active,0
+LN70145,21/02/1965,60,Female,Divorced,Salaried,33021,579,697880,431311,120,2,Owned,1,0,No,Active,0
+LN70103,15/08/1994,31,Male,Married,Salaried,39170,0,1106057,1081801,84,0,Family Owned,2,1,No,Active,0
+LN70824,18/11/1983,42,Female,Divorced,,74712,721,560972,374153,12,1,Rented,1,1,No,Active,0
+LN70908,23751,60,Male,Single,Contract,45311,608,182288,148106,12,2, Owned,1,4,Yes,NPA,1
+LN71530,21/09/1971,54,Female,Widowed,,45798,840,1355036,1330066,48,0,Family owned,2,0,No,Active,0
+LN70074,22962,63,Male,Widowed,,111375,676,125458,104432,12,1,Company Provided,2,0,No,Active,0
+LN70740,28187,48,Male,Widowed,,95027,526,424553,329232,120,0,Owned,1,1,No,Closed,0
+LN71435,28592,47,Male,Widowed,Salaried,49776,618,745480,665171,60,0,owned,3,1,No,Active,0
+LN71273,28/03/1988,37,Male,Divorced,Salaried,46423,749,203549,157007,120,0,Rented,2,0,No,Closed,0
+LN71240,19/06/1969,56,Female,Divorced,Contract,22001,662,320856,209501,84,0,Family Owned,1,1,No,Closed,0
+LN70302,37169,24,Female,Married,Self-Employed,29897,0,350801,310556,36,0,Rented,2,1,No,Active,0
+LN70901,26156,54,Male,Divorced,,63983,859,86120,78791,120,0,Family Owned,1,0,No,Active,0
+LN70131,14/07/1961,64,Female,Married,,57001,627,514784,370707,12,2,RENTED,1,5,Yes,NPA,1
+LN70120,37566,23,Male,Single,,105593,811,79174,58658,48,1,Owned,3,0,No,Active,0
+LN71442,27/07/1972,53,Male,Married,Salaried,15600000,667,137315,112618,120,0,Rented,2,1,No,Closed,0
+LN70081,20/05/1962,63,Female,Single,Contract,29356,710,267797,253829,24,0,Owned,1,1,No,Active,0
+LN70939,24056,60,Male,Divorced,,167875,695,325868,257198,48,1,Rented,1,1,No,Closed,0
+LN71130,34800,30,Male,Single,Salaried,29923,680,393664,323879,24,1,Family Owned,2,3,Yes,NPA,1
+LN71113,33792,33,Male,Married,,50436,745,250112,169068,60,0,Company Provided,1,7,No,Restructured,1
+LN70188,20/10/1975,50,Female,Married,Contract,158955,0,315854,270827,84,2,Rented,2,0,No,Active,0
+LN70040,19/07/1994,31,Male,Single,Salaried,25005,0,596635,517303,36,1,Rented,2,0,No,Active,0
+LN71428,32053,38,Female,Widowed,Salaried,21350,900,186735,128597,120,0,Owned,2,0,No,Active,0
+LN71065,30843,41,Female,Divorced,Self-Employed,73006,760,298755,263130,12,5,rented ,2,6,Yes,Written Off,1
+LN71333,31237,40,Male,Widowed,,57120,658,81805,62029,120,0,Company Provided,3,0,No,Closed,0
+LN70700,29/03/1965,60,Male,Single,Salaried,47546,655,363717,336741,12,2,Company Provided,1,6,No,Restructured,1
+LN70942,28831,47,Male,Divorced,Salaried,38157,751,94483,93201,60,3,Family Owned,1,0,No,Active,0
+LN70847,27432,50,Female,Widowed,Salaried,44956,0,103109,103011,84,0,Owned,2,0,No,Active,0
+LN71237,29074,46,Male,Widowed,Salaried,21074,648,119442,116061,24,1,Company Provided,2,1,No,Closed,0
+LN95065,27/02/1974,57,Male,Widowed,,29868,725,184401,181238,120,1,Company Provided,1,0,No,Active,0
+LN71492,26583,53,Female,Married,,72697,0,396562,378235,48,0,rented ,2,0,No,Closed,0
+LN71024,17/02/1986,39,Female,Divorced,,40551,738,114111,90338,120,1,Family Owned,2,0,No,Closed,0
+LN70615,25/01/1989,36,Male,Widowed,,114154,678,53526,40134,120,0,Family Owned,2,0,No,Closed,0
+LN71242,25/01/1990,35,Female,Married,,79269,650,128079,97871,84,1,Family Owned,2,0,No,Active,0
+LN70368,29475,45,Female,Widowed,Contract,12185,625,111107,110742,48,0,Owned,3,0,No,Active,0
+LN70122,27/07/1984,41,Female,Divorced,Self-Employed,9422,737,429933,422676,24,1,Company Provided,2,0,No,Active,0
+LN71046,25874,55,Male,Widowed,,52127,685,83886,53859,12,1,Family Owned,3,0,No,Active,0
+LN70135,24722,58,Male,Married,Salaried,20395,731,135149,121497,12,1,Company Provided,2,1,No,Active,0
+LN70159,29/04/1991,34,Female,Widowed,,49559,758,433745,292007,24,1,Company Provided,3,1,No,Closed,0
+LN70993,30411,42,Male,Divorced,,65366,722,35055,26256,120,0,Owned,1,1,No,Active,0
+LN70175,13/02/1973,52,Male,Divorced,Contract,55816,609,169274,107119,48,0,Family owned,1,0,No,Closed,0
+LN70995,27/12/1973,52,Male,Widowed,Salaried,114142,695,276797,172158,24,0,Rented,1,1,No,Active,0
+LN71116,23/10/1986,39,Female,Widowed,Contract,54750,526,398722,359212,12,1,Family Owned,2,3,Yes,Restructured,1
+LN70814,21/01/1963,62,Male,Married,Salaried,72604,0,247385,230919,84,0,Family Owned,2,1,No,Closed,0
+LN71568,35557,28,Female,Single,Salaried,17200,664,108909,106008,36,2,Owned,2,0,No,Active,0
+LN70333,34458,31,Male,Divorced,,48925,616,175485,143625,36,2,rented ,1,8,Yes,Written Off,1
+LN71510,31/08/2000,25,Female,Widowed,Salaried,136899,0,121679,116849,120,0,Owned,3,0,No,Closed,0
+LN71548,35038,30,Male,Married,,76985,735,94068,72360,36,0,Rented,2,1,No,Closed,0
+LN71437,33575,34,Male,Single,,187358,0,373687,292174,12,0,Family Owned,3,1,No,Active,0
+LN70471,27/10/1961,64,Male,Divorced,Self-Employed,24820,701,480245,335342,60,0,Company Provided,3,0,No,Closed,0
+LN71525,15/09/2002,23,Female,Widowed,,65561,683,120554,110333,48,2,Company Provided,2,0,No,Active,0
+LN95000,24390,59,Male,Single,Salaried,54726,692,226200,168726,84,0,RENTED,1,0,No,Closed,0
+LN70757,17/02/1968,57,Female,Single,Contract,95008,0,164055,120412,48,2,owned,3,1,No,Active,0
+LN71292,23474,61,Male,Widowed,Salaried,78155,900,972944,859178,84,0,Family Owned,2,4,No,Restructured,1
+LN70573,19/01/1998,27,Female,Divorced,Salaried,38583,689,181981,135138,60,0,Company Provided,2,0,No,Active,0
+LN71513,31/12/1964,61,Female,Married,,55485,833,145859,105228,12,1,Owned,2,1,No,Closed,0
+LN70549,24990,57,Female,Single,Self-Employed,53639,691,512339,482391,84,1,Company Provided,1,1,No,Active,0
+LN70472,26091,54,Female,Single,Salaried,108520,595,291277,255532,36,1,Owned,1,7,Yes,NPA,1
+LN70807,17/11/1973,52,Female,Widowed,,32350,839,214364,144709,84,0,Rented,1,0,No,Active,0
+LN71454,13/10/2001,24,Female,Divorced,Salaried,90959,837,352735,352668,60,1,Company Provided,2,1,No,Closed,0
+LN71150,30448,42,Male,Divorced,Salaried,8400000,0,372615,242069,84,0,Family Owned,1,0,No,Closed,0
+LN70264,17/01/1997,28,Female,Single,,47391,657,625310,470217,48,1,RENTED,1,3,Yes,Restructured,1
+LN71312,22/07/1991,34,Male,Widowed,Salaried,56211,759,780645,764186,60,0,Family Owned,2,0,No,Active,0
+LN70026,24/01/1961,64,Male,Divorced,Contract,53736,600,1931710,1885538,60,2,Owned,1,1,No,Closed,0
+LN70718,24415,59,Female,Divorced,Salaried,81900,623,313827,274119,12,2,Family Owned,2,1,No,Active,0
+LN71218,14/12/1982,43,Male,Single,Salaried,22589,686,201183,178495,120,0,Owned,2,1,No,Active,0
+LN71527,34152,32,Male,Widowed,Self-Employed,33981,690,213109,133820,48,0,Family Owned,3,1,No,Active,0
+LN70725,28683,47,Female,Widowed,,24245,760,210873,143374,120,0,Rented,2,1,No,Closed,0
+LN70557,24/08/1987,38,Male,Divorced,,55002,689,392003,252735,48,0,Company Provided,3,1,No,Closed,0
+LN71199,30/10/1988,31,Female,Single,Salaried,67982,649,84819,81352,48,0,Owned,1,1,No,Closed,0
+LN70162,24/09/1977,48,Female,Divorced,,28733,0,153424,127337,120,1,Family owned,3,1,No,Closed,0
+LN70193,30052,43,Female,Widowed,Contract,80761,712,253541,159135,48,0,Rented,3,1,No,Active,0
+LN70382,25113,57,Female,Widowed,,67466,731,112002,80093,36,2,rented ,2,0,No,Closed,0
+LN71011,29165,46,Female,Single,Salaried,28341,680,338462,256323,120,0,Family owned,2,1,No,Active,0
+LN70687,36043,27,Male,Married,Salaried,10655,529,122370,75591,84,0,Company Provided,2,1,No,Active,0
+LN70525,35219,29,Female,Married,Salaried,82583,721,394657,375748,60,0,Company Provided,2,1,No,Closed,0
+LN70899,32152,37,Female,Single,Contract,50815,740,841544,806141,12,1,Company Provided,2,0,No,Active,0
+LN71422,34552,31,Male,Widowed,Salaried,40377,761,96679,95306,120,0,Company Provided,3,1,No,Active,0
+LN71167,22556,64,Male,Divorced,Self-Employed,77127,772,339028,285186,60,0,Family Owned,3,1,No,Active,0
+LN70428,26/12/1999,26,Female,Widowed,Salaried,95779,678,324696,310398,36,0,Company Provided,3,1,No,Closed,0
+LN95078,29716,44,Female,Widowed,Self-Employed,36535,789,372672,239257,36,0,RENTED,3,1,No,Active,0
+LN70680,18/07/1980,45,Male,Divorced,,105005,728,132139,123633,120,1,Family Owned,2,1,No,Closed,0
+LN70779,26/07/2001,24,Male,Married,Salaried,28633,600,268285,265117,60,1,rented ,1,1,No,Active,0
+LN71590,18/02/1998,39,Male,Single,Salaried,37384,781,136465,121613,24,1,Owned,1,0,No,Active,0
+LN71210,14/10/2000,25,Male,Married,Self-Employed,53255,668,517204,380492,84,1,Owned,2,1,No,Closed,0
+LN95071,26/04/1965,60,Male,Married,,31660,880,225554,214023,36,1,Owned,2,0,No,Closed,0
+LN70037,31174,40,Male,Divorced,Self-Employed,69187,741,251911,173200,120,1,Rented,1,1,No,Closed,0
+LN71015,30/08/1961,64,Female,Widowed,,92392,545,193461,149424,48,2,Company Provided,1,1,No,Active,0
+LN70556,26/05/1960,65,Female,Widowed,Salaried,112131,686,237861,197841,60,0,Owned,2,1,No,Active,0
+LN71248,37349,23,Male,Married,Salaried,122168,0,107864,70707,24,0,Owned,2,1,No,Active,0
+LN70463,15/06/1963,62,Female,Married,Contract,14155,0,175760,110462,48,1,Owned,1,0,No,Active,0
+LN70129,24/03/1999,26,Male,Widowed,,44897,758,472292,363897,84,1,Owned,1,0,No,Closed,0
+LN70258,20/08/2000,25,Male,Divorced,Contract,0,829,359860,286219,24,0,Owned,1,2,Yes,NPA,1
+LN95006,22402,64,Male,Divorced,,72551,715,159706,153077,60,1,Family Owned,3,0,No,Active,0
+LN70061,15/05/1963,62,Male,Married,Self-Employed,16551,766,445643,360145,48,0,Owned,3,0,No,Active,0
+LN70078,14/02/1992,33,Female,Married,,36718,0,422176,256917,36,0,Company Provided,3,1,No,Closed,0
+LN70622,16/11/1976,49,Female,Divorced,Salaried,139155,593,130073,83205,48,0,Company Provided,3,1,No,Active,0
+LN70755,24484,58,Female,Married,Contract,43316,591,139664,85578,60,0,Company Provided,1,1,No,Active,0
+LN71129,24295,59,Female,Married,Salaried,84583,707,521721,493137,36,0,Company Provided,3,1,No,Active,0
+LN70695,21/12/1995,30,Female,Married,,41962,850,444576,303186,60,2,Company Provided,1,1,No,Active,0
+LN70236,23/12/1987,38,Female,Single,,112223,814,418464,389252,24,2,Company Provided,2,1,No,Active,0
+LN95016,19/11/1997,28,Male,Widowed,,76678,795,233979,188319,24,0,owned,1,1,No,Closed,0
+LN70093,13/11/1994,31,Female,Divorced,Salaried,113041,741,342709,221013,60,2,Company Provided,2,1,No,Active,0
+LN70621,23012,62,Female,Divorced,Contract,60477,648,1170120,816635,24,2,Rented,2,2,Yes,Restructured,1
+LN95009,24206,59,Male,Widowed,Contract,21176,726,254629,241074,24,1,Owned,2,1,No,Closed,0
+LN70880,32144,37,Male,Widowed,Salaried,62070,649,609725,563871,60,0,Rented,2,1,No,Closed,0
+LN71326,26/01/2000,25,Female,Married,,80636,815,565580,493468,36,2,Company Provided,2,1,No,Active,0
+LN95020,23/12/1972,53,Male,Divorced,Salaried,248425,600,758649,496524,12,1,Company Provided,1,1,No,Closed,0
+LN70373,24481,58,Female,Divorced,,106589,570,719489,556468,60,0,Owned,3,0,No,Closed,0
+LN70849,26246,54,Male,Widowed,,47371,713,368335,227632,12,0,Family owned,3,0,No,Closed,0
+LN71093,28612,47,Male,Widowed,Self-Employed,63749,657,228456,157074,120,1,Owned,2,1,No,Active,0
+LN70606,25/01/1970,55,Male,Single,Salaried,23198,734,114385,85569,60,2,Rented,2,0,No,Active,0
+LN70151,31/07/2002,23,Male,Divorced,,80548,790,1177024,870668,120,0,Owned,1,0,No,Closed,0
+LN70663,34005,32,Male,Widowed,Salaried,57867,750,384286,287793,48,0,Owned,2,0,No,Closed,0
+LN70063,18/08/1995,30,Female,Divorced,Self-Employed,90372,725,534468,392677,60,0,Family Owned,3,1,No,Active,0
+LN71132,26819,52,Male,Widowed,Self-Employed,43985,772,191733,176343,12,0,Rented,2,1,No,Closed,0
+LN71443,28/07/1990,35,Female,Divorced,Salaried,64909,697,376381,294918,48,1,RENTED,2,5,Yes,Restructured,1
+LN70101,23/05/1999,32,Female,Divorced,Self-Employed,11947,777,58233,38013,24,0,Company Provided,3,0,No,Closed,0
+LN70866,25427,56,Male,Divorced,Salaried,15911,689,125937,113520,48,0,Family Owned,2,0,No,Active,0
+LN70376,14/04/1998,27,Female,Divorced,Self-Employed,50845,808,62320,44018,84,0,Family owned,1,1,No,Active,0
+LN70811,31/08/1986,39,Female,Divorced,,28949,536,235977,196928,24,1,Owned,2,0,No,Active,0
+LN71054,27/03/1990,35,Male,Married,Salaried,33124,785,3002455,2661500,12,0, Owned,2,5,Yes,Restructured,1
+LN70479,31749,39,Female,Divorced,Salaried,18338,632,279611,180853,12,1,Company Provided,2,5,Yes,Restructured,1
+LN70453,24/04/1976,49,Female,Married,,49699,563,379238,262937,12,0,Owned,3,4,Yes,NPA,1
+LN70393,25/06/1985,40,Male,Married,Salaried,23879,851,203363,146687,120,0,Rented,2,1,No,Closed,0
+LN71180,30/12/1996,29,Female,Single,Contract,61851,632,284272,234638,48,1,rented ,1,0,No,Closed,0
+LN95064,32692,36,Male,Single,Self-Employed,20540,707,71733,61513,36,2,Company Provided,2,3,Yes,Restructured,1
+LN71068,30230,44,Male,Married,,73948,0,551069,454336,48,2,Family Owned,2,0,No,Active,0
+LN70090,29593,44,Male,Single,Contract,41200,821,260245,186466,120,0,Owned,2,3,Yes,Written Off,1
+LN70780,27365,51,Female,Widowed,Salaried,31483,748,97507,88963,120,0,Family Owned,2,1,No,Closed,0
+LN71433,28/02/1972,53,Male,Single,Contract,49012,0,93224,57634,60,3,Family Owned,2,1,No,Active,0
+LN70308,24/05/1978,36,Male,Single,Salaried,30354,726,726845,446267,120,1,Rented,1,0,No,Closed,0
+LN70016,23/08/1975,50,Female,Married,,82812,0,282105,281264,84,0,rented ,2,1,No,Active,0
+LN70706,22/06/1975,50,Female,Married,,233919,675,363482,237866,12,1,RENTED,2,1,No,Closed,0
+LN70387,25/10/1963,62,Male,Divorced,Salaried,12483,0,265765,239638,48,1,Rented,2,0,No,Closed,0
+LN71148,16/08/1991,34,Female,Married,,36689,761,157154,120103,24,0,Rented,3,0,No,Active,0
+LN71345,28/02/1973,52,Female,Married,,27295,773,286671,284740,120,1,Family Owned,2,1,No,Closed,0
+LN70111,29/07/1977,48,Female,Married,Self-Employed,37662,683,447325,439996,120,0,Company Provided,3,0,No,Active,0
+LN70102,26/11/1961,64,Female,Widowed,,46512,775,111312,88871,84,1, Owned,1,7,Yes,NPA,1
+LN70225,26945,52,Female,Single,Contract,15321,742,62601,46794,48,0,Rented,1,0,No,Active,0
+LN95015,27/02/1974,51,Male,Single,,68309,770,76756,71619,48,0,Rented,2,1,No,Active,0
+LN70645,23750,60,Male,Widowed,Contract,133057,0,1554526,1156864,36,0,Owned,1,1,No,Active,0
+LN71120,25/07/1989,36,Female,Single,Salaried,25528,746,63633,54121,60,0,Rented,1,0,No,Closed,0
+LN71498,36109,27,Male,Single,,12129,720,280293,177003,48,3,rented ,2,1,No,Active,0
+LN71444,29/04/1996,29,Female,Single,,0,831,571208,539694,120,5,Family Owned,3,0,No,Closed,0
+LN71382,34431,31,Male,Divorced,Salaried,11742,746,138998,124421,24,0,Family Owned,3,1,No,Closed,0
+LN70546,27283,51,Female,Single,Salaried,45606,0,190908,161781,48,2,Company Provided,2,0,No,Closed,0
+LN70856,36434,21,Male,Single,Salaried,54980,715,277752,224532,12,0,Company Provided,3,1,No,Closed,0
+LN70540,21/06/1974,51,Male,Married,Salaried,50127,630,439670,296796,48,1,Company Provided,2,1,No,Active,0
+LN70509,16/08/1994,31,Female,Widowed,,88203,0,411330,385317,120,0,Family Owned,3,0,No,Closed,0
+LN70478,31/10/1974,51,Male,Divorced,,20459,0,106048,72344,84,1,Owned,1,1,No,Active,0
+LN71356,16/09/1966,59,Female,Widowed,Salaried,21563,0,246283,215229,12,1,Owned,3,1,No,Closed,0
+LN71177,37015,24,Female,Widowed,Salaried,28626,699,672103,513165,36,0,Rented,2,1,No,Closed,0
+LN70444,16/02/1965,60,Female,Widowed,,44348,0,194512,123507,12,0,Owned,2,0,No,Active,0
+LN71282,28/07/1985,40,Female,Married,Self-Employed,18257,771,828372,601994,84,2, Owned,2,0,No,Closed,0
+LN71170,37685,22,Male,Single,Contract,44979,704,479755,343492,48,0,Owned,2,0,No,Active,0
+LN70065,25027,54,Male,Divorced,Self-Employed,80988,0,165502,109603,120,1,Company Provided,1,0,No,Active,0
+LN70388,20/09/1965,60,Male,Widowed,Salaried,34551,638,166777,104322,12,2,Rented,2,0,No,Active,0
+LN70916,24322,59,Male,Married,Salaried,150912,0,397417,385187,24,0,Owned,2,1,No,Active,0
+LN71277,26614,53,Female,Divorced,Contract,33812,661,418446,315864,60,0,Rented,2,4,Yes,NPA,1
+LN71103,30/06/1994,41,Male,Divorced,Salaried,46367,794,34001,24444,120,0, Owned,1,1,No,Closed,0
+LN71001,19/07/1963,62,Female,Married,,41720,834,335502,258602,84,2,Rented,3,1,No,Closed,0
+LN70469,37591,23,Male,Widowed,Contract,120216,699,214200,147021,84,1,Company Provided,2,1,No,Active,0
+LN70796,22470,64,Male,Married,,88882,621,176632,170075,84,0,Family Owned,1,0,No,Closed,0
+LN71347,26426,53,Male,Single,Salaried,14981,681,437963,382939,24,0,Company Provided,3,4,No,Restructured,1
+LN71514,20/07/2000,25,Male,Married,Contract,13479,891,449061,360646,48,0,Family Owned,1,1,No,Closed,0
+LN70427,32692,36,Male,Single,Self-Employed,20540,707,71733,61513,36,2,Company Provided,2,3,Yes,Restructured,1
+LN70283,15/08/1964,61,Female,Married,Contract,97216,706,318592,222919,120,3,Family Owned,1,1,No,Closed,0
+LN71593,34396,31,Male,Widowed,Salaried,25499,540,933736,742128,60,3,Family Owned,2,6,Yes,Restructured,1
+LN70670,32875,35,Male,Divorced,Salaried,54515,0,539426,450673,120,1,rented ,3,1,No,Closed,0
+LN71020,23/12/1993,32,Male,Divorced,Salaried,66305,815,151128,102405,12,2,Family Owned,3,5,Yes,NPA,1
+LN70360,30965,41,Female,Single,Salaried,81819,608,68768,49730,36,0,Rented,2,0,No,Closed,0
+LN70468,26/03/1998,27,Female,Widowed,,105837,747,262644,258859,36,1,Company Provided,2,0,No,Active,0
+LN71265,13/05/1986,39,Male,Married,Salaried,41265,693,561287,486530,120,0,Rented,2,0,No,Closed,0
+LN71366,21/01/1975,50,Male,Married,Self-Employed,166953,861,261993,240540,24,1,Owned,1,0,No,Active,0
+LN71102,24421,59,Male,Single,Salaried,31267,707,77146,60804,120,1, Owned,2,1,No,Closed,0
+LN71458,27304,51,Male,Widowed,,54375,849,212301,138551,84,1,owned,2,1,No,Active,0
+LN70147,32640,36,Male,Widowed,Self-Employed,21816,0,45164,27217,48,2,owned,2,1,No,Active,0
+LN70733,24174,59,Male,Divorced,Salaried,86222,670,163932,122211,60,0,Owned,1,1,No,Active,0
+LN70762,15/02/1983,42,Male,Married,Salaried,102123,702,871934,812715,60,2,Company Provided,1,0,No,Active,0
+LN95054,18/03/1967,58,Male,Widowed,Self-Employed,35911,723,947202,919670,84,3,Company Provided,1,1,No,Active,0
+LN70296,22171,65,Male,Widowed,Contract,29034,808,120555,79944,84,1,Rented,2,1,No,Closed,0
+LN71544,25/03/1960,65,Female,Single,,20274,685,346589,260372,120,0,Family Owned,2,1,No,Active,0
+LN71169,36131,27,Female,Widowed,Self-Employed,94787,665,100556,98891,24,0,Rented,2,0,No,Active,0
+LN71252,30/06/1963,62,Male,Single,Salaried,69756,628,62987,39088,60,0,Rented,2,1,No,Closed,0
+LN70883,15/05/1995,30,Female,Single,Salaried,21771,696,264761,214421,48,1,Company Provided,2,0,No,Active,0
+LN71143,26307,53,Male,Widowed,,88382,767,668571,631809,60,2,rented ,1,1,No,Active,0
+LN70933,29037,46,Female,Divorced,,78187,799,69530,65126,120,2,Company Provided,1,1,No,Closed,0
+LN70116,28827,47,Male,Divorced,,58227,785,269495,238533,36,0,Family Owned,2,0,No,Active,0
+LN95070,29/06/1991,34,Male,Widowed,,282510,718,1254417,907510,48,0,Rented,2,0,No,Active,0
+LN71115,32152,37,Male,Widowed,Contract,80492,712,355916,237257,84,0,Rented,1,1,No,Closed,0
+LN71303,30/08/1988,37,Male,Divorced,,145638,742,71880,50462,48,1,Company Provided,1,1,No,Closed,0
+LN71318,24353,59,Male,Widowed,,100354,546,342593,237515,36,0,Rented,2,0,No,Closed,0
+LN70355,22/08/1989,36,Female,Divorced,Salaried,25539,772,135096,116882,48,0,rented ,2,1,No,Active,0
+LN71579,22014,65,Male,Single,Salaried,27464,664,191349,143098,84,1,Family Owned,2,8,Yes,Written Off,1
+LN71219,24632,58,Female,Single,,57022,717,55127,35053,36,0,Rented,1,0,No,Closed,0
+LN70858,33639,33,Female,Single,,40131,881,54476,38192,12,0,Owned,1,1,No,Closed,0
+LN70783,26762,52,Female,Divorced,Salaried,66891,671,166621,126085,84,1,Company Provided,2,1,No,Closed,0
+LN95025,22/06/1960,65,Female,Single,Salaried,35923,900,140430,136663,48,0,Owned,1,0,No,Closed,0
+LN70284,32726,36,Male,Married,,29859,680,353210,343091,12,1,rented ,2,7,Yes,Written Off,1
+LN70341,17/10/1960,65,Female,Married,Self-Employed,25171,766,96165,66832,48,1,Rented,1,0,No,Closed,0
+LN71256,15/08/1991,34,Female,Single,,43445,741,302934,260745,24,0,Family Owned,2,0,No,Active,0
+LN70441,14/03/1978,47,Female,Married,Self-Employed,65012,0,512985,449761,36,1,Rented,3,4,Yes,NPA,1
+LN70053,17/01/2003,22,Male,Married,,13317,619,293695,235061,84,1,Company Provided,1,0,No,Closed,0
+LN71343,28/01/1963,62,Male,Divorced,,25304,0,99889,78240,60,0,Owned,2,4,Yes,Written Off,1
+LN70890,29591,44,Male,Single,,325562,752,239326,169418,12,2,Rented,3,1,No,Active,0
+LN70109,13/07/1979,46,Female,Widowed,Contract,20007,617,264837,255316,36,3,Owned,1,0,No,Active,0
+LN70875,22344,64,Female,Widowed,Contract,14111,809,131918,82239,84,2, Owned,1,1,No,Closed,0
+LN71014,16/10/2002,23,Female,Single,Self-Employed,35821,616,252108,218481,36,3,owned,2,5,Yes,NPA,1
+LN70953,19/11/1966,59,Female,Single,Salaried,52637,664,311671,296882,120,1, Owned,2,0,No,Closed,0
+LN70437,33005,35,Male,Widowed,Salaried,28285,724,206035,130366,12,0,Family Owned,2,1,No,Closed,0
+LN70869,30/08/1993,32,Male,Single,,65986,749,530165,464861,24,2,Owned,1,1,No,Closed,0
+LN71463,21/12/2002,23,Male,Widowed,Salaried,67088,678,308516,189807,24,0,Owned,2,0,No,Active,0
+LN71446,24/04/1990,35,Male,Divorced,Salaried,16073,844,187528,117279,24,0,Family Owned,1,1,No,Closed,0
+LN70595,17/09/1984,41,Male,Single,Salaried,30140,547,220542,186101,120,1,Rented,2,0,No,Closed,0
+LN71226,24/09/1984,41,Male,Married,Contract,78627,772,139806,110844,120,0,Company Provided,2,0,No,Active,0
+LN70176,20/03/1970,55,Female,Married,Salaried,45875,658,197357,188139,24,2,Family Owned,1,0,No,Closed,0
+LN70257,30/12/1976,49,Male,Married,Salaried,19905,644,1482207,934964,84,0,rented ,2,1,No,Active,0
+LN70898,20/06/1975,50,Male,Single,Contract,171370,674,337677,205006,12,1,Owned,2,0,No,Closed,0
+LN70644,23/07/1979,46,Male,Single,Self-Employed,49555,702,124084,109819,60,1,Family owned,3,1,No,Active,0
+LN70887,31388,40,Female,Single,Salaried,35244,728,81564,69639,84,2,Owned,2,0,No,Closed,0
+LN71503,27032,51,Female,Married,Salaried,45477,0,163053,161706,84,0,Rented,1,0,No,Active,0
+LN71415,26639,53,Male,Divorced,,59285,749,41477,32413,48,0,Family Owned,2,0,No,Active,0
+LN71473,16/07/2002,23,Male,Widowed,Self-Employed,44987,562,69872,65725,60,0,owned,2,1,No,Active,0
+LN70182,26852,65,Male,Married,Salaried,52844,710,402093,331098,12,0,Owned,1,0,No,Closed,0
+LN70643,13/12/2002,23,Male,Single,Contract,85517,739,457817,383558,120,1,Owned,2,4,Yes,Restructured,1
+LN70080,28/07/1964,61,Female,Single,Salaried,118466,687,680885,565791,60,1,Company Provided,1,1,No,Closed,0
+LN71550,25912,55,Male,Divorced,,121213,720,229790,155417,24,0,owned,2,3,Yes,NPA,1
+LN71098,34464,31,Male,Married,Salaried,48257,737,322197,245826,120,1,owned,3,1,No,Closed,0
+LN71128,37839,22,Male,Widowed,Salaried,154169,713,355492,355463,48,4,Company Provided,2,0,No,Active,0
+LN71397,35620,28,Female,Married,Salaried,51067,653,338358,265907,48,1,RENTED,2,1,No,Closed,0
+LN70153,22/04/1969,56,Male,Single,Self-Employed,29988,617,191049,140963,60,1,Company Provided,2,0,No,Closed,0
+LN70506,26521,53,Male,Widowed,Salaried,72399,0,157438,119204,60,1,Family Owned,2,0,No,Active,0
+LN70704,21/04/1973,52,Male,Divorced,Salaried,49601,778,261805,237962,120,1,Rented,2,1,No,Active,0
+LN70263,18/01/1970,55,Male,Single,,20255,846,36633,24775,24,0,Family Owned,2,0,No,Closed,0
+LN70958,30356,42,Female,Divorced,Contract,31603,886,347742,249540,48,3,Rented,1,1,No,Closed,0
+LN70519,35159,29,Male,Divorced,Salaried,16696,716,252125,178685,60,1,Company Provided,1,1,No,Active,0
+LN70860,28678,47,Female,Divorced,Contract,130146,740,363823,350436,12,0,Company Provided,2,0,No,Active,0
+LN70759,18/12/1978,47,Male,Divorced,Contract,61950,762,104682,93331,48,2,Family owned,3,1,No,Closed,0
+LN70868,17/08/1978,47,Female,Widowed,Contract,42393,797,412628,364506,84,0,Family Owned,2,1,No,Active,0
+LN71414,29/09/1969,60,Female,Married,Salaried,44378,614,74571,53517,120,1, Owned,2,6,No,NPA,1
+LN70568,25450,56,Male,Married,Salaried,15770,739,75214,49381,60,0,Rented,1,0,No,Active,0
+LN71349,25/01/1978,47,Female,Widowed,,58868,597,1905930,1486916,120,0,Company Provided,3,0,No,Closed,0
+LN70433,28827,47,Male,Divorced,Salaried,18963,646,113254,91275,36,0,Rented,2,0,No,Closed,0
+LN71063,33736,33,Male,Married,Salaried,14212,888,331568,312092,48,0,Owned,3,2,Yes,NPA,1
+LN95075,24056,60,Male,Divorced,,167875,695,325868,257198,48,1,Rented,1,1,No,Closed,0
+LN70753,24/09/1983,42,Female,Single,Self-Employed,35762,802,631017,408868,36,0,Owned,1,1,No,Active,0
+LN70490,14/05/1995,30,Male,Widowed,Salaried,144411,885,246973,240796,84,1,Company Provided,2,1,No,Closed,0
+LN70244,21957,65,Female,Married,,39572,683,251084,233556,60,0,Family Owned,2,1,No,Active,0
+LN70876,31900,38,Female,Divorced,Salaried,41583,0,402674,245488,36,1,Owned,2,1,No,Closed,0
+LN70300,27617,50,Female,Divorced,Contract,17626,566,332073,258136,84,0,Family owned,1,1,No,Active,0
+LN70804,18/09/1964,61,Female,Widowed,Salaried,43741,0,118723,81022,36,1,Company Provided,1,0,No,Closed,0
+LN71499,32912,35,Male,Divorced,Salaried,33096,649,227150,224514,24,0,Family Owned,1,1,No,Closed,0
+LN70853,27521,56,Male,Married,Salaried,10521,721,218551,211409,24,0,Family Owned,3,1,No,Active,0
+LN70925,16/11/1979,46,Male,Widowed,Salaried,98277,632,367749,314740,120,1,Family Owned,2,1,No,Closed,0
+LN70518,32606,36,Male,Divorced,Contract,157399,742,113688,102778,36,2,Rented,1,1,No,Active,0
+LN70336,14/09/1984,41,Female,Single,Contract,44394,645,220119,168775,36,1,Rented,2,0,No,Active,0
+LN71100,14/12/1984,41,Male,Single,Salaried,168175,778,277566,199045,48,1,RENTED,2,1,No,Active,0
+LN71280,33700,33,Male,Divorced,Salaried,35905,678,76793,74165,24,2,Owned,1,1,No,Active,0
+LN71589,18/04/1964,61,Female,Single,Salaried,12421,787,1064934,763430,36,1,Rented,1,4,No,Restructured,1
+LN70946,21/01/1993,32,Male,Widowed,Salaried,55757,790,86772,54179,24,1,Owned,1,1,No,Active,0
+LN70550,31814,38,Female,Single,Salaried,20869,686,746810,579848,60,0,Rented,1,1,No,Closed,0
+LN71330,24/01/2000,25,Male,Married,,57182,0,125573,112180,48,1,owned,3,0,No,Active,0
+LN71271,16/04/1964,61,Female,Single,,50462,583,117683,72681,120,0,Company Provided,3,1,No,Closed,0
+LN70774,27/10/1980,45,Male,Divorced,Salaried,69171,586,166373,158508,60,1,Family owned,2,0,No,Closed,0
+LN71008,19/02/1978,47,Male,Married,Self-Employed,28937,687,140287,129380,36,1,Owned,2,1,No,Active,0
+LN70320,31959,38,Female,Divorced,,86012,832,235042,160846,60,2,Family owned,2,0,No,Closed,0
+LN70629,29322,45,Male,Married,Salaried,26235,0,116572,81408,24,1,Rented,2,0,No,Closed,0
+LN71452,35615,28,Male,Widowed,Salaried,72744,567,240487,179306,120,0,Family Owned,2,1,No,Closed,0
+LN71408,31628,39,Male,Widowed,,20468,735,92795,90340,120,2,Company Provided,2,1,No,Closed,0
+LN71097,20/02/1977,48,Male,Divorced,,27680,631,437828,271659,24,3,Family owned,3,5,Yes,Restructured,1
+LN70149,25911,55,Male,Single,Contract,12357,664,104909,89645,12,0,Company Provided,2,0,No,Closed,0
+LN71206,30718,41,Female,Widowed,Salaried,8404,710,231782,205621,24,0,RENTED,1,0,No,Closed,0
+LN70359,19/08/2002,23,Female,Single,Salaried,10096,807,341225,265699,24,1,Company Provided,3,3,Yes,Restructured,1
+LN70720,14/11/1976,49,Male,Widowed,Salaried,42370,603,598091,425122,24,0,Rented,3,4,Yes,Restructured,1
+LN70056,35646,28,Male,Married,,236212,824,933609,867195,120,3,RENTED,1,0,No,Active,0
+LN70850,32274,51,Female,Divorced,Contract,43103,699,79983,49750,84,1,Family Owned,2,4,Yes,NPA,1
+LN70337,23/09/1988,37,Male,Widowed,Self-Employed,165525,629,201704,122012,48,1,Rented,2,0,No,Active,0
+LN70279,24231,59,Female,Divorced,,37231,0,560553,530777,12,0,Owned,2,0,No,Closed,0
+LN95032,29/12/1994,31,Female,Divorced,,92586,730,423826,334929,24,0,Owned,2,1,No,Closed,0
+LN70686,23808,60,Female,Divorced,Salaried,30063,0,273312,263163,36,1,Family Owned,2,0,No,Active,0
+LN70312,19/03/2000,25,Male,Single,,44949,732,682573,540856,84,1,Rented,2,1,No,Closed,0
+LN71594,36408,26,Male,Married,Salaried,27459,0,146256,97126,12,0,Family owned,1,1,No,Closed,0
+LN70223,24903,57,Female,Divorced,,176597,776,90778,66509,24,0,Owned,2,1,No,Active,0
+LN70477,25/03/1974,51,Male,Widowed,Self-Employed,29355,740,124644,103300,36,3,Family owned,3,0,No,Active,0
+LN70032,17/07/1996,29,Female,Married,Self-Employed,17001,783,152266,114898,120,0,Rented,1,0,No,Active,0
+LN71419,19/07/1973,52,Male,Divorced,,140401,603,535109,336672,24,1,Family owned,3,8,Yes,NPA,1
+LN70715,31/08/2001,24,Female,Divorced,,106241,691,39993,35354,24,0,Company Provided,1,1,No,Active,0
+LN70207,28/10/1970,55,Male,Married,Salaried,41392,685,96841,61970,36,0,Owned,2,1,No,Active,0
+LN70384,17/02/1994,31,Male,Widowed,Salaried,102063,703,550144,396059,36,1,Family Owned,2,0,No,Active,0
+LN70900,36499,26,Male,Married,Salaried,75035,704,267258,234400,120,1,Company Provided,2,0,No,Closed,0
+LN71025,22/02/1964,61,Male,Widowed,Contract,26396,660,332722,323955,12,1,Company Provided,2,1,No,Closed,0
+LN70832,25/02/1987,38,Female,Widowed,Salaried,22482,682,519348,426098,60,1,Rented,2,7,Yes,Restructured,1
+LN71175,29/07/1994,31,Female,Married,,94606,0,156338,138419,24,0,Rented,3,1,No,Closed,0
+LN70394,33120,35,Male,Widowed,Contract,17622,727,289181,192825,84,0,Rented,2,1,No,Active,0
+LN70197,18/09/1978,47,Female,Widowed,Contract,23656,0,25000,18553,120,1,Company Provided,2,0,No,Active,0
+LN95063,29/08/2001,24,Female,Single,,29908,645,142575,122959,48,2,Company Provided,2,5,Yes,Restructured,1
+LN71035,36445,26,Female,Divorced,Self-Employed,33733,562,156724,125603,24,2,Family Owned,2,0,No,Closed,0
+LN70545,29498,45,Male,Widowed,Self-Employed,40204,0,321599,223849,120,0,Family Owned,2,1,No,Closed,0
+LN95053,33981,32,Male,Single,,60463,699,380951,295818,24,0,Owned,2,8,Yes,NPA,1
+LN70404,31/05/1979,46,Male,Married,Salaried,41332,811,196373,132923,120,2,owned,2,1,No,Active,0
+LN71016,23/05/1960,65,Female,Widowed,,75435,663,143882,94392,12,0,Rented,3,0,No,Active,0
+LN71563,29/01/1967,58,Male,Married,Contract,52522,792,168134,102721,24,0,Rented,2,1,No,Closed,0
+LN70516,33670,33,Male,Widowed,Salaried,37122,693,141068,86814,12,1,Company Provided,2,0,No,Closed,0
+LN71523,29/05/1969,56,Male,Married,Salaried,51813,745,425859,400326,24,1,Owned,1,0,No,Closed,0
+LN70517,36291,26,Female,Single,Salaried,9184,548,204806,126874,48,1,Rented,2,6,Yes,Written Off,1
+LN71410,19/03/1988,37,Female,Married,Salaried,47785,0,198893,158738,36,2,Rented,1,1,No,Closed,0
+LN95041,21/12/1962,63,Male,Single,Salaried,34120,779,489999,470741,48,1,Family Owned,2,1,No,Active,0
+LN70222,25/07/1974,51,Female,Widowed,Salaried,29282,615,152170,108047,36,2,Rented,1,5,Yes,Written Off,1
+LN70604,23380,61,Male,Widowed,Salaried,49326,712,162366,127193,36,0,Owned,1,5,Yes,Restructured,1
+LN71215,17/06/1988,37,Female,Single,Salaried,33992,681,219751,180151,36,0,Rented,2,0,No,Closed,0
+LN71362,16/12/1973,52,Female,Single,,40442,785,677671,604374,12,2,Owned,2,0,No,Closed,0
+LN70009,21/05/1989,36,Male,Married,,108473,745,160780,106993,84,0,Company Provided,1,1,No,Active,0
+LN71390,18/08/1962,63,Female,Widowed,Contract,18519,675,336673,221580,36,2,Rented,1,1,No,Active,0
+LN70548,24148,68,Female,Single,Salaried,79029,0,1260243,850920,36,0,Owned,2,0,No,Closed,0
+LN71393,24/12/1962,55,Male,Single,,18865,814,926879,690938,120,1,Owned,2,0,No,Closed,0
+LN71021,31567,39,Male,Married,Contract,14702,618,480027,327831,12,3,Company Provided,2,6,Yes,Written Off,1
+LN70938,33909,33,Female,Divorced,Salaried,51322,724,191969,167671,48,1,Family owned,2,0,No,Active,0
+LN71460,35494,28,Male,Married,Salaried,185951,794,277618,229712,36,1,Family Owned,3,0,No,Active,0
+LN70385,23/02/1968,57,Male,Single,Self-Employed,15186,615,631319,475132,36,0,Family Owned,3,1,No,Active,0
+LN70936,25/04/1961,64,Female,Divorced,Salaried,18715,737,272235,257892,12,2,Rented,2,6,Yes,Restructured,1
+LN70952,29500,45,Female,Widowed,,16418,755,221832,133360,60,2,Rented,1,5,Yes,Restructured,1
+LN70904,37137,24,Female,Single,,82267,803,536781,457433,12,0,Owned,1,0,No,Closed,0
+LN70857,14/12/1996,29,Female,Married,Self-Employed,33237,680,87471,76666,12,1,owned,2,0,No,Closed,0
+LN71040,15/02/1975,50,Male,Widowed,Salaried,25548,677,78856,62892,60,1,Company Provided,2,1,No,Closed,0
+LN70332,23255,62,Male,Widowed,Salaried,45694,0,489772,427314,36,1,Family Owned,2,1,No,Active,0
+LN71072,22160,65,Male,Widowed,,43761,757,386784,253619,120,3,Company Provided,2,1,No,Active,0
+LN70146,16/12/1966,59,Female,Widowed,,47854,717,782587,507276,36,0,owned,2,0,No,Closed,0
+LN70134,29/10/1985,40,Male,Single,Salaried,51878,787,211183,165768,24,1,Family Owned,1,0,No,Closed,0
+LN71165,15/03/1983,42,Male,Divorced,,53939,623,302633,257221,48,0,rented ,2,1,No,Closed,0
+LN70077,13/09/1964,75,Male,Divorced,,52180,624,125642,97561,24,1,Company Provided,3,1,No,Active,0
+LN70959,18/10/1990,35,Male,Widowed,Salaried,39579,0,319817,291787,120,0,Owned,1,0,No,Active,0
+LN70253,27037,51,Male,Divorced,Salaried,33264,686,169008,103849,36,2,Company Provided,2,0,No,Active,0
+LN71310,17/06/2003,22,Female,Single,Salaried,78946,0,209900,169735,48,0,Family Owned,2,0,No,Closed,0
+LN70881,29/11/1977,48,Female,Widowed,Salaried,72805,755,315780,254765,24,2,Rented,1,0,No,Active,0
+LN70493,24/09/1977,48,Male,Married,Salaried,45504,857,72857,50259,36,0,RENTED,2,0,No,Active,0
+LN71254,23559,61,Female,Married,,71165,785,72912,63881,36,1, Owned,1,0,No,Closed,0
+LN70950,29/05/1984,41,Male,Single,Salaried,25581,726,149604,122949,36,1,Owned,2,0,No,Active,0
+LN70738,14/05/1965,60,Male,Widowed,Salaried,12417,657,49693,44452,60,1,Family Owned,1,1,No,Closed,0
+LN70947,17/01/1994,31,Male,Widowed,,53493,0,119115,113561,60,0,Family Owned,3,0,No,Active,0
+LN70389,15/08/1967,58,Female,Widowed,,20407,755,217921,204017,48,0,Rented,1,1,No,Active,0
+LN70696,31114,40,Male,Married,Contract,47681,767,121507,114623,84,1,rented ,2,1,No,Closed,0
+LN71531,33981,32,Male,Single,,60463,699,380951,295818,24,0,Owned,2,8,Yes,NPA,1
+LN70391,29869,44,Female,Married,Salaried,29057,684,165929,142396,36,0,Rented,2,1,No,Active,0
+LN70092,28/11/1999,26,Female,Widowed,,111935,699,187938,123624,120,1,Family Owned,2,0,No,Active,0
+LN71297,37172,24,Male,Divorced,Salaried,31456,705,229619,176197,60,0,Company Provided,2,1,No,Active,0
+LN70628,24292,59,Female,Divorced,Salaried,26416,807,227428,225815,48,0,Family Owned,2,0,No,Closed,0
+LN70248,33158,35,Female,Married,Contract,17193,673,225242,161836,24,0,Owned,3,0,No,Active,0
+LN70442,30630,42,Female,Single,Contract,34263,626,365073,244842,48,0,Company Provided,2,0,No,Closed,0
+LN71581,24/07/1997,28,Male,Single,Salaried,49319,825,410075,297462,84,2,rented ,1,0,No,Active,0
+LN70318,35190,29,Female,Widowed,Salaried,47811,732,339727,293460,60,1,Rented,2,0,No,Closed,0
+LN70789,31355,40,Male,Widowed,Salaried,67008,742,152162,116759,36,2,Rented,2,1,No,Active,0
+LN70094,29/08/2001,24,Female,Single,,29908,645,142575,122959,48,2,Company Provided,2,5,Yes,Restructured,1
+LN70121,30137,43,Male,Widowed,Salaried,35918,791,617036,507942,36,4,Owned,1,2,No,Written Off,1
+LN70301,27859,49,Female,Single,Salaried,24069,0,95070,89116,24,0,rented ,2,1,No,Closed,0
+LN70346,24238,59,Male,Married,Salaried,76759,608,484034,343806,60,0,Company Provided,1,8,Yes,Written Off,1
+LN70664,27/03/1990,35,Female,Single,Salaried,35601,838,392583,275424,120,3, Owned,3,1,No,Active,0
+LN70724,33247,34,Male,Widowed,Salaried,106266,613,222768,169319,60,1,Owned,2,1,No,Closed,0
+LN71352,27/06/1992,33,Male,Single,Salaried,57907,879,412786,352665,24,0,Company Provided,1,0,No,Active,0
+LN70821,27034,51,Female,Single,,250910,593,283515,191317,60,0,Family Owned,1,0,No,Closed,0
+LN71294,15/08/2000,25,Female,Widowed,Salaried,47179,759,215752,190528,84,0,Family Owned,3,1,No,Active,0
+LN71576,21/05/1974,51,Male,Single,Salaried,29886,547,109236,72343,84,1,Family Owned,1,1,No,Closed,0
+LN70815,23/04/1965,60,Male,Divorced,Contract,168662,754,156885,103262,60,2,Family Owned,1,0,No,Closed,0
+LN70119,26/05/1997,28,Female,Widowed,Contract,88525,847,228276,143660,120,2,Family Owned,2,0,No,Active,0
+LN70107,23/06/1963,62,Female,Married,Contract,59512,0,113496,90554,24,2,Family Owned,2,1,No,Active,0
+LN71338,23863,60,Male,Married,,102451,674,202586,126623,12,1,Company Provided,1,0,No,Closed,0
+LN70344,27/09/1960,65,Female,Divorced,Salaried,16615,675,545706,467515,36,0,Family owned,2,1,No,Closed,0
+LN70144,28982,46,Male,Divorced,,43148,639,77386,69686,120,0,Rented,3,1,No,Active,0
+LN70539,37957,22,Female,Divorced,Contract,57444,635,363721,255425,24,1,Company Provided,1,1,No,Closed,0
+LN71151,22/06/1966,59,Male,Single,Salaried,42514,0,382190,282985,84,0,Company Provided,2,0,No,Active,0
+LN71431,18/08/1984,41,Male,Widowed,Contract,87004,783,169493,118843,48,2,Company Provided,2,1,No,Closed,0
+LN70747,14/08/1980,45,Male,Single,Self-Employed,135236,752,87216,66891,36,1,Rented,1,0,No,Closed,0
+LN70723,37237,24,Male,Single,,6900000,0,522426,416897,24,0,owned,2,1,No,Closed,0
+LN70799,29287,45,Male,Single,,22786,649,517272,446018,48,3,Owned,2,0,No,Closed,0
+LN70186,29990,43,Female,Divorced,Salaried,68269,774,175889,134882,84,2,Family Owned,3,1,No,Closed,0
+LN70232,14/07/1977,48,Male,Single,Contract,105824,691,512958,493529,24,0,Owned,2,1,No,Closed,0
+LN71036,21/12/1962,63,Male,Single,Salaried,34120,779,489999,470741,48,1,Family Owned,2,1,No,Active,0
+LN70846,26938,52,Female,Divorced,Salaried,50848,714,356022,329505,12,0,RENTED,2,0,No,Active,0
+LN71354,31503,39,Female,Divorced,Self-Employed,83982,672,96421,73364,36,3,Owned,2,1,No,Closed,0
+LN71048,32153,37,Female,Widowed,Salaried,13914,653,73149,64238,12,1,Family Owned,1,1,No,Closed,0
+LN70976,13/04/1997,28,Male,Divorced,Salaried,30694,697,111596,84063,36,0,Rented,2,1,No,Active,0
+LN71319,37751,22,Male,Divorced,,80662,648,187041,152557,84,0,Owned,2,1,No,Active,0
+LN70289,26/01/1992,33,Female,Married,Salaried,108317,741,75940,66483,12,1,Rented,3,0,No,Active,0
+LN71114,14/05/1984,41,Female,Divorced,,76751,652,143850,131781,60,3,Family owned,2,1,No,Closed,0
+LN70739,14/08/2003,22,Male,Divorced,,45924,751,387572,237725,12,2,Family Owned,3,1,No,Closed,0
+LN70249,28/10/1970,55,Female,Married,,30120,900,41284,33459,120,2,Family Owned,2,1,No,Active,0
+LN70285,28282,48,Male,Single,Salaried,69896,662,383633,291465,24,0,Rented,2,0,No,Active,0
+LN70884,23/10/1983,42,Female,Divorced,Salaried,55268,756,260173,220841,84,0,Family owned,2,0,No,Closed,0
+LN71536,16/07/1962,63,Male,Single,,74199,700,73646,72192,24,1,Owned,1,0,No,Closed,0
+LN71067,25/06/1963,66,Female,Single,,26548,770,145524,114240,24,3,Owned,1,0,No,Closed,0
+LN70324,23964,60,Male,Single,Salaried,38094,661,286012,224197,120,0,Rented,1,0,No,Active,0
+LN71110,22/01/1969,56,Female,Divorced,,54064,689,181615,143237,84,1,Family Owned,1,1,No,Active,0
+LN70813,33030,35,Male,Widowed,Self-Employed,26128,808,243788,147112,48,0,Owned,1,1,No,Closed,0
+LN70250,27/06/1974,51,Female,Divorced,Salaried,15020,684,164545,145075,12,0,Rented,2,3,Yes,Restructured,1
+LN70926,30076,43,Female,Single,Salaried,138419,680,543928,473774,120,2,Rented,3,0,No,Active,0
+LN70286,29/11/1980,45,Female,Single,Salaried,91772,890,144723,100286,36,2,Company Provided,1,1,No,Closed,0
+LN71578,22680,63,Female,Single,Self-Employed,32839,748,43365,31057,36,0,Family owned,2,0,No,Closed,0
+LN70666,16/10/1984,41,Male,Single,Salaried,27978,759,194541,140909,48,0,Family owned,2,0,No,Active,0
+LN70641,31718,39,Female,Single,Salaried,39024,733,323780,231387,12,1,Owned,3,1,No,Closed,0
+LN71420,34487,31,Male,Divorced,Salaried,38092,0,100510,92627,84,2,Owned,2,5,Yes,Written Off,1
+LN70694,23/01/1967,58,Male,Widowed,Salaried,17028,548,469170,448302,120,1,Owned,2,0,No,Active,0
+LN70297,18/04/1981,44,Female,Divorced,Self-Employed,75682,825,53365,33473,48,0,Owned,3,1,No,Active,0
+LN71186,32792,36,Male,Married,,17876,764,289873,238602,60,0,Company Provided,2,0,No,Closed,0
+LN70008,21/07/1999,26,Male,Divorced,Self-Employed,38489,719,285822,255152,48,2,Company Provided,3,6,Yes,NPA,1
+LN70456,29102,46,Male,Widowed,Salaried,21640,0,243855,197430,60,0,Family Owned,2,0,No,Active,0
+LN70386,20/05/1990,35,Female,Divorced,,17367,829,707470,501251,60,1,Family Owned,2,1,No,Active,0
+LN70091,24/05/1965,60,Female,Married,,233424,568,198428,121438,48,1,Company Provided,2,1,No,Closed,0
+LN70039,27/11/2001,24,Female,Divorced,,44839,0,288050,263637,60,1,RENTED,1,0,No,Closed,0
+LN71596,30/07/1966,59,Male,Married,,56094,532,1183262,1111816,84,0,Company Provided,3,2,Yes,Written Off,1
+LN71535,18/02/1979,46,Male,Divorced,Contract,35105,612,273178,175887,48,0,Family Owned,3,1,No,Active,0
+LN71505,18/02/1987,38,Female,Single,Salaried,20774,805,595693,533556,12,2,Owned,3,5,Yes,Written Off,1
+LN71080,29/09/1980,45,Male,Divorced,Salaried,24988,799,329848,236004,12,2,Family Owned,3,0,No,Closed,0
+LN71316,33856,33,Female,Single,,65056,678,390155,340817,120,0,Rented,2,1,No,Active,0
+LN71331,30744,41,Female,Single,Self-Employed,53893,622,321025,235608,84,0,Owned,2,0,No,Closed,0
+LN71196,15/10/1987,38,Female,Divorced,Salaried,36640,627,351565,288003,120,0, Owned,3,1,No,Active,0
+LN71555,15/11/1975,50,Female,Divorced,,62621,826,46276,37531,24,1,rented ,3,1,No,Active,0
+LN70812,22/09/1995,30,Female,Married,Salaried,40871,0,89086,85268,12,2,RENTED,3,1,No,Active,0
+LN71049,26/11/1998,27,Female,Married,Salaried,25986,0,76876,49400,48,1,Owned,2,0,No,Active,0
+LN70000,31572,39,Male,Widowed,Contract,73420,670,304426,252695,84,0,Rented,2,1,No,Active,0
+LN70503,25601,55,Female,Single,Salaried,27608,815,341945,222379,36,0,Owned,1,1,No,Closed,0
+LN71307,26/07/1991,34,Male,Divorced,Contract,80200,613,230577,199710,120,0,Rented,3,1,No,Closed,0
+LN70070,31/10/1984,41,Male,Married,Salaried,21584,610,276673,194249,60,2,Family Owned,3,2,No,Written Off,1
+LN70079,13/01/1964,61,Male,Married,,36040,0,623984,525295,12,3,Owned,3,8,Yes,Written Off,1
+LN70210,31360,40,Male,Widowed,,25027,774,411905,375735,84,1,Rented,1,1,No,Closed,0
+LN95076,15/10/1987,38,Female,Divorced,Salaried,36640,627,351565,288003,120,0, Owned,3,1,No,Active,0
+LN71488,21/01/1997,28,Male,Widowed,Salaried,0,712,354622,298560,120,0,Company Provided,2,1,No,Closed,0
+LN70996,27/11/1971,54,Female,Married,Contract,35161,841,611350,522376,60,0,Family Owned,3,0,No,Closed,0
+LN71082,17/01/1969,56,Female,Divorced,Salaried,55475,817,119706,105892,120,0,Rented,3,0,No,Closed,0
+LN70466,14/07/1996,29,Male,Widowed,Contract,14883,0,868519,562635,36,0,RENTED,1,5,Yes,Restructured,1
+LN70425,22/04/1966,59,Female,Single,Salaried,43979,834,105225,85869,84,1,rented ,2,1,No,Closed,0
+LN70041,22402,64,Male,Divorced,,72551,715,159706,153077,60,1,Family Owned,3,0,No,Active,0
+LN71425,24420,59,Female,Single,Contract,86465,776,68050,43208,24,1,RENTED,2,0,No,Closed,0
+LN70293,28/12/1998,27,Female,Divorced,Contract,66808,0,155277,130357,48,2,RENTED,1,0,No,Active,0
+LN71570,24/06/1961,64,Male,Single,Self-Employed,73069,490,236009,142004,48,1,Rented,1,1,No,Active,0
+LN71270,19/01/1960,65,Female,Married,Salaried,19878,734,369668,307419,60,0,Owned,3,0,No,Closed,0
+LN70979,22/02/1980,45,Male,Widowed,Self-Employed,11536,758,306152,235721,12,0,RENTED,2,8,Yes,Written Off,1
+LN70529,23/08/1969,56,Male,Divorced,Salaried,24342,650,216746,189220,84,0, Owned,2,0,No,Closed,0
+LN71300,26/05/1965,60,Female,Married,,48188,677,104227,78506,24,1,owned,2,2,Yes,Written Off,1
+LN71123,15/01/1964,61,Female,Single,Salaried,43653,620,1147994,929655,24,0,rented ,2,8,Yes,NPA,1
+LN70273,28/04/1964,61,Male,Widowed,,86366,654,158647,129410,12,0,Rented,3,1,No,Active,0
+LN71140,19/12/1989,36,Male,Divorced,Salaried,28110,618,363224,291783,36,1,Company Provided,3,1,No,Active,0
+LN71090,27/07/1973,52,Male,Widowed,Salaried,38624,786,136289,112683,24,0,Rented,3,1,No,Active,0
+LN71288,28/04/1968,57,Male,Divorced,Contract,40732,767,178311,162590,120,1, Owned,1,2,Yes,Written Off,1
+LN70806,19/01/1963,62,Male,Widowed,,65857,698,561743,383607,24,0,Company Provided,2,0,No,Active,0
+LN70693,28189,48,Female,Married,,86784,684,160058,110329,24,0,Rented,1,7,Yes,NPA,1
+LN71234,23712,61,Female,Single,Salaried,47503,576,568727,408705,36,2,Rented,3,0,No,Closed,0
+LN70180,14/12/1982,43,Male,Single,Self-Employed,100180,619,630574,596023,36,0,Rented,2,0,No,Closed,0
+LN70073,23/10/1994,31,Female,Single,,34528,626,160678,107358,48,0,RENTED,1,1,No,Closed,0
+LN70173,29/04/2001,24,Female,Single,Salaried,12304,0,502780,302969,48,0,owned,2,1,No,Active,0
+LN71153,30508,42,Female,Married,Salaried,51438,564,213269,171121,60,0,Rented,2,0,No,Active,0
+LN70132,24/10/1977,48,Male,Married,Self-Employed,29753,798,51730,32152,48,0,Rented,3,1,No,Active,0
+LN71459,30356,42,Male,Widowed,Salaried,121960,670,640522,451058,84,0,Family Owned,1,0,No,Active,0
+LN70589,26305,53,Male,Single,Salaried,20699,745,1030813,760176,48,0,Rented,3,0,No,Active,0
+LN70722,17/08/1966,59,Male,Married,,61431,0,368985,257004,120,0,Company Provided,3,7,Yes,Restructured,1
+LN95023,28/02/1972,53,Female,Single,Contract,40376,0,674682,423394,120,2,Owned,2,1,No,Closed,0
+LN70416,18/12/1962,63,Female,Divorced,Self-Employed,47899,690,456556,363107,12,0,RENTED,2,1,No,Active,0
+LN71486,22/01/1973,52,Female,Widowed,Salaried,19409,723,217297,217009,84,2,Owned,2,1,No,Active,0
+LN95060,31/05/1979,46,Male,Divorced,Salaried,22753,689,340536,320075,48,0,Owned,1,1,No,Closed,0
+LN70848,29/12/1962,70,Male,Single,,47749,802,28173,27118,24,2,Family Owned,2,1,No,Closed,0
+LN71135,31203,40,Female,Single,Salaried,22286,770,1304299,1130132,120,0,Rented,2,0,No,Closed,0
+LN70280,27/04/1998,27,Male,Widowed,,93329,675,439828,386303,60,1,Company Provided,2,0,No,Active,0
+LN95072,31718,39,Female,Single,Salaried,39024,733,323780,231387,12,1,Owned,3,1,No,Closed,0
+LN71182,21/05/1976,49,Female,Widowed,,51780,0,421773,299840,120,2, Owned,2,0,No,Active,0
+LN71516,28800,47,Male,Single,,64865,635,173551,158152,60,1,Owned,3,1,No,Active,0
+LN70918,15/01/1973,52,Female,Widowed,,78619,610,185827,165746,84,1,Rented,1,8,Yes,Written Off,1
+LN71375,13/06/1982,43,Female,Divorced,Salaried,25292,591,100086,94462,48,1,Rented,2,1,No,Active,0
+LN71083,24204,59,Male,Single,Salaried,42170,678,191833,130587,60,0,Owned,2,1,No,Closed,0
+LN70204,28946,46,Female,Widowed,Contract,61559,724,123419,118020,120,0,Family Owned,2,1,No,Active,0
+LN70838,31666,39,Female,Married,Self-Employed,90225,755,308527,242963,48,0,Owned,2,1,No,Closed,0
+LN71268,27/07/1969,56,Male,Married,Contract,32676,745,176629,163281,24,0,Company Provided,3,0,No,Active,0
+LN70330,28191,48,Male,Widowed,Contract,54700,0,43844,39521,12,0,owned,3,0,No,Closed,0
+LN70369,20/05/1991,43,Male,Married,Salaried,65807,651,527316,395954,120,1,Family Owned,1,1,No,Closed,0
+LN71386,25/09/1973,52,Female,Married,Salaried,14771,589,453202,335161,84,0,RENTED,2,0,No,Closed,0
+LN70844,24598,58,Male,Divorced,Salaried,108183,621,322999,253581,84,0,Family Owned,2,0,No,Active,0
+LN70096,25/01/1993,32,Male,Divorced,Self-Employed,26020,685,123872,79093,120,1,rented ,1,4,Yes,NPA,1
+LN70018,29/12/1965,60,Male,Widowed,,45609,655,163551,99640,120,1,Family owned,2,4,Yes,Written Off,1
+LN70697,22224,65,Male,Single,,15106,716,1080083,1040492,120,0,Rented,1,1,No,Active,0
+LN71371,22/09/1986,39,Male,Single,Salaried,102059,696,195708,143601,60,0,Family Owned,3,0,No,Active,0
+LN71095,23/05/1997,28,Female,Divorced,Salaried,74483,733,837991,651673,60,0,Owned,1,5,Yes,Restructured,1
+LN71509,36809,25,Male,Single,,0,712,197546,182628,60,0,Owned,2,0,No,Closed,0
+LN70746,31/05/1965,60,Male,Divorced,Salaried,35202,713,295930,181413,60,1,Family owned,2,1,No,Closed,0
+LN71096,13/11/1980,45,Male,Divorced,Self-Employed,34219,692,422744,418071,48,0,Owned,2,8,Yes,Restructured,1
+LN71245,27/03/1973,52,Female,Divorced,,204336,646,323919,276353,48,0,Rented,2,1,No,Active,0
+LN70652,26788,52,Male,Widowed,Self-Employed,33606,717,410083,285071,84,0,Rented,2,1,No,Active,0
+LN71042,29100,46,Female,Divorced,Salaried,10970,0,54714,49284,24,0,Company Provided,1,0,No,Active,0
+LN70541,15/03/1999,26,Female,Married,Salaried,72071,722,413987,407146,120,1,Rented,1,1,No,Active,0
+LN70895,17/07/1987,38,Male,Married,,90348,708,485701,378022,60,1,Family Owned,2,0,No,Closed,0
+LN70822,34521,31,Male,Single,Contract,48211,710,136448,125780,84,1,Family Owned,1,1,No,Closed,0
+LN70254,31240,40,Female,Widowed,Self-Employed,102037,610,75302,71248,120,0,Company Provided,2,0,No,Closed,0
+LN71189,28/10/1981,44,Male,Married,,51988,552,150440,145196,12,3,Rented,3,4,Yes,NPA,1
+LN70326,37110,24,Male,Single,,82902,741,50708,43807,48,3,Family Owned,2,5,No,NPA,1
+LN71449,27/03/1992,33,Male,Divorced,,24890,776,1667501,1114971,24,4,RENTED,2,2,Yes,Written Off,1
+LN70583,22862,63,Female,Divorced,,108470,622,183333,176836,84,1,Rented,2,0,No,Active,0
+LN70562,17/02/1984,41,Male,Married,Salaried,164362,0,445862,435911,120,0,Family Owned,1,1,No,Active,0
+LN71355,33393,34,Female,Single,Salaried,30337,805,1291426,860271,120,0,Family Owned,2,0,No,Active,0
+LN71176,28/08/2000,25,Female,Widowed,,94746,639,76484,73050,24,1,Company Provided,2,7,Yes,Restructured,1
+LN70745,26/03/1963,62,Female,Widowed,,167345,767,257567,188658,60,2,Company Provided,1,1,No,Closed,0
+LN70198,22/08/1976,51,Female,Single,Salaried,55890,664,882771,628172,120,0,Owned,2,4,Yes,NPA,1
+LN71340,25/09/1960,65,Female,Single,Salaried,95618,660,339412,261719,48,0,Family Owned,2,0,No,Closed,0
+LN70967,23961,60,Female,Married,,102747,819,357232,238826,24,0,Family Owned,1,0,No,Active,0
+LN70592,15/01/1999,26,Male,Widowed,Salaried,34283,0,445658,400218,60,0,Rented,2,0,No,Closed,0
+LN71311,24/08/1986,39,Male,Divorced,Contract,44705,629,127167,110250,120,0,Owned,1,1,No,Active,0
+LN70766,28/03/1992,33,Female,Widowed,Self-Employed,28154,758,105183,68663,12,0,Rented,2,1,No,Closed,0
+LN70106,29/09/2002,23,Male,Widowed,Salaried,21327,773,233759,141006,12,0,Owned,2,0,No,Active,0
+LN71545,15/04/1985,40,Male,Divorced,Contract,88846,778,433592,361748,60,1,Family Owned,2,1,No,Closed,0
+LN70810,34518,31,Male,Divorced,Self-Employed,59481,619,60689,56674,12,0,RENTED,2,0,No,Active,0
+LN70660,15/02/1984,41,Female,Married,,54771,847,311099,203052,12,2,Company Provided,1,0,No,Active,0
+LN70430,36627,25,Male,Divorced,Salaried,131322,717,544862,462821,48,1,Owned,1,1,No,Active,0
+LN70782,16/10/1972,53,Male,Divorced,,27651,656,345335,223084,84,0,Rented,3,5,Yes,NPA,1
+LN71478,31/08/1986,39,Female,Married,Self-Employed,13004,809,340010,222381,36,1,Family Owned,1,1,No,Active,0
+LN70553,26725,52,Male,Divorced,Self-Employed,121460,688,192516,155225,36,2,owned,1,0,No,Active,0
+LN70579,21/05/1973,52,Male,Widowed,Self-Employed,63345,577,151969,123665,60,0,Family Owned,1,1,No,Closed,0
+LN95003,16/07/1962,63,Male,Single,,74199,700,73646,72192,24,1,Owned,1,0,No,Closed,0
+LN70327,13/04/2001,24,Female,Married,Salaried,25867,725,390839,348698,48,0,Family owned,2,4,Yes,Restructured,1
+LN71228,29/10/1976,49,Male,Divorced,,48928,0,137069,95023,120,1,Family Owned,3,1,No,Active,0
+LN70791,34336,31,Female,Divorced,Contract,78165,779,262831,175007,36,0,Family Owned,1,1,No,Closed,0
+LN70913,26/03/1969,56,Female,Widowed,Salaried,55561,0,792948,718093,120,1,rented ,2,0,No,Closed,0
+LN70462,31051,40,Female,Single,,25812,645,369115,312065,36,0,RENTED,1,3,Yes,NPA,1
+LN70874,32297,37,Female,Married,Salaried,56228,625,115538,113020,48,0,Owned,2,1,No,Closed,0
+LN71432,23/06/1968,57,Male,Single,Salaried,9823,786,529479,322891,84,1,rented ,1,0,No,Active,0
+LN71121,15/11/1971,54,Male,Married,Salaried,62247,859,146873,107663,60,1,Family Owned,2,1,No,Active,0
+LN70877,24/11/1973,52,Male,Single,Salaried,44753,809,272928,249215,120,1, Owned,2,1,No,Active,0
+LN70943,14/06/1993,23,Female,Widowed,Salaried,84201,653,128863,88407,60,0,RENTED,1,1,No,Active,0
+LN70798,22/11/1965,60,Male,Divorced,Salaried,27371,719,265473,250616,12,0,Company Provided,1,2,Yes,NPA,1
+LN70443,17/08/1997,28,Male,Widowed,Salaried,28223,757,882687,745641,120,0,owned,2,1,No,Closed,0
+LN70837,32850,25,Female,Single,,74460,760,142741,134286,84,2,Owned,3,1,No,Active,0
+LN70577,37592,23,Female,Widowed,Salaried,22348,756,181659,139091,60,0,owned,1,0,No,Active,0
+LN70014,37683,22,Male,Married,Salaried,33895,726,548905,488159,36,2,Family owned,2,4,Yes,Written Off,1
+LN70183,28469,48,Female,Single,Salaried,22466,807,362964,329729,48,0,Family Owned,2,1,No,Active,0
+LN71212,36383,26,Female,Single,Contract,10025,663,126030,122272,48,0,Rented,2,1,No,Active,0
+LN70100,30411,42,Female,Married,Salaried,77942,0,254124,221612,120,1,Rented,1,1,No,Active,0
+LN71495,32846,36,Female,Widowed,,34181,505,192274,155497,120,0,RENTED,1,0,No,Active,0
+LN71515,32210,37,Female,Divorced,Salaried,44631,678,793564,670947,36,1,owned,1,0,No,Closed,0
+LN70334,26/05/1967,58,Female,Divorced,Self-Employed,56176,718,326663,272831,12,1,Owned,1,1,No,Active,0
+LN95059,29466,45,Female,Widowed,Contract,28688,742,93007,76101,36,1,Owned,2,1,No,Closed,0
+LN70448,17/04/1963,62,Male,Single,Self-Employed,78370,690,256984,252817,24,2,Family Owned,2,4,Yes,Written Off,1
+LN70497,26269,54,Male,Widowed,,245324,771,110806,98440,36,1,Company Provided,3,0,No,Closed,0
+LN71464,21/02/1961,64,Female,Married,,92802,0,160113,117412,60,1,Family Owned,2,1,No,Active,0
+LN70802,26/09/1963,62,Male,Divorced,,19282,0,125848,83415,48,0,Owned,1,5,Yes,Restructured,1
+LN71018,23134,62,Male,Divorced,Salaried,29618,771,135871,105532,24,1,Family owned,2,0,No,Active,0
+LN70148,14/04/1986,39,Female,Divorced,Salaried,60981,701,141629,118095,48,2,Owned,3,1,No,Active,0
+LN71337,20/03/1995,30,Male,Married,Salaried,145918,0,85738,72144,48,1,Company Provided,1,3,No,Written Off,1
+LN71584,32787,36,Female,Widowed,,99882,787,105657,101686,48,0,Owned,1,0,No,Closed,0
+LN70200,15/05/1974,51,Male,Widowed,Salaried,15884,854,329008,316129,48,1,Family Owned,2,1,No,Active,0
+LN70076,13/02/1966,59,Female,Single,Contract,21782,634,338565,260403,60,1,Company Provided,1,1,No,Closed,0
+LN70524,32518,36,Male,Widowed,Contract,49033,606,299628,218594,60,2,Owned,3,1,No,Closed,0
+LN70311,35591,28,Male,Widowed,Self-Employed,35107,796,69959,64389,12,1,RENTED,2,0,No,Active,0
+LN71571,17/11/1980,45,Female,Divorced,Contract,111454,0,369223,361781,48,2,Owned,2,1,No,Closed,0
+LN70997,35649,28,Female,Divorced,Contract,31122,674,148340,145046,120,1,Rented,2,0,No,Active,0
+LN70457,30867,41,Male,Widowed,Contract,16175,715,163545,153200,24,0,Company Provided,3,0,No,Closed,0
+LN71522,30286,43,Female,Widowed,Salaried,68201,678,204629,138610,120,2,Family owned,2,1,No,Closed,0
+LN70855,37083,24,Male,Widowed,Salaried,19204,772,716666,480138,24,2,Company Provided,1,5,Yes,NPA,1
+LN70935,26/07/1985,40,Male,Widowed,,22140,0,60941,59178,84,1,owned,1,0,No,Closed,0
+LN71519,24050,60,Female,Married,Self-Employed,48664,0,541264,447557,60,0, Owned,2,0,No,Active,0
+LN70390,25997,54,Female,Widowed,Salaried,159613,666,121066,92840,24,1,Owned,2,0,No,Closed,0
+LN71224,28/02/1965,60,Male,Widowed,Salaried,25740,0,269676,200361,120,0,Company Provided,1,0,No,Active,0
+LN71178,23/01/2003,22,Female,Single,Salaried,35202,0,214756,131545,48,2,RENTED,2,1,No,Closed,0
+LN71532,29/04/1990,35,Male,Single,Salaried,46819,0,349322,243612,12,2,Rented,2,1,No,Active,0
+LN70045,19/04/2002,23,Male,Married,,75356,814,122125,109000,12,3,Company Provided,3,1,No,Active,0
+LN70668,37684,22,Female,Divorced,Salaried,7200000,0,672610,429077,48,0,Rented,1,1,No,Active,0
+LN70590,18/01/1983,42,Female,Single,Salaried,79507,580,434861,370217,60,2,rented ,2,0,No,Closed,0
+LN70130,33455,34,Female,Married,Self-Employed,97487,643,607844,393529,120,0,Owned,1,0,No,Active,0
+LN71595,15/06/1962,63,Male,Single,Self-Employed,33618,764,200849,154912,48,1,Company Provided,3,4,Yes,Restructured,1
+LN71073,27/02/1974,51,Male,Single,,68309,770,76756,71619,48,0,Rented,2,1,No,Active,0
+LN70366,34824,30,Male,Single,Salaried,64714,575,141960,95958,48,1,Owned,2,1,No,Active,0
+LN70703,18/11/1984,41,Female,Married,Salaried,76360,746,176597,106132,36,1,Family owned,1,0,No,Active,0
+LN70999,32147,37,Male,Single,,90779,632,88743,55801,24,0,Company Provided,1,1,No,Closed,0
+LN71518,35042,30,Male,Single,,67965,744,281462,174507,36,1,Company Provided,2,0,No,Closed,0
+LN70504,32939,35,Female,Divorced,Salaried,27452,618,109350,71734,84,1,RENTED,2,1,No,Active,0
+LN70495,30317,42,Male,Divorced,Salaried,8941,613,127577,101796,36,0,Company Provided,1,0,No,Active,0
+LN70485,33878,33,Female,Widowed,Salaried,19359,705,466572,331485,120,2,Rented,3,1,No,Closed,0
+LN70406,25/11/1970,55,Male,Divorced,Salaried,43213,832,107192,94270,36,1,Rented,1,0,No,Active,0
+LN70020,19/08/1976,49,Male,Single,Salaried,61443,726,78112,65992,60,1,Family Owned,2,5,Yes,Restructured,1
+LN71032,23802,60,Male,Divorced,Salaried,13033,648,563738,550934,60,1, Owned,3,1,No,Active,0
+LN70671,26/05/2000,25,Male,Single,Salaried,35324,648,131346,86403,36,0,Company Provided,1,0,No,Active,0
+LN70905,28/09/1995,30,Female,Married,Salaried,58032,849,76572,72100,84,0,Company Provided,1,0,No,Closed,0
+LN71251,36260,26,Female,Divorced,Salaried,26536,764,66172,57141,36,1,Family Owned,1,0,No,Active,0
+LN71172,23843,61,Male,Widowed,Salaried,43989,645,118500,110772,36,0,Company Provided,2,0,No,Active,0
+LN70892,14/07/1990,35,Male,Single,Self-Employed,19893,706,164744,132116,60,1,Company Provided,2,0,No,Closed,0
+LN95047,28/03/1992,33,Female,Widowed,Self-Employed,28154,758,105183,68663,12,0,Rented,2,1,No,Closed,0
+LN70522,14/08/2000,25,Male,Single,,129319,754,287128,276717,84,0, Owned,3,1,No,Closed,0
+LN71266,25335,56,Male,Divorced,,31761,649,1228122,1151423,36,0,Rented,3,2,Yes,Restructured,1
+LN71262,31172,40,Female,Married,,84871,796,110455,70697,36,0,RENTED,2,1,No,Closed,0
+LN70992,37501,23,Female,Divorced,Salaried,40443,734,460751,449503,12,1,Rented,2,0,No,Active,0
+LN70139,33056,35,Male,Widowed,Salaried,30053,829,131188,116976,84,1,Family owned,2,0,No,Closed,0
+LN71188,35280,29,Male,Married,Salaried,47785,590,135773,127984,60,2,Family Owned,2,1,No,Active,0
+LN70543,16/06/1974,51,Female,Divorced,Self-Employed,37596,564,115541,90382,24,0,Family Owned,2,0,No,Active,0
+LN70004,37234,24,Male,Married,Contract,28733,0,321448,276833,120,1,RENTED,2,0,No,Closed,0
+LN71041,28/11/1961,64,Female,Widowed,Self-Employed,41151,606,151353,137714,12,1,rented ,2,1,No,Active,0
+LN71537,37263,23,Female,Single,Salaried,56545,763,358341,216082,48,1,Owned,3,1,No,Closed,0
+LN70903,22/03/1993,32,Female,Widowed,,71975,878,245787,175415,60,0,Owned,1,1,No,Active,0
+LN71353,26/04/1960,65,Female,Single,,50592,668,313474,282949,48,2,Company Provided,2,0,No,Closed,0
+LN70114,32001,38,Male,Divorced,Contract,119438,0,245258,199711,60,0,Company Provided,1,1,No,Active,0
+LN70547,25/12/1978,47,Male,Widowed,,45146,709,488180,358804,120,1,Company Provided,1,0,No,Active,0
+LN70374,17/09/1970,55,Female,Divorced,,32737,685,166662,123536,48,0,Company Provided,3,1,No,Active,0
+LN71211,28035,49,Female,Divorced,Salaried,31000000,738,67937,67539,84,1,Owned,3,1,No,Closed,0
+LN70760,27463,50,Female,Single,,21174,596,180198,160178,120,0,Company Provided,1,0,No,Closed,0
+LN70530,32884,31,Male,Divorced,Salaried,51797,754,106752,86475,120,1,rented ,2,0,No,Active,0
+LN71438,30/07/1982,43,Male,Widowed,Self-Employed,61643,739,178794,157876,36,0,Rented,3,1,No,Closed,0
+LN70245,31356,40,Female,Married,Self-Employed,212494,0,242153,227208,120,0,Company Provided,2,0,No,Active,0
+LN70576,34770,30,Female,Single,Self-Employed,84109,819,130442,104355,36,1,Owned,3,1,No,Closed,0
+LN71191,34708,30,Female,Single,,67198,0,282041,226313,84,2,Company Provided,2,1,No,Active,0
+LN71565,23/10/1975,50,Male,Single,Self-Employed,150922,784,143076,110907,36,2,Owned,2,1,No,Active,0
+LN70917,28582,47,Female,Widowed,Salaried,15078,705,557215,515359,84,1,Company Provided,2,0,No,Closed,0
+LN70392,13/06/1982,43,Male,Married,Contract,73367,751,390831,279976,12,1,Rented,3,1,No,Active,0
+LN70611,29466,45,Female,Widowed,Contract,28688,742,93007,76101,36,1,Owned,2,1,No,Closed,0
+LN70380,33825,33,Female,Divorced,,28831,626,73593,62407,84,0,Family Owned,2,0,No,Active,0
+LN71372,29/12/2000,25,Female,Single,Salaried,33806,889,188286,119552,24,1,Company Provided,2,1,No,Active,0
+LN71477,22/08/1966,59,Male,Widowed,Salaried,22268,748,352432,302472,120,1,Rented,2,1,No,Closed,0
+LN71208,33757,33,Female,Married,Salaried,40162,698,91104,57574,36,0,Owned,2,1,No,Closed,0
+LN70728,30/04/1965,60,Male,Single,Self-Employed,19911,0,76825,60669,48,0,RENTED,1,0,No,Active,0
+LN70854,28/01/1992,33,Male,Widowed,,77209,540,75039,55043,48,1,Family owned,1,0,No,Active,0
+LN71131,14/09/1963,62,Male,Single,,74887,647,145916,130943,84,0,Owned,2,1,No,Closed,0
+LN71161,14/11/2000,25,Female,Divorced,Salaried,30051,784,358754,275347,84,2,Family Owned,1,0,No,Closed,0
+LN71225,22990,63,Male,Divorced,,67710,0,179334,111715,24,0,Family Owned,3,0,No,Closed,0
+LN71403,20/03/1989,36,Female,Divorced,Salaried,60516,819,474871,454981,84,0,Company Provided,1,0,No,Closed,0
+LN71558,21/01/1992,33,Female,Single,,43197,719,358992,343092,48,1,Rented,3,1,No,Closed,0
+LN70358,13/09/1960,65,Male,Single,Contract,70174,700,103866,71082,24,0,Rented,1,1,No,Closed,0
+LN70564,36504,26,Female,Widowed,Salaried,8000,621,299647,256321,48,3,Company Provided,2,7,Yes,Written Off,1
+LN95005,33736,33,Male,Married,Salaried,14212,888,331568,312092,48,0,Owned,3,2,Yes,NPA,1
+LN71160,31118,40,Male,Married,Self-Employed,45000000,674,336224,258829,120,0,Family Owned,2,0,No,Active,0
+LN71142,34367,36,Female,Single,Self-Employed,22635,689,162345,138375,120,1,rented ,2,1,No,Closed,0
+LN71076,20/11/1992,33,Male,Widowed,,33715,815,152601,110661,120,1,Owned,3,0,No,Active,0
+LN70271,26/07/1968,57,Female,Divorced,Salaried,16823,690,773758,661219,36,0,Company Provided,2,5,No,Written Off,1
+LN71539,14/02/1986,39,Male,Divorced,Salaried,51509,579,69869,65641,36,1,Company Provided,2,1,No,Active,0
+LN71407,35103,29,Male,Married,Salaried,18724,673,659330,396387,120,0,Owned,3,0,No,Closed,0
+LN71529,14/05/1989,36,Male,Widowed,,60955,777,215488,159508,84,0,Rented,2,0,No,Closed,0
+LN71246,16/03/1971,54,Male,Divorced,Contract,58841,809,270603,198362,36,1,Company Provided,1,0,No,Active,0
+LN70398,18/05/1998,28,Female,Single,Salaried,62960,746,582825,430038,120,1,Family Owned,2,7,Yes,Restructured,1
+LN70035,13/02/1962,63,Female,Divorced,,28029,705,193022,178548,120,1,Family Owned,2,0,No,Closed,0
+LN70050,19/05/1995,30,Female,Single,,54347,627,110068,85436,60,0,Owned,1,0,No,Closed,0
+LN70818,23/07/1974,51,Male,Divorced,Salaried,78583,778,324438,205990,12,1,rented ,2,1,No,Closed,0
+LN95019,28592,47,Male,Widowed,Salaried,49776,618,745480,665171,60,0,owned,3,1,No,Active,0
+LN70125,30/05/1992,40,Male,Widowed,,93011,707,358683,303237,24,2,Owned,2,0,No,Active,0
+LN71002,27/02/2003,22,Female,Divorced,Salaried,76740,652,953170,597092,24,1,Family Owned,2,1,No,Active,0
+LN70596,24474,58,Female,Married,Salaried,18457,883,127421,125306,36,0,Family Owned,3,8,Yes,Restructured,1
+LN70801,25/03/1969,56,Male,Married,,74462,676,223064,214056,120,0,Family Owned,2,1,No,Closed,0
+LN95040,28/10/1981,44,Male,Married,,51988,552,150440,145196,12,3,Rented,3,4,Yes,NPA,1
+LN70218,19/10/1984,41,Female,Divorced,Salaried,94703,734,179474,135107,24,1,Family Owned,3,1,No,Active,0
+LN70584,15/07/1993,29,Male,Widowed,Self-Employed,34700,685,62637,54000,48,0,Rented,3,0,No,Active,0
+LN70682,26/12/1993,32,Female,Widowed,Self-Employed,22815,0,89216,67489,84,1,Family Owned,1,0,No,Active,0
+LN70714,13/11/1980,45,Male,Single,Salaried,49366,648,196780,120333,24,0,Company Provided,2,1,No,Active,0
+LN70229,14/10/1987,38,Female,Divorced,,50878,803,468281,409067,24,2,Company Provided,1,2,No,Written Off,1
+LN71091,22863,63,Male,Widowed,Salaried,47509,892,232575,214449,60,2,Rented,2,1,No,Active,0
+LN71512,29382,45,Female,Married,Salaried,43671,0,305992,278512,36,1,Rented,3,1,No,Active,0
+LN70600,30689,41,Male,Widowed,,69097,683,202083,164037,48,1,Owned,1,1,No,Closed,0
+LN71264,25/01/1976,49,Male,Single,Self-Employed,39927,556,292850,229804,120,1,Rented,2,8,No,NPA,1
+LN70340,25607,55,Female,Divorced,Self-Employed,19462,771,212683,178800,84,0,Family Owned,1,0,No,Active,0
+LN71144,30507,42,Female,Widowed,,172346,651,60034,38738,48,3,Rented,3,0,No,Active,0
+LN70239,30/12/1966,59,Female,Single,,75581,0,33159,20984,12,1,Company Provided,2,1,No,Active,0
+LN70820,15/04/2001,24,Female,Widowed,Self-Employed,48238,690,181062,110632,60,0,Family owned,3,0,No,Closed,0
+LN71247,18/12/1977,48,Female,Divorced,,23652,650,194212,147953,84,0,Family Owned,2,0,No,Closed,0
+LN71279,23932,60,Male,Married,,28781,675,474512,470331,48,1,rented ,2,1,No,Closed,0
+LN71394,26582,53,Male,Married,,45303,750,488933,388923,48,0, Owned,2,1,No,Closed,0
+LN71549,25/11/2002,23,Male,Single,Self-Employed,75747,0,321996,211057,84,1,Family Owned,1,0,No,Closed,0
+LN70113,23417,61,Male,Widowed,,46199,772,247665,212827,60,0,Family owned,2,0,No,Active,0
+LN95069,24/06/1970,55,Male,Married,Salaried,130743,681,284261,245652,60,0,Family Owned,2,1,No,Closed,0
+LN70438,24/07/1976,49,Female,Married,,34797,787,169352,121827,48,1,Rented,3,0,No,Closed,0
+LN95050,16/12/1966,59,Female,Widowed,,47854,717,782587,507276,36,0,owned,2,0,No,Closed,0
+LN71207,22775,63,Female,Widowed,Salaried,26945,743,94639,80658,36,0,Rented,2,1,No,Active,0
+LN95043,20/12/1965,60,Male,Widowed,Self-Employed,65870,900,352014,240022,48,0,Rented,1,0,No,Active,0
+LN70945,16/12/1979,46,Male,Widowed,Salaried,9230,716,330512,278458,48,1,Family owned,3,3,No,Restructured,1
+LN70411,20/06/1968,57,Male,Married,Salaried,15916,828,245932,235338,60,0,Family owned,1,0,No,Active,0
+LN71034,24111,59,Female,Divorced,Contract,85026,822,502178,361855,48,1,Company Provided,3,0,No,Closed,0
+LN71195,31571,39,Female,Married,Salaried,38235,863,385016,270070,24,1,Company Provided,2,0,No,Active,0
+LN70578,15/10/1971,54,Male,Widowed,Contract,20495,0,173610,156515,120,0,Company Provided,1,1,No,Closed,0
+LN71507,22/12/1980,45,Female,Single,Self-Employed,28426,639,487821,483224,48,1,rented ,1,1,No,Active,0
+LN70531,25304,56,Male,Single,,90417,633,74082,72882,60,0,owned,1,1,No,Active,0
+LN70538,27/02/1963,62,Male,Widowed,Contract,68103,672,255696,226324,48,1,Family Owned,2,0,No,Active,0
+LN70276,27733,50,Male,Widowed,Salaried,20267,554,66241,42639,48,1,Rented,1,7,Yes,NPA,1
+LN71379,16/12/1972,53,Male,Divorced,Self-Employed,27594,557,76134,64251,60,1,Family Owned,2,1,No,Active,0
+LN70729,14/01/1982,43,Female,Married,Salaried,77913,695,403952,259173,120,2,Company Provided,2,1,No,Closed,0
+LN70535,23714,61,Male,Single,,50484,628,329921,312564,48,0,Rented,2,0,No,Closed,0
+LN70537,18/12/1963,62,Male,Widowed,,48156,725,142165,111501,48,3,Family Owned,2,0,No,Closed,0
+LN70689,22/03/1971,54,Male,Single,Salaried,13110,728,579756,447906,12,2,Family Owned,1,4,Yes,NPA,1
+LN70831,24/01/1998,27,Female,Widowed,,39310,685,84272,73621,60,1,Owned,1,0,No,Active,0
+LN70492,23418,61,Male,Married,Contract,62929,796,68527,51746,48,1,Company Provided,3,1,No,Active,0
+LN70235,23/07/1969,56,Male,Divorced,Contract,49091,0,156584,118428,12,1,rented ,1,6,Yes,NPA,1
+LN70859,22/02/1969,56,Male,Widowed,Salaried,100383,665,469861,319592,48,1,Rented,2,0,No,Active,0
+LN70043,13/08/1998,27,Male,Married,Self-Employed,108083,699,436172,414211,12,0,Company Provided,1,1,No,Closed,0
+LN70879,18/05/1997,28,Female,Widowed,Salaried,34841,616,153904,149468,36,0,Company Provided,3,0,No,Active,0
+LN71344,28/03/1961,64,Male,Married,Self-Employed,23097,714,229349,207940,24,1,Family Owned,1,1,No,Active,0
+LN70787,18/03/1969,56,Female,Single,Salaried,39140,716,130404,100305,60,0,Company Provided,2,0,No,Active,0
+LN70692,24997,57,Female,Widowed,Self-Employed,32611,689,137062,124387,48,1,Rented,1,1,No,Active,0
+LN70323,30/03/1990,35,Female,Single,Salaried,22794,0,261504,157014,60,0,Family Owned,1,0,No,Closed,0
+LN70342,20/02/2000,25,Male,Single,Salaried,73967,710,688135,582839,36,0,Owned,1,1,No,Closed,0
+LN70638,20/12/1981,34,Male,Divorced,,80232,801,412287,346956,36,0,RENTED,2,0,No,Closed,0
+LN70961,20/06/1982,43,Male,Widowed,,149102,0,170932,147800,120,1,Family Owned,2,1,No,Closed,0
+LN70558,35037,30,Male,Single,,47838,703,121823,73133,84,1,rented ,2,1,No,Active,0
+LN70805,29/07/1987,38,Female,Single,Salaried,21524,806,146556,144529,12,0,Rented,1,0,No,Closed,0
+LN70542,27/02/1974,57,Male,Widowed,,29868,725,184401,181238,120,1,Company Provided,1,0,No,Active,0
+LN70765,31107,40,Male,Widowed,Salaried,31193,767,154542,106796,24,1,Company Provided,1,0,No,Closed,0
+LN70367,26/06/1978,47,Female,Married,,25597,689,73384,50416,48,1,Owned,3,0,No,Closed,0
+LN71205,29653,44,Male,Divorced,,50814,0,253988,233569,120,1,Company Provided,2,1,No,Active,0
+LN71368,13/04/1964,61,Female,Divorced,Salaried,60445,581,191160,160567,60,1,Family Owned,1,1,No,Closed,0
+LN70691,19/02/1986,39,Male,Widowed,Self-Employed,24673,749,207215,172588,12,0,Company Provided,2,1,No,Active,0
+LN71213,24/01/1963,62,Male,Divorced,,51818,675,413631,337137,12,0,Company Provided,1,1,No,Active,0
+LN70215,13/09/1985,40,Male,Single,Salaried,12994,745,358618,221215,36,1, Owned,2,0,No,Active,0
+LN70310,26492,53,Female,Married,Salaried,44258,712,123997,115805,24,0,Family Owned,2,1,No,Active,0
+LN70088,24/06/1964,61,Female,Divorced,Self-Employed,71192,785,84070,68903,84,3,Rented,2,0,No,Closed,0
+LN70127,22987,63,Male,Single,Salaried,50279,800,213265,141311,60,2,Owned,2,1,No,Closed,0
+LN71369,34518,31,Male,Widowed,,39828,753,160398,159569,36,1,Family Owned,1,7,Yes,NPA,1
+LN70165,28/01/1969,56,Female,Single,,21910,610,122847,77668,84,2,Family Owned,2,0,No,Closed,0
+LN70305,35466,28,Male,Widowed,,55200,669,76830,76718,48,3,Company Provided,1,1,No,Active,0
+LN70237,17/04/1981,44,Male,Married,Self-Employed,60965,802,146540,89572,120,1,Rented,3,0,No,Closed,0
+LN70405,36139,27,Male,Divorced,Salaried,60724,0,25000,18425,48,0,Owned,3,1,No,Closed,0
+LN70510,24/06/1999,26,Male,Single,Salaried,24464,0,212362,192955,120,1,Family Owned,1,0,No,Active,0
+LN71566,26/04/1983,42,Male,Widowed,Contract,12500000,728,52885,46458,84,1,Rented,2,3,Yes,NPA,1
+LN70208,34954,30,Female,Single,Self-Employed,74658,698,598677,376495,12,0,Family Owned,1,2,Yes,Written Off,1
+LN71081,24139,59,Female,Widowed,Self-Employed,32907,0,495241,472004,48,1,Family Owned,2,1,No,Closed,0
+LN71541,28866,46,Male,Widowed,Salaried,33709,739,550854,418109,24,0,Family Owned,1,0,No,Closed,0
+LN70179,22/10/1986,39,Female,Single,Salaried,19050,742,185780,119674,36,1,Rented,3,1,No,Active,0
+LN70656,29902,44,Female,Married,,21054,785,503217,418380,60,0,Company Provided,2,0,No,Active,0
+LN70124,22/08/1979,46,Male,Single,Contract,20486,692,83809,75502,84,0,Owned,2,1,No,Active,0
+LN70030,27/11/1995,30,Female,Married,,18423,759,55900,43891,60,0,Rented,2,1,No,Active,0
+LN71439,27/05/1990,35,Female,Single,,77937,0,273539,247710,60,3,Rented,1,1,No,Closed,0
+LN71461,23/02/1963,62,Male,Widowed,Salaried,59266,812,247430,209385,48,0,rented ,3,1,No,Active,0
+LN95044,25972,54,Female,Single,Salaried,54869,821,150407,118097,36,2,Rented,1,1,No,Active,0
+LN71301,29109,46,Male,Widowed,,56313,840,1107190,675229,120,3,Family Owned,1,0,No,Closed,0
+LN70893,18/05/1986,39,Male,Single,,23170,759,255908,242200,48,0,Owned,3,1,No,Closed,0
+LN71534,19/02/2002,23,Female,Divorced,Salaried,15344,757,228577,215036,48,0,Company Provided,1,1,No,Active,0
+LN70633,29408,45,Female,Married,Contract,40001,669,317290,280836,24,0,Family Owned,2,3,Yes,NPA,1
+LN70246,29069,46,Male,Married,Salaried,15668,778,70941,58074,84,3,Rented,2,1,No,Active,0
+LN71427,36836,25,Female,Married,Salaried,73558,0,137191,87754,12,2,Family owned,2,8,Yes,Restructured,1
+LN70534,18/03/1976,49,Male,Married,Self-Employed,36931,692,433476,353068,36,0,Family Owned,1,0,No,Active,0
+LN71313,36071,27,Male,Single,Salaried,36556,700,217117,170896,24,1,RENTED,3,0,No,Closed,0
+LN71028,25082,57,Female,Divorced,Salaried,34741,584,761968,487042,60,1,Owned,1,0,No,Closed,0
+LN70619,19/03/1985,40,Male,Single,Salaried,51195,746,238968,170155,36,1,Family Owned,1,1,No,Closed,0
+LN70978,33421,34,Male,Divorced,Salaried,37057,569,93019,58856,36,0,Family owned,2,0,No,Closed,0
+LN70233,23469,61,Male,Widowed,Salaried,28551,717,77999,55231,84,1,Owned,3,5,Yes,Written Off,1
+LN70673,22557,64,Female,Married,Salaried,27970,734,194560,134167,36,1,Rented,1,0,No,Active,0
+LN71007,20/03/1971,54,Male,Single,Salaried,61150,853,296107,261939,24,1,Rented,2,0,No,Closed,0
+LN70669,20/08/1987,38,Male,Single,,36733,873,135358,108718,24,0,RENTED,2,1,No,Closed,0
+LN71567,15/06/1967,58,Female,Married,Contract,23138,701,169770,165846,60,1,Owned,1,0,No,Active,0
+LN70365,34639,30,Male,Divorced,Salaried,186384,633,311413,212190,36,1,Owned,2,1,No,Closed,0
+LN70420,26/02/1998,27,Female,Divorced,Salaried,121261,737,366958,362124,84,2,Company Provided,2,1,No,Closed,0
+LN71164,22/10/1965,60,Female,Widowed,,26077,631,162401,158293,36,3,Owned,2,1,No,Active,0
+LN95010,23714,61,Male,Single,,50484,628,329921,312564,48,0,Rented,2,0,No,Closed,0
+LN70836,24995,57,Male,Married,Contract,111917,661,252721,200024,12,2,Owned,2,1,No,Closed,0
+LN70842,30142,43,Male,Married,Self-Employed,78848,626,279983,251230,60,0,Company Provided,1,0,No,Closed,0
+LN70262,32816,36,Male,Married,,25105,849,154532,109450,12,2,Family Owned,1,1,No,Active,0
+LN71119,17/09/1965,60,Male,Married,,24260,629,144726,126988,48,0,Family Owned,3,0,No,Closed,0
+LN71133,29/01/1986,39,Male,Single,Salaried,38334,0,289681,185678,24,0,Company Provided,1,0,No,Active,0
+LN70066,36439,26,Male,Single,,35133,664,175435,148608,12,2,Family owned,1,2,Yes,NPA,1
+LN71296,27/03/1995,30,Male,Divorced,,67671,548,133097,114232,12,1,Rented,2,0,No,Closed,0
+LN70749,23/11/1964,61,Female,Married,Salaried,53083,670,245450,173331,36,2,Family Owned,2,1,No,Closed,0
+LN70923,28/07/1978,47,Male,Single,Salaried,66705,739,255454,233527,120,1,Family Owned,1,0,No,Active,0
+LN70764,15/01/1986,41,Female,Divorced,Self-Employed,100491,648,100937,99696,120,0,Family Owned,3,1,No,Closed,0
+LN71217,31017,41,Female,Divorced,,43931,768,105009,70928,120,1, Owned,1,1,No,Closed,0
+LN70909,29963,43,Female,Married,Salaried,73448,772,278416,224917,120,0,Owned,3,6,Yes,NPA,1
+LN71037,32874,35,Female,Single,Salaried,38158,724,42391,29607,84,0,Rented,2,0,No,Active,0
+LN71094,30660,42,Male,Single,Salaried,14564,737,586256,418035,12,0,Family owned,1,3,Yes,Written Off,1
+LN71376,25/06/2000,25,Male,Single,Self-Employed,21121,658,124927,106331,120,0,RENTED,2,1,No,Active,0
+LN70727,32144,37,Female,Married,Salaried,17675,557,567715,448939,48,1,Company Provided,2,0,No,Active,0
+LN70217,26/02/1960,65,Male,Married,Self-Employed,30360,0,60079,45715,36,3,Rented,2,0,No,Closed,0
+LN71528,26512,53,Female,Widowed,Salaried,22382,594,34170,31025,12,1,Family Owned,2,0,No,Closed,0
+LN70863,30358,42,Female,Single,Salaried,25792,762,472105,327990,36,0,Owned,3,0,No,Active,0
+LN70505,30/05/1971,54,Male,Divorced,Self-Employed,36080,738,138390,90835,48,1,Rented,2,1,No,Active,0
+LN70328,29078,46,Female,Single,Salaried,40049,0,218288,167136,12,0,Company Provided,2,0,No,Active,0
+LN71332,23226,62,Male,Divorced,,31477,727,84119,65201,48,1,Rented,2,1,No,Active,0
+LN71434,25/03/1965,60,Female,Widowed,Salaried,81729,0,31667,29131,60,2,Family Owned,2,1,No,Closed,0
+LN70475,14/06/1982,43,Male,Divorced,,51609,612,58962,44667,120,0,Rented,3,1,No,Active,0
+LN70587,19/05/1980,45,Female,Widowed,,17949,579,134891,106442,60,0,Rented,2,1,No,Active,0
+LN70084,13/07/1997,28,Female,Divorced,Contract,127247,478,87746,62752,120,1,Rented,2,1,No,Active,0
+LN70306,15/03/1975,50,Male,Married,Salaried,121221,570,556487,345973,12,0,Family owned,3,1,No,Active,0
+LN71587,17/07/1968,57,Male,Widowed,Salaried,22429,776,82286,53049,120,1,Rented,2,0,No,Active,0
+LN70910,20/09/1996,29,Female,Married,Contract,149237,727,349307,327247,84,2,Company Provided,1,1,No,Active,0
+LN70861,24/04/1963,62,Male,Divorced,Salaried,60307,0,380535,245561,24,0,Family Owned,2,0,No,Closed,0
+LN71374,13/03/1970,55,Female,Widowed,Salaried,51129,789,114135,85116,36,0,Rented,1,0,No,Active,0
+LN70196,27/08/1981,44,Male,Widowed,Contract,73200,900,75787,66888,60,0,Owned,2,0,No,Active,0
+LN71441,31/05/1976,49,Male,Single,Self-Employed,42776,694,58572,48952,36,1,RENTED,2,0,No,Active,0
+LN70260,23/07/1978,47,Male,Widowed,Self-Employed,13306,675,308511,244408,24,3,Company Provided,2,7,Yes,NPA,1
+LN70498,19/08/1975,50,Male,Married,Salaried,105314,763,415233,256406,48,0,Owned,2,0,No,Active,0
+LN70329,30/09/1979,46,Female,Widowed,Salaried,73946,813,47369,29338,36,0,Family Owned,1,1,No,Active,0
+LN70784,16/07/1965,60,Female,Married,Contract,33618,719,125408,93467,12,3,owned,2,1,No,Active,0
+LN70482,16/11/1981,44,Female,Married,,12273,667,46566,30182,36,1,Company Provided,2,1,No,Active,0
+LN70338,20/05/1973,52,Male,Divorced,,120414,787,69356,65496,84,1,Owned,2,0,No,Closed,0
+LN70711,26578,53,Male,Single,Salaried,49338,800,439052,328008,24,0,Owned,2,1,No,Active,0
+LN71127,22925,63,Male,Married,,28912,636,327180,310464,48,1,Rented,2,0,No,Active,0
+LN70989,27250,51,Female,Married,,31137,688,366207,268961,60,1,Rented,2,1,No,Closed,0
+LN70769,34338,43,Male,Divorced,Salaried,48732,872,289334,212677,24,0,Company Provided,2,1,No,Active,0
+LN70601,26/06/1962,63,Male,Divorced,Self-Employed,47533,580,264374,210248,60,0,Family Owned,1,5,No,Restructured,1
+LN70681,21/08/1993,32,Male,Widowed,Self-Employed,92068,706,142710,136853,36,2,Company Provided,2,1,No,Active,0
+LN70185,30804,41,Male,Single,Salaried,44615,674,284998,208529,48,1,owned,3,3,No,NPA,1
+LN70363,36592,25,Female,Widowed,Self-Employed,119635,678,279175,205541,60,3,Owned,1,1,No,Closed,0
+LN70981,30417,42,Female,Married,,129715,720,87475,67414,120,0,Family Owned,3,0,No,Active,0
+LN70062,20/02/1997,28,Male,Married,Salaried,13154,699,160007,112698,60,2,Family Owned,1,0,No,Active,0
+LN70160,30/05/1978,47,Male,Widowed,,154309,777,82081,73450,24,1, Owned,1,0,No,Closed,0
+LN70281,30082,43,Male,Married,,19867,711,131878,81639,24,0,Owned,1,1,No,Active,0
+LN71370,22/07/1999,26,Male,Single,Salaried,19501,721,354105,232294,120,0,Company Provided,2,0,No,Active,0
+LN71542,13/10/1973,52,Male,Single,Salaried,28201,597,125556,94529,60,0,Family Owned,2,0,No,Closed,0
+LN71012,30/12/1984,31,Female,Single,Self-Employed,43736,636,495788,406928,84,1,Company Provided,3,7,Yes,Written Off,1
+LN71179,29045,46,Male,Single,Salaried,25618,677,53058,39622,36,0, Owned,1,0,No,Closed,0
+LN71204,13/11/2001,24,Male,Single,Salaried,61675,698,105994,82832,60,0,Rented,1,0,No,Closed,0
+LN70751,21/10/1960,65,Female,Widowed,Self-Employed,8000,762,274986,230074,60,1,Family owned,2,5,Yes,Restructured,1
+LN70057,34886,30,Male,Widowed,Salaried,27448,900,82179,50525,120,0,Family Owned,2,0,No,Active,0
+LN71284,22/02/1971,54,Female,Single,Self-Employed,25989,629,118584,88968,24,0,owned,2,1,No,Active,0
+LN95055,13/09/1997,28,Male,Married,Contract,21464,671,345895,298728,84,2,Family Owned,1,6,Yes,Restructured,1
+LN70288,29197,46,Female,Married,,100346,638,321549,235019,12,0,Company Provided,1,0,No,Active,0
+LN70226,24/01/1968,57,Female,Married,Salaried,61048,708,146790,93098,120,1,Family owned,3,0,No,Active,0
+LN70515,31/03/1989,36,Male,Married,Self-Employed,25682,640,471196,293048,12,0,Company Provided,1,8,Yes,Written Off,1
+LN70954,15/10/1964,61,Male,Single,Self-Employed,48087,756,134560,90797,120,2,owned,2,1,No,Closed,0
+LN71328,29624,54,Male,Divorced,Self-Employed,29791,512,327657,312999,12,0,Owned,2,8,Yes,NPA,1
+LN70627,22253,65,Male,Widowed,Salaried,120800,768,76420,73261,24,2,owned,2,0,No,Active,0
+LN95074,18/05/1998,28,Female,Single,Salaried,62960,746,582825,430038,120,1,Family Owned,2,7,Yes,Restructured,1
+LN70684,31/05/1982,43,Male,Divorced,Salaried,31567,634,67601,47558,84,1,Family Owned,1,0,No,Closed,0
+LN70544,27/02/1971,54,Female,Married,Salaried,16322,671,586569,471702,12,1,Company Provided,2,7,Yes,Restructured,1
+LN70973,25909,55,Male,Divorced,Contract,18242,719,227575,189114,84,1,Family Owned,1,0,No,Closed,0
+LN70982,23838,60,Female,Single,Self-Employed,66368,758,50410,46267,24,1,Family Owned,1,1,No,Active,0
+LN70194,26/08/1983,42,Female,Divorced,Salaried,37542,881,377965,245968,60,1,Family Owned,1,1,No,Active,0
+LN70488,17/03/1961,64,Male,Married,Salaried,69907,767,381248,254738,48,0, Owned,1,0,No,Closed,0
+LN70501,34982,30,Male,Single,Salaried,23412,768,1053736,674567,60,2,Owned,2,1,No,Active,0
+LN95014,15/02/1962,63,Female,Single,Self-Employed,142951,657,1021011,772067,36,0,Company Provided,2,0,No,Active,0
+LN70083,22/02/2001,24,Female,Married,Salaried,39298,703,91613,83214,12,0,Owned,1,0,No,Closed,0
+LN70754,29891,44,Female,Married,Salaried,110873,590,140504,109036,120,0,Owned,2,0,No,Active,0
+LN70688,20/02/1968,57,Female,Single,Self-Employed,24348,710,383101,294623,36,0,Company Provided,1,0,No,Closed,0
+LN70089,33249,34,Male,Divorced,Self-Employed,38294,821,32556,30924,24,1,Family Owned,1,1,No,Closed,0
+LN71089,33097,36,Female,Divorced,Salaried,22381,730,167891,125896,60,0,Rented,2,0,No,Closed,0
+LN71562,24/02/1963,62,Male,Widowed,Contract,44256,690,264114,225576,48,0,Family Owned,3,1,No,Active,0
+LN70487,26/01/1976,49,Male,Married,Self-Employed,16483,769,111086,69736,48,0,Owned,3,0,No,Closed,0
+LN70036,16/03/1984,41,Male,Married,Salaried,59845,751,198407,156650,84,1,Company Provided,1,1,No,Active,0
+LN71214,25026,57,Female,Divorced,Self-Employed,73479,870,255725,251802,24,1,Rented,1,0,No,Active,0
+LN71599,18/01/1984,41,Female,Married,Self-Employed,43367,761,295785,291424,84,2,Rented,2,1,No,Closed,0
+LN71052,20/03/2002,23,Male,Single,Salaried,177080,756,304133,292390,36,0,owned,1,0,No,Active,0
+LN71056,27342,51,Female,Divorced,Salaried,47812,670,286723,253463,120,2,Owned,2,4,Yes,Restructured,1
+LN70631,28/04/1990,35,Female,Divorced,,33138,796,108108,99463,84,0,Owned,3,1,No,Closed,0
+LN70343,22678,63,Male,Married,Contract,51263,727,75164,71469,24,3,Owned,1,0,No,Active,0
+LN71573,22/08/1974,51,Female,Married,,64038,606,161795,109649,84,2,Company Provided,2,6,Yes,Written Off,1
+LN70502,24780,58,Female,Single,Salaried,34729,733,197224,139916,48,2,Owned,2,0,No,Active,0
+LN70047,36837,25,Female,Widowed,,48924,642,485474,385563,48,0,Owned,1,0,No,Closed,0
+LN70736,20/02/1984,41,Male,Divorced,Self-Employed,20134,745,150174,133397,24,3,Company Provided,1,1,No,Active,0
+LN70348,26485,53,Female,Widowed,Self-Employed,34847,629,193295,129884,36,2,RENTED,3,0,No,Closed,0
+LN95042,35310,29,Male,Married,,48826,0,864543,773859,120,1,Family Owned,1,0,No,Closed,0
+LN70413,34610,31,Male,Single,Salaried,57216,690,528569,471132,48,0,rented ,2,0,No,Closed,0
+LN70331,23/10/2001,24,Male,Married,Self-Employed,70240,756,155647,115674,84,3,Company Provided,1,1,No,Active,0
+LN71358,24/06/1976,57,Male,Widowed,,41873,670,79476,71155,48,2,Company Provided,2,8,Yes,NPA,1
+LN70313,17/02/1986,39,Male,Widowed,Salaried,15547,0,372561,354620,120,0,Company Provided,2,6,No,NPA,1
+LN70599,25850,55,Male,Single,Salaried,27141,0,283450,213248,24,1,Rented,1,2,Yes,Restructured,1
+LN71540,24294,59,Female,Married,Salaried,46699,748,286178,243845,120,0,Rented,3,0,No,Active,0
+LN70489,33271,34,Male,Married,,61640,899,350352,316762,84,0,Family Owned,2,0,No,Active,0
+LN71057,17/09/1970,59,Female,Married,,68458,658,273748,168066,24,0,Owned,3,0,No,Active,0
+LN70630,17/02/1965,60,Male,Single,Self-Employed,27280,729,135983,107531,36,0,Owned,2,1,No,Active,0
+LN70486,26/11/1966,59,Male,Married,,75770,780,1194318,1032750,48,1,Owned,2,1,No,Closed,0
+LN70588,21/01/2000,25,Female,Single,,60912,597,258300,208309,36,2,Owned,3,3,No,Written Off,1
+LN70087,26879,52,Female,Divorced,Salaried,42269,692,284489,187795,60,1,Rented,2,0,No,Active,0
+LN71445,30600,42,Female,Divorced,,37363,687,343384,283483,48,0,Family Owned,2,0,No,Closed,0
+LN70163,23/08/1987,38,Male,Married,Salaried,196515,771,515750,344780,12,1,Rented,3,4,No,NPA,1
+LN71448,27/11/1974,51,Male,Widowed,Salaried,65735,810,522677,324760,24,0,Family Owned,1,0,No,Closed,0
+LN95035,36627,25,Male,Divorced,Salaried,131322,717,544862,462821,48,1,Owned,1,1,No,Active,0
+LN71322,29/03/1983,42,Male,Divorced,,77123,883,984783,661974,84,1,Rented,2,1,No,Closed,0
+LN70029,31/05/1979,46,Male,Divorced,Salaried,22753,689,340536,320075,48,0,Owned,1,1,No,Closed,0
+LN70317,23200,62,Female,Widowed,Contract,42625,639,319855,239262,12,2,Rented,1,1,No,Closed,0
+LN71329,25/04/1993,32,Male,Married,Salaried,35432,0,301644,300156,48,0,owned,2,1,No,Closed,0
+LN71074,20/10/1978,47,Female,Widowed,Salaried,51994,0,283910,189936,120,1,Rented,2,1,No,Closed,0
+LN70793,14/10/1989,36,Female,Single,Contract,23785,773,148103,126666,60,0,Owned,2,0,No,Closed,0
+LN70256,16/01/1998,27,Female,Widowed,,23394,619,826923,704305,24,3,Rented,2,5,Yes,Written Off,1
+LN70862,26/04/1981,44,Male,Widowed,Salaried,32582,900,365377,240439,120,0, Owned,1,0,No,Active,0
+LN70167,29589,44,Female,Married,,59215,785,103211,71433,84,1,Family Owned,3,1,No,Closed,0
+LN70021,32846,36,Male,Divorced,Contract,73270,845,124790,114233,84,1,Company Provided,3,0,No,Closed,0
+LN71389,30/12/1974,51,Female,Divorced,Salaried,109483,596,284082,240460,12,1,RENTED,1,1,No,Active,0
+LN70775,33859,33,Female,Single,Salaried,20144,622,27584,27478,12,1,Company Provided,2,1,No,Closed,0
+LN70781,29/12/1966,59,Male,Divorced,Contract,57043,846,179353,127328,60,0,Family Owned,1,0,No,Active,0
+LN71051,30692,41,Male,Widowed,,51885,837,762308,591038,36,0,Company Provided,1,1,No,Active,0
+LN71502,28/08/1971,54,Female,Widowed,Salaried,25130,705,234257,164231,24,0,Owned,1,1,No,Active,0
+LN70991,23072,64,Female,Widowed,Self-Employed,40872,740,306056,249002,60,0,Family Owned,1,0,No,Active,0
+LN71183,13/01/1968,57,Female,Divorced,,41527,779,162112,116086,36,2,Rented,2,1,No,Active,0
+LN70309,25/05/2002,23,Female,Single,Self-Employed,11996,667,63026,52595,120,0,Owned,2,1,No,Closed,0
+LN71346,28284,48,Female,Married,Salaried,20798,553,166979,131270,60,1,Family Owned,1,0,No,Active,0
+LN71173,25/04/1960,65,Male,Single,,88094,653,162431,103228,48,1,Owned,1,5,No,Written Off,1
+LN70921,23287,69,Female,Divorced,,57145,616,63946,49425,12,2,Rented,2,6,Yes,Written Off,1
+LN70870,26/04/1971,54,Female,Divorced,,128413,592,252683,213089,60,3,Company Provided,2,8,Yes,Written Off,1
+LN70335,17/06/1970,51,Female,Married,Salaried,27551,754,583171,499816,24,2,Company Provided,2,0,No,Active,0
+LN70785,28/05/2000,34,Female,Single,Salaried,36862,708,258003,224804,84,2,owned,1,0,No,Closed,0
+LN70554,28/01/2000,25,Female,Divorced,Salaried,72153,758,365749,237181,12,0,Owned,3,1,No,Active,0
+LN70213,28/02/1987,38,Male,Divorced,,31121,0,558323,486974,36,0,Rented,2,6,No,NPA,1
+LN71278,24/06/1985,40,Male,Widowed,Self-Employed,20335,727,407466,285939,120,2,Company Provided,2,1,No,Closed,0
+LN71104,34609,31,Male,Single,,17181,0,323646,296599,84,0,Family Owned,3,1,No,Closed,0
+LN95018,28683,47,Female,Widowed,,24245,760,210873,143374,120,0,Rented,2,1,No,Closed,0
+LN70717,27/09/2002,23,Female,Divorced,Contract,110426,712,427641,285375,60,1,Owned,3,1,No,Active,0
+LN71283,13/11/1994,31,Male,Single,Salaried,18868,897,246727,201410,24,2,Rented,1,0,No,Closed,0
+LN70823,25/01/1983,42,Female,Single,Salaried,46635,729,192250,115941,84,0,rented ,2,0,No,Closed,0
+LN70934,34275,32,Female,Single,Salaried,46357,681,205766,127230,36,0,Rented,2,1,No,Active,0
+LN71485,33421,34,Female,Divorced,Salaried,75223,699,122305,112332,36,0,Family owned,3,0,No,Active,0
+LN71117,31820,38,Male,Married,Self-Employed,117158,676,384673,235427,120,0,Family Owned,3,0,No,Active,0
+LN70607,24/09/1979,46,Male,Divorced,,313477,753,304902,281489,120,0,Rented,3,1,No,Active,0
+LN71561,29994,43,Female,Married,,27026,564,287243,191643,84,0,Company Provided,2,1,No,Active,0
+LN71154,34519,31,Female,Married,Salaried,72553,698,319280,248906,120,1,Family Owned,1,1,No,Active,0
+LN71003,30142,43,Male,Divorced,,123805,0,99217,85874,12,0,Family Owned,2,1,No,Closed,0
+LN70833,31/07/1979,46,Female,Single,Salaried,40224,869,163095,116159,84,0,Company Provided,2,1,No,Active,0
+LN71547,14/07/1984,41,Male,Single,Self-Employed,42047,774,220577,159781,36,1,owned,2,1,No,Active,0
+LN95037,27/07/1973,52,Male,Widowed,Salaried,38624,786,136289,112683,24,0,Rented,3,1,No,Active,0
+LN71166,26/01/1974,51,Female,Widowed,Self-Employed,38744,846,227150,206347,60,0,Family Owned,2,0,No,Closed,0
+LN70922,18/10/1972,53,Male,Married,Salaried,22599,734,253907,219516,60,0,Rented,2,1,No,Closed,0
+LN70059,18/10/1971,54,Male,Married,Self-Employed,33876,544,297619,275100,36,1,Company Provided,1,0,No,Closed,0
+LN71298,22/10/1982,43,Male,Single,Salaried,18827,737,163889,141284,84,2,Owned,2,0,No,Active,0
+LN95029,37501,23,Female,Divorced,Salaried,40443,734,460751,449503,12,1,Rented,2,0,No,Active,0
+LN71320,28223,48,Female,Widowed,Salaried,62937,734,454287,361034,48,0,Rented,1,0,No,Active,0
+LN70303,30/04/1986,39,Male,Widowed,Self-Employed,24880,637,62672,38754,24,1,Company Provided,3,0,No,Active,0
+LN70287,26/03/1983,42,Female,Married,Contract,31249,642,166178,158316,84,0,Rented,2,0,No,Active,0
+LN70520,36533,25,Male,Single,,64399,660,157472,99290,84,4,Company Provided,2,5,No,NPA,1
+LN95061,18/07/1965,60,Female,Single,Salaried,45578,710,276280,190154,120,0,Family Owned,2,1,No,Active,0
+LN70741,24962,57,Male,Single,Self-Employed,68745,789,87507,67193,12,1,Family owned,3,0,No,Active,0
+LN70699,22/10/1968,57,Female,Single,Contract,39362,750,116507,93947,84,0,Owned,3,0,No,Active,0
+LN71013,31/01/1980,45,Male,Married,Self-Employed,32626,705,408740,261098,12,1,Family Owned,2,5,No,Written Off,1
+LN71583,31/05/1992,33,Male,Married,Contract,37577,753,547973,532952,84,1,Rented,2,2,No,NPA,1
+LN70407,36780,25,Female,Married,Self-Employed,110834,711,67473,47333,24,0,owned,1,0,No,Closed,0
+LN71430,28/03/2000,25,Male,Single,Self-Employed,58556,713,319994,254943,12,1,Rented,2,0,No,Closed,0
+LN70005,18/01/2002,23,Male,Divorced,Salaried,43854,685,95423,61486,36,3,RENTED,1,4,Yes,Written Off,1
+LN71511,23599,61,Female,Divorced,Salaried,85518,660,366733,312718,48,0,Family Owned,1,0,No,Active,0
+LN70025,19/11/1997,28,Male,Widowed,,76678,795,233979,188319,24,0,owned,1,1,No,Closed,0
+LN70965,21/07/1998,27,Female,Divorced,,61615,848,415641,264361,84,0,Rented,2,0,No,Closed,0
+LN70375,22344,64,Male,Married,,18447,0,86031,78926,120,1,Family Owned,2,0,No,Closed,0
+LN71039,30845,41,Female,Married,Self-Employed,9315,701,273471,212281,12,3,Rented,2,3,Yes,NPA,1
+LN95024,30/06/1963,62,Male,Single,Salaried,69756,628,62987,39088,60,0,Rented,2,1,No,Closed,0
+LN95004,28/11/1975,50,Female,Single,Salaried,46637,734,409100,250747,60,0,Family Owned,1,0,No,Active,0
+LN70219,17/10/1976,49,Male,Widowed,Self-Employed,62318,744,616397,414344,48,0,rented ,3,1,No,Closed,0
+LN71209,17/11/1963,62,Female,Married,Salaried,28692,618,254238,247257,84,2,Rented,1,2,Yes,Written Off,1
+LN95027,13/12/1965,60,Male,Widowed,Self-Employed,69343,833,46628,32217,84,1,Rented,2,0,No,Closed,0
+LN70565,18/01/1998,27,Male,Divorced,Self-Employed,46323,767,117488,110352,36,3,Owned,3,1,No,Active,0
+LN71162,32029,38,Male,Single,Contract,25510,484,836156,516661,60,1,Company Provided,3,1,No,Active,0
+LN71457,30/04/1999,26,Female,Married,Salaried,18049,791,374283,226643,12,0,Owned,1,2,Yes,Written Off,1
+LN70377,18/02/1997,28,Male,Divorced,,54535,709,154905,108980,24,0, Owned,1,0,No,Active,0
+LN71533,24269,59,Male,Widowed,Salaried,106460,743,581587,577810,24,2,Rented,2,6,Yes,NPA,1
+LN71107,27920,49,Male,Single,,39932,664,260448,194033,48,0,rented ,2,0,No,Active,0
+LN70001,33430,34,Female,Single,Self-Employed,102653,781,582127,353746,60,0,rented ,2,0,No,Active,0
+LN95067,17/10/1969,56,Female,Widowed,Salaried,33113,564,144658,102541,48,1,Company Provided,1,0,No,Active,0
+LN71079,24388,59,Male,Divorced,Salaried,13591,576,132461,79783,12,1,Family Owned,2,1,No,Active,0
+LN71276,22/05/1992,33,Female,Married,,28619,725,185383,178328,48,1,RENTED,2,4,No,NPA,1
+LN70772,26247,54,Female,Married,,180833,0,188068,126938,60,0,Owned,2,1,No,Closed,0
+LN71385,31475,39,Male,Married,Salaried,13688,768,716033,543431,12,0,Family Owned,2,5,No,NPA,1
+LN71087,24/04/2003,22,Female,Divorced,Salaried,65246,685,381344,375777,36,2,Owned,1,4,Yes,Restructured,1
+LN70625,22/01/1995,30,Male,Married,,51522,0,111449,91726,24,0,Company Provided,2,1,No,Closed,0
+LN70352,33089,35,Male,Married,Self-Employed,57000,681,111222,68512,48,1,RENTED,2,0,No,Active,0
+LN70436,20/05/1960,65,Female,Single,Salaried,83376,661,38628,32348,84,1,Family Owned,1,0,No,Active,0
+LN70033,25385,53,Male,Married,Self-Employed,57463,0,75072,74671,36,0,Owned,1,0,No,Closed,0
+LN70912,27/03/1991,34,Female,Single,,54755,0,569980,544710,60,1,Owned,1,1,No,Active,0
+LN71476,22227,65,Female,Married,Contract,65168,655,340246,331320,120,3,Rented,2,0,No,Active,0
+LN70661,30629,42,Male,Widowed,Salaried,50118,790,510999,402519,12,1,Company Provided,1,6,Yes,Restructured,1
+LN71259,25303,56,Male,Single,,32510,648,131109,113803,48,1,Family Owned,1,1,No,Closed,0
+LN71341,23/01/1997,28,Female,Single,Self-Employed,108397,757,123453,80764,120,0,Family Owned,2,1,No,Closed,0
+LN71269,23/06/1985,40,Male,Widowed,,81516,867,263579,175982,24,1,Company Provided,2,1,No,Closed,0
+LN70698,26/07/1966,59,Male,Divorced,,74647,674,429518,366008,24,0,Family Owned,2,0,No,Closed,0
+LN70031,26/05/1977,48,Male,Divorced,Salaried,53593,0,251679,177618,48,1,owned,2,1,No,Active,0
+LN70768,24/03/1995,30,Male,Married,Salaried,39795,731,253828,236425,84,1,Rented,2,0,No,Active,0
+LN71201,21/04/2002,23,Female,Divorced,Salaried,27589,0,233768,203500,60,0, Owned,2,0,No,Closed,0
+LN71569,20/08/1976,49,Female,Single,Salaried,49100,737,290653,274588,48,1,Rented,2,0,No,Active,0
+LN70071,25417,56,Female,Widowed,Salaried,40983,708,268254,185107,48,1,Rented,2,0,No,Active,0
+LN70314,24/11/1975,50,Female,Divorced,Salaried,26565,0,299585,238944,24,1,Owned,2,1,No,Closed,0
+LN70465,23/10/1993,32,Male,Divorced,,39017,645,122205,107848,24,2,Family Owned,3,0,No,Active,0
+LN70500,27364,51,Male,Divorced,,24094,679,65742,46955,60,0,Company Provided,1,1,No,Active,0
+LN70266,22/03/1965,60,Female,Married,,22230,660,788454,750970,24,1,Owned,2,7,No,NPA,1
+LN70731,33214,35,Female,Divorced,Self-Employed,75602,656,222370,220740,12,1,owned,2,1,No,Closed,0
+LN70830,22/06/1960,65,Female,Single,Salaried,35923,900,140430,136663,48,0,Owned,1,0,No,Closed,0
+LN71229,28919,46,Female,Married,Salaried,42141,821,1425251,903947,84,2,Company Provided,3,3,Yes,Written Off,1
+LN70027,26612,53,Female,Married,,49708,761,239512,176405,120,0,Company Provided,2,1,No,Closed,0
+LN70272,18/08/1969,56,Female,Divorced,Salaried,37413,680,216781,171019,60,0,Rented,2,0,No,Active,0
+LN70228,17/11/1970,55,Male,Widowed,,142720,588,224721,155440,36,0, Owned,1,1,No,Active,0
+LN71158,16/12/1982,43,Female,Married,,0,697,124009,96395,24,0,RENTED,2,0,No,Closed,0
+LN71192,24/05/1991,34,Female,Widowed,,91173,687,360024,238883,84,2,Rented,2,1,No,Closed,0
+LN70975,19/09/1990,35,Female,Widowed,,217484,847,447545,326363,12,2,Company Provided,1,0,No,Active,0
+LN70972,25238,56,Female,Single,Salaried,20117,674,199192,170162,60,0,Rented,2,0,No,Active,0
+LN71351,22/12/1965,60,Female,Married,Self-Employed,25835,702,57083,56237,60,0,Family Owned,3,1,No,Active,0
+LN70593,30/08/1984,41,Male,Widowed,Salaried,70392,0,72948,54177,48,1,Owned,2,1,No,Closed,0
+LN71260,28/03/1978,47,Female,Married,Salaried,18924,722,435691,382979,48,1,Owned,2,1,No,Active,0
+LN70209,23/09/1960,65,Female,Married,Salaried,25487,900,346178,239193,24,3,Owned,2,0,No,Closed,0
+LN71216,26/07/1997,28,Male,Married,,38733,899,292271,212746,36,2,Company Provided,2,1,No,Closed,0
+LN95038,27364,51,Male,Divorced,,24094,679,65742,46955,60,0,Company Provided,1,1,No,Active,0
+LN70752,25/01/1993,32,Male,Married,Self-Employed,47230,754,228301,194663,12,0,Owned,1,1,No,Closed,0
+LN70708,29/12/1980,45,Male,Single,Contract,23018,701,114431,98983,60,1,Company Provided,1,0,No,Closed,0
+LN70635,23/01/2002,23,Female,Divorced,,28580,0,290025,286643,24,0,Rented,2,0,No,Active,0
+LN70240,30/11/1961,64,Male,Married,Salaried,39040,666,527534,417962,12,1,Rented,2,2,Yes,NPA,1
+LN70298,18/03/1971,54,Male,Widowed,Salaried,26652,0,244623,187403,48,1,Rented,1,1,No,Closed,0
+LN71391,23/08/2002,23,Male,Widowed,,21352,579,92299,83849,48,0, Owned,1,8,Yes,Written Off,1
+LN70944,29526,45,Male,Divorced,,26637,714,173468,155252,60,1,Rented,1,1,No,Active,0
+LN71274,30/06/1996,29,Male,Divorced,Self-Employed,34300,638,281968,176325,84,1,RENTED,2,1,No,Closed,0
+LN71493,23/02/1971,54,Male,Single,,116660,758,118204,108832,48,3,Rented,3,1,No,Closed,0
+LN71491,32788,36,Male,Married,Salaried,100796,742,124499,77194,24,0,Owned,2,1,No,Closed,0
+LN70572,25699,55,Female,Widowed,,62411,673,79398,49639,48,1,Company Provided,2,0,No,Active,0
+LN70211,23/12/1972,53,Male,Divorced,Salaried,248425,600,758649,496524,12,1,Company Provided,1,1,No,Closed,0
+LN70499,35772,28,Male,Single,Salaried,81748,681,132869,115524,48,1,Family Owned,2,1,No,Active,0
+LN70567,17/04/1988,37,Female,Married,Salaried,17875,750,275856,188407,84,0,Owned,1,1,No,Active,0
+LN70496,32792,36,Male,Single,Salaried,80774,686,118497,73723,12,2,Company Provided,2,0,No,Closed,0
+LN70773,24/12/1962,63,Male,Single,Contract,99233,765,99935,68391,120,1,rented ,1,1,No,Active,0
+LN71004,22/10/1994,31,Male,Married,,61981,772,264045,181783,120,2,Company Provided,1,1,No,Closed,0
+LN71258,36716,25,Female,Divorced,Contract,35294,817,107863,83518,24,0,RENTED,3,1,No,Active,0
+LN70234,24/01/1995,23,Male,Married,Salaried,33558,675,149915,127605,120,0,Company Provided,2,0,No,Closed,0
+LN71413,30/09/1993,32,Female,Widowed,Salaried,224379,0,49484,40184,12,0,Company Provided,1,0,No,Active,0
+LN95033,14/11/1976,49,Male,Widowed,Salaried,42370,603,598091,425122,24,0,Rented,3,4,Yes,Restructured,1
+LN70658,21/02/1968,57,Male,Widowed,Salaried,42562,606,316478,270141,12,0,Family owned,2,1,No,Active,0
+LN95066,22/07/1984,41,Male,Single,,14593,648,108141,78462,12,0,Rented,3,2,No,NPA,1
+LN95058,17/11/1962,63,Female,Married,Salaried,21034,748,87282,54251,120,3,Family owned,1,1,No,Active,0
+LN71424,25/03/1995,30,Male,Married,,105591,594,122813,111426,84,0,Family Owned,2,0,No,Active,0
+LN70734,27738,50,Female,Single,Salaried,69400,642,536852,435617,24,0,Rented,1,0,No,Closed,0
+LN70653,29715,44,Male,Divorced,Salaried,29768,681,150267,108509,60,0,Family Owned,2,0,No,Active,0
+LN70227,19/11/1983,42,Male,Widowed,,73048,765,521805,428039,24,1,Owned,1,0,No,Active,0
+LN71342,18/10/1961,64,Male,Married,Salaried,135799,833,876959,844664,60,0,RENTED,2,3,Yes,Written Off,1
+LN71324,31/07/1983,42,Male,Divorced,Self-Employed,0,797,315195,309038,36,0,Company Provided,1,1,No,Closed,0
+LN70474,27/06/1972,53,Male,Divorced,Salaried,54148,0,267134,168461,36,0,Family Owned,2,0,No,Closed,0
+LN70038,26916,52,Male,Widowed,Self-Employed,179415,588,327170,306665,60,2,Family Owned,1,1,No,Closed,0
+LN71108,26/10/1968,57,Male,Widowed,,104879,754,277979,171362,36,1,Rented,2,0,No,Closed,0
+LN70888,25087,57,Male,Divorced,,75587,685,108350,83477,36,1, Owned,2,0,No,Active,0
+LN70158,37959,22,Male,Single,Salaried,35452,791,274655,183367,48,1,Owned,2,1,No,Active,0
+LN71467,21/05/1996,29,Male,Widowed,Salaried,13447,677,32175,20490,120,0, Owned,1,1,No,Active,0
+LN71023,30/09/1994,31,Male,Widowed,,23066,654,92915,58641,24,0,Owned,2,1,No,Closed,0
+LN71308,25/10/1974,51,Female,Single,,56075,507,873496,756352,36,2,RENTED,2,7,Yes,Written Off,1
+LN70370,34372,31,Male,Married,Salaried,37373,615,172125,124917,36,2,Family Owned,3,1,No,Closed,0
+LN71187,14/08/1982,43,Female,Widowed,Salaried,38529,769,317752,273493,12,2,Company Provided,1,0,No,Active,0
+LN70608,34973,41,Female,Widowed,Salaried,45618,614,212852,154321,60,0,Owned,3,1,No,Closed,0
+LN70896,33272,34,Female,Divorced,Salaried,25703,606,91286,60752,24,0, Owned,2,0,No,Closed,0
+LN70315,17/11/1962,63,Female,Married,Salaried,21034,748,87282,54251,120,3,Family owned,1,1,No,Active,0
+LN70897,30661,42,Male,Single,Contract,36648,602,380203,282076,48,0,Owned,3,1,No,Closed,0
+LN71289,31/01/1963,62,Male,Married,,32600,0,258305,240507,84,0,Rented,1,0,No,Closed,0
+LN95079,23/08/2000,25,Male,Divorced,,236520,579,1004282,747897,48,0,Rented,1,0,No,Active,0
+LN70402,19/12/1992,33,Male,Single,Contract,14767,900,140777,111365,120,0,rented ,2,0,No,Closed,0
+LN95008,22171,65,Male,Widowed,Contract,29034,808,120555,79944,84,1,Rented,2,1,No,Closed,0
+LN71146,21/12/1964,61,Female,Married,Contract,37871,743,80928,67276,60,1,Rented,2,5,No,Written Off,1
+LN71022,17/10/1981,44,Female,Married,Contract,110132,631,1263803,945616,60,0,Family Owned,1,0,No,Closed,0
+LN70191,26/03/1964,61,Female,Single,,105504,701,39478,38317,60,1,Rented,2,1,No,Closed,0
+LN70473,37719,20,Male,Married,Self-Employed,47679,734,345189,336560,24,0,Family Owned,1,1,No,Closed,0
+LN71152,15/03/1961,64,Female,Widowed,,130662,629,253549,251723,36,2,Rented,2,1,No,Closed,0
+LN71306,29/09/1992,33,Male,Divorced,,65217,711,138084,103055,48,0,Company Provided,2,1,No,Closed,0
+LN95017,28/03/1988,37,Male,Divorced,Salaried,46423,749,203549,157007,120,0,Rented,2,0,No,Closed,0
+LN70825,27/01/1976,49,Male,Single,Salaried,82822,640,58969,39384,120,0,Company Provided,2,0,No,Closed,0
+LN95002,32848,36,Male,Divorced,Salaried,35082,702,832515,760205,120,0,Owned,2,1,No,Active,0
+LN70164,16/08/1966,72,Female,Married,Salaried,37024,589,51705,42395,48,0,Owned,3,3,Yes,NPA,1
+LN70771,35650,33,Female,Divorced,Contract,25240,0,509572,365031,120,1,Company Provided,3,6,Yes,NPA,1
+LN71416,36923,24,Male,Widowed,,80093,805,90098,86054,12,0,Family Owned,2,0,No,Active,0
+LN71275,27/09/2001,24,Female,Divorced,,60480,814,118035,71718,24,0,Company Provided,2,0,No,Closed,0
+LN70095,29106,46,Female,Divorced,,36634,580,166459,157426,84,1,rented ,3,1,No,Closed,0
+LN71484,22016,65,Female,Divorced,,25624,657,444862,410017,12,3,Rented,2,3,Yes,Written Off,1
+LN71553,28/11/1967,58,Female,Single,,75073,0,190853,132603,60,1,Company Provided,2,1,No,Closed,0
+LN70864,21/03/1986,39,Female,Single,Salaried,56786,823,163994,157141,60,0,rented ,1,0,No,Active,0
+LN71159,29/12/1965,60,Female,Widowed,Contract,24335,756,97336,94444,120,1,rented ,2,1,No,Closed,0
+LN70678,15/03/1970,55,Female,Single,Contract,40390,686,621648,521758,36,2, Owned,2,0,No,Active,0
+LN70395,30561,42,Male,Widowed,Salaried,62633,731,110145,81360,12,1, Owned,2,0,No,Active,0
+LN71227,35798,27,Male,Divorced,Contract,44735,827,105982,94768,84,0,RENTED,2,0,No,Active,0
+LN71426,26/06/1999,33,Male,Divorced,Salaried,48864,0,130117,106809,24,0,Rented,2,0,No,Closed,0
+LN70662,36535,25,Male,Single,Salaried,38022,658,47391,38371,120,2,Family Owned,2,4,No,Restructured,1
+LN71092,30/05/1998,27,Male,Married,,72221,0,195026,139097,84,0,Owned,1,1,No,Closed,0
+LN71396,28166,48,Male,Divorced,,84075,622,500355,441051,120,1,Owned,2,0,No,Closed,0
+LN70763,14/05/1970,55,Male,Widowed,Self-Employed,29680,750,100538,87591,12,0,Rented,1,1,No,Closed,0
+LN70871,28095,49,Female,Divorced,Contract,61008,0,147739,129317,24,1, Owned,2,0,No,Active,0
+LN70707,17/12/1991,34,Female,Widowed,Contract,20347,783,165403,139261,60,3,owned,3,7,Yes,Restructured,1
+LN71078,27276,51,Male,Divorced,Self-Employed,22891,0,2418198,2332763,24,0,Company Provided,2,6,Yes,NPA,1
+LN70914,13/08/1982,43,Male,Married,Contract,27478,654,254783,211688,48,1,Owned,2,1,No,Active,0
+LN71287,25267,56,Male,Single,Salaried,36753,738,574123,453076,48,1,Rented,3,1,No,Active,0
+LN71453,20/07/1992,33,Female,Married,,72411,827,660371,473658,12,0,Rented,1,4,Yes,Written Off,1
+LN70138,25112,57,Male,Widowed,,26668,699,130242,119167,120,0,Family Owned,1,1,No,Active,0
+LN70737,15/06/1994,31,Male,Widowed,Contract,44240,756,340218,257084,84,1,Rented,2,1,No,Active,0
+LN71006,22982,63,Female,Widowed,,261954,584,42311,31843,36,0,Company Provided,3,1,No,Active,0
+LN70190,36927,24,Female,Widowed,,588508,744,382275,308369,48,1,Family Owned,1,8,Yes,Restructured,1
+LN70432,29983,43,Female,Divorced,Salaried,34296,587,65356,54523,24,0,Company Provided,1,1,No,Active,0
+LN71475,17/02/1998,27,Female,Divorced,Salaried,94451,645,268642,220878,36,1,rented ,1,0,No,Active,0
+LN70872,19/12/1963,62,Male,Married,Salaried,26662,780,160864,145918,24,1,Company Provided,3,1,No,Active,0
+LN70013,17/12/1960,65,Male,Widowed,,39717,692,209057,164712,36,1,Family Owned,2,0,No,Closed,0
+LN95077,24/04/1977,48,Female,Divorced,Self-Employed,67670,719,234937,150246,36,2,Family owned,2,1,No,Closed,0
+LN70221,28/09/1978,47,Female,Divorced,,33883,689,100578,97498,60,2,Family Owned,1,0,No,Closed,0
+LN70594,23/09/1980,45,Female,Married,Contract,59289,663,241865,164952,24,2,Family Owned,2,1,No,Closed,0
+LN70536,24/09/1963,62,Female,Married,Contract,14267,709,210490,143696,48,0,Family Owned,1,3,Yes,Written Off,1
+LN71071,28919,46,Male,Widowed,Self-Employed,67730,851,436141,346821,60,1,Rented,1,0,No,Closed,0
+LN70203,19/06/1983,42,Female,Married,,26822,544,269528,266906,120,0,Rented,1,1,No,Closed,0
+LN70932,15/03/1983,42,Female,Divorced,Self-Employed,11946,761,89921,74249,60,1,Owned,2,0,No,Active,0
+LN70649,24/01/1973,52,Male,Widowed,Salaried,21486,661,244096,214163,120,0, Owned,2,0,No,Closed,0
+LN70891,28526,47,Male,Married,Salaried,28937,767,244240,189678,84,3,Rented,2,1,No,Active,0
+LN70161,16/10/1963,55,Male,Single,Self-Employed,60837,652,1472859,1432868,36,1,Company Provided,1,1,No,Active,0
+LN70459,22317,64,Female,Widowed,,21404,0,852738,596452,120,0,Company Provided,1,0,No,Active,0
+LN70003,16/07/1972,53,Female,Single,Salaried,53030,0,548925,520042,84,1,Family Owned,2,1,No,Active,0
+LN71557,16/09/1989,36,Male,Widowed,Contract,29107,501,140936,86055,84,0,Company Provided,1,1,No,Closed,0
+LN71421,14/09/1985,40,Female,Married,,41833,0,421415,265895,12,0,rented ,3,4,Yes,Written Off,1
+LN70371,27/09/1967,58,Female,Divorced,Salaried,0,579,113812,101582,24,0,Company Provided,1,7,Yes,NPA,1
+LN70646,31169,40,Male,Single,Contract,18551,646,184511,169571,60,1,Company Provided,2,8,Yes,Restructured,1
+LN70527,28/10/1997,28,Male,Married,,74146,655,124414,79110,84,1,Family Owned,2,1,No,Active,0
+LN71559,29716,44,Male,Single,,60108,664,101325,88815,36,1,Family Owned,2,1,No,Active,0
+LN70068,25330,56,Female,Divorced,Salaried,8767,697,259025,217719,120,2,Owned,1,0,No,Closed,0
+LN70585,22/01/1972,53,Male,Married,Self-Employed,13666,754,65684,48020,36,2,Company Provided,2,1,No,Closed,0
+LN70044,31663,39,Male,Widowed,Salaried,37927,610,323847,238522,24,0,rented ,3,0,No,Active,0
+LN70948,22286,64,Male,Single,Salaried,42247,760,164031,137979,36,0,Family owned,2,0,No,Closed,0
+LN70097,24/11/1974,51,Female,Divorced,Self-Employed,31639,870,2527115,2383775,48,0,Owned,3,2,Yes,NPA,1
+LN70609,19/09/1964,61,Male,Widowed,Salaried,49323,0,326905,198000,120,0,Family Owned,3,0,No,Closed,0
+LN70507,23935,60,Male,Married,Salaried,48500,691,271126,242680,36,0,Family owned,3,0,No,Active,0
+LN95036,25330,56,Female,Divorced,Salaried,8767,697,259025,217719,120,2,Owned,1,0,No,Closed,0
+LN71377,35644,28,Female,Widowed,Salaried,27930,667,1050878,632233,120,1,Company Provided,2,1,No,Active,0
+LN70940,27307,51,Female,Widowed,Salaried,23670,608,162990,158184,60,0,Owned,1,0,No,Active,0
+LN70055,29/10/1998,27,Male,Divorced,Contract,38435,718,371606,368270,120,1,Family owned,1,1,No,Closed,0
+LN95062,18/05/1994,31,Female,Divorced,Self-Employed,47984,0,176437,122638,48,1,Company Provided,2,0,No,Closed,0
+LN71336,24506,58,Male,Widowed,Contract,35110,0,532539,363978,48,0,Family Owned,1,1,No,Active,0
+LN70383,24/12/1966,53,Male,Widowed,Salaried,11310,0,236208,182627,12,1,Owned,1,2,Yes,Written Off,1
+LN71591,25847,55,Male,Single,Contract,31748,0,290526,191922,48,1,Rented,2,0,No,Active,0
+LN70571,28/09/1970,55,Female,Single,Salaried,69744,624,140040,105075,120,1,Family owned,2,0,No,Active,0
+LN71230,29808,44,Male,Divorced,Contract,20228,755,295132,240279,84,2,Family owned,2,1,No,Active,0
+LN70189,17/02/1993,32,Female,Widowed,Salaried,30942,0,61591,52114,60,0,Family Owned,1,0,No,Closed,0
+LN71122,36892,24,Male,Divorced,Self-Employed,14416,698,68282,48282,48,0,Owned,1,0,No,Closed,0
+LN95001,30013,43,Male,Widowed,Salaried,29989,723,58692,49271,84,1,Company Provided,1,1,No,Closed,0
+LN71402,21/09/1998,27,Male,Divorced,,78636,588,91055,75622,120,0,Owned,2,4,Yes,NPA,1
+LN71411,27/09/1984,41,Male,Single,Salaried,29998,691,123609,75984,36,1,Company Provided,2,1,No,Active,0
+LN70626,24/07/1973,52,Female,Divorced,Salaried,59283,686,62053,48285,48,0,Rented,2,0,No,Active,0
+LN70612,37139,24,Male,Widowed,,38087,0,114702,89163,36,1,Company Provided,3,1,No,Active,0
+LN71061,27/09/2000,25,Female,Divorced,Salaried,45109,598,123755,82614,12,1,Owned,1,0,No,Active,0
+LN70072,16/05/1960,65,Female,Single,,52463,705,201533,134608,36,2,RENTED,1,3,Yes,NPA,1
+LN70555,17/03/1966,59,Female,Widowed,,30952,592,311782,305216,24,2,Rented,2,1,No,Active,0
+LN70400,28/05/2002,23,Male,Divorced,,16571,799,73030,53828,24,1,RENTED,2,1,No,Active,0
+LN70154,36346,26,Male,Married,Self-Employed,28570,662,188114,148359,60,1,Family Owned,1,0,No,Closed,0
+LN70449,30133,43,Female,Single,,56173,666,26311,19478,120,1,Company Provided,3,0,No,Closed,0
+LN95031,26364,53,Male,Divorced,Salaried,47450,0,218655,204661,24,2,Owned,2,0,No,Closed,0
+LN71588,31/10/1995,30,Female,Widowed,Salaried,47968,609,177033,119490,84,0,Owned,2,0,No,Active,0
+LN71157,18/06/1991,34,Female,Widowed,,49203,765,707559,673779,60,2,RENTED,2,1,No,Closed,0
+LN70251,21/06/1972,53,Male,Married,Salaried,26267,764,543787,496802,84,1,RENTED,1,1,No,Closed,0
+LN70750,29/06/1991,34,Male,Widowed,,282510,718,1254417,907510,48,0,Rented,2,0,No,Active,0
+LN71359,31879,38,Male,Divorced,,96390,0,139539,106045,84,0,RENTED,2,1,No,Closed,0
+LN70971,14/08/1999,26,Female,Divorced,,71218,707,70736,56776,84,0,Owned,1,0,No,Closed,0
+LN71194,29861,44,Male,Divorced,Salaried,23094,662,72191,72015,120,1,Owned,2,1,No,Active,0
+LN70963,22/01/1966,48,Male,Divorced,Salaried,45366,0,621052,562485,48,1,Rented,1,0,No,Active,0
+LN70464,17/12/1977,48,Male,Single,,28841,704,580245,417893,48,3,Company Provided,1,5,Yes,NPA,1
+LN70610,34885,30,Male,Widowed,Contract,37206,629,522659,349275,12,1,Owned,2,6,No,Written Off,1
+LN71538,31/05/1995,30,Female,Single,Salaried,45761,805,209623,156859,36,0,rented ,1,0,No,Closed,0
+LN70067,26/04/1974,51,Female,Divorced,Salaried,78659,604,169479,128417,12,1,Company Provided,3,1,No,Active,0
+LN70278,27/01/2001,24,Male,Single,Contract,31150,592,96877,83121,60,6,owned,1,5,Yes,Restructured,1
+LN70069,36288,26,Female,Married,Salaried,44854,570,124967,98129,120,0,Rented,2,1,No,Closed,0
+LN70613,32123,38,Male,Divorced,Contract,87123,759,138896,136788,48,0,Owned,2,0,No,Active,0
+LN70665,23/10/1988,37,Male,Divorced,,16257,760,151005,101475,48,1,Company Provided,2,1,No,Closed,0
+LN70011,17/10/1997,28,Female,Divorced,Salaried,26157,791,115777,70893,24,0,Owned,1,0,No,Active,0
+LN95012,18/03/1993,32,Male,Married,Contract,33181,0,121885,104107,12,0,Rented,1,0,No,Closed,0
+LN70052,26/08/2003,22,Male,Married,Salaried,39939,767,246943,216037,60,0,Family Owned,1,0,No,Closed,0
+LN71263,22988,63,Male,Single,Salaried,74924,667,466623,307624,60,1,Family Owned,3,0,No,Active,0
+LN70290,26/11/1986,39,Female,Married,,88651,0,628737,598191,60,0,Rented,2,1,No,Closed,0
+LN71190,14/05/1998,27,Male,Widowed,,95271,661,612364,475768,36,0,RENTED,2,1,No,Closed,0
+LN70364,32084,38,Female,Single,Salaried,14725,804,240130,150470,12,0,Rented,1,0,No,Closed,0
+LN70508,32935,35,Male,Divorced,Salaried,17984,733,762742,507363,12,1,RENTED,1,7,Yes,Written Off,1
+LN71556,16/06/1979,46,Male,Divorced,Salaried,21963,657,344624,246213,12,4,Family Owned,2,3,Yes,Restructured,1
+LN70295,23/01/2002,23,Female,Married,Contract,19268,709,1018741,632215,12,1,Rented,2,5,Yes,Written Off,1
+LN71111,28557,47,Female,Widowed,Salaried,34497,661,145601,143244,120,0,Company Provided,2,1,No,Closed,0
+LN71552,31686,28,Female,Married,Salaried,23458,721,490970,407034,120,0,Company Provided,1,1,No,Active,0
+LN71202,29/04/1976,49,Male,Widowed,Contract,44927,693,93205,89690,24,0,Family owned,1,0,No,Closed,0
+LN70424,16/09/1983,42,Male,Single,Salaried,16010,792,229073,211419,120,3,Family Owned,2,0,No,Closed,0
+LN71469,37045,24,Female,Married,Salaried,54308,786,979642,852750,84,2,Rented,1,3,Yes,NPA,1
+LN70024,15/11/1996,29,Male,Single,Contract,46810,655,392924,270473,24,1,Family Owned,2,0,No,Closed,0
+LN71327,28166,58,Female,Single,Salaried,11882,0,116947,88156,84,0,Owned,3,1,No,Active,0
+LN70526,35559,28,Male,Divorced,Contract,37786,840,48525,46630,84,1,rented ,1,0,No,Closed,0
+LN71249,24/12/1988,37,Female,Divorced,Salaried,20294,681,134692,133472,120,1,owned,1,6,Yes,NPA,1
+LN71470,14/08/1989,36,Male,Single,,17190,0,181340,123781,36,0,Owned,2,1,No,Active,0
+LN70532,24/03/1983,42,Male,Married,Contract,50134,618,48027,46809,60,1,Rented,3,0,No,Active,0
+LN70150,22/05/1976,49,Female,Single,Self-Employed,21607,702,131900,107487,12,1,Rented,1,0,No,Active,0
+LN70255,24/09/1973,52,Male,Divorced,,182140,745,128350,120913,84,1,Family Owned,2,5,Yes,NPA,1
+LN71597,32456,37,Female,Divorced,Salaried,23883,715,168999,135166,48,1,owned,2,0,No,Closed,0
+LN70511,18/02/1988,37,Male,Married,Contract,27590,726,99963,97255,120,2,Company Provided,3,1,No,Active,0
+LN70709,21/06/1964,61,Male,Widowed,Self-Employed,26815,747,242107,171174,60,2,Family owned,1,1,No,Active,0
+LN70467,19/04/1964,61,Female,Widowed,Contract,86471,767,191240,158527,48,0,Rented,3,0,No,Closed,0
+LN71357,23/05/1999,26,Male,Widowed,Salaried,75337,796,186549,122916,120,1, Owned,2,0,No,Active,0
+LN70017,24604,71,Male,Widowed,Salaried,33785,702,226468,214595,24,2,Rented,2,7,Yes,NPA,1
+LN70852,26/08/1980,45,Female,Single,,38708,831,125069,114513,60,0,Family Owned,3,0,No,Closed,0
+LN70676,26120,54,Female,Married,Salaried,120632,752,172362,171082,120,0,Rented,3,0,No,Closed,0
+LN95013,27/01/2001,24,Male,Single,Contract,31150,592,96877,83121,60,6,owned,1,5,Yes,Restructured,1
+LN95011,23/01/1997,28,Female,Single,Self-Employed,108397,757,123453,80764,120,0,Family Owned,2,1,No,Closed,0
+LN70247,22/03/1978,47,Female,Widowed,,183714,894,25000,22672,120,1,Company Provided,1,1,No,Closed,0
+LN70710,29716,44,Female,Widowed,Self-Employed,36535,789,372672,239257,36,0,RENTED,3,1,No,Active,0
+LN70605,23/08/1968,57,Female,Single,Contract,60983,728,172129,103359,36,0,Company Provided,2,1,No,Closed,0
+LN71267,20/11/1984,41,Female,Married,,53669,626,200784,136885,12,0,Family Owned,2,1,No,Active,0
+LN70930,23/07/1970,55,Female,Married,Salaried,46105,590,684932,560718,48,1,Company Provided,2,1,No,Closed,0
+LN70902,23/01/1974,51,Male,Divorced,,55195,711,90472,82797,84,2,Owned,3,1,No,Closed,0
+LN70034,30/06/1968,57,Female,Widowed,Salaried,16204,0,265413,262638,48,0,Family Owned,2,0,No,Active,0
+LN70046,15/02/1962,63,Female,Single,Self-Employed,142951,657,1021011,772067,36,0,Company Provided,2,0,No,Active,0
+LN70743,25/03/1999,26,Female,Divorced,Salaried,46507,579,380093,378660,84,1,Company Provided,1,8,No,NPA,1
+LN71585,31755,39,Male,Divorced,Salaried,70627,669,361341,315131,120,0,Family Owned,2,1,No,Active,0
+LN71060,24353,59,Male,Divorced,,40679,666,488581,318026,84,0,Company Provided,3,1,No,Closed,0
+LN70983,31/12/1967,58,Male,Single,Salaried,83370,744,118920,108287,120,0,Family Owned,2,1,No,Closed,0
+LN70591,35350,29,Male,Married,Salaried,10891,0,434391,430106,36,2, Owned,1,1,No,Active,0
+LN71138,21/10/1961,64,Male,Widowed,,95260,610,116067,104424,24,1,rented ,3,1,No,Closed,0
+LN70843,33584,34,Female,Single,Salaried,84440,828,259527,166435,12,2,Rented,1,0,No,Closed,0
+LN71526,13/09/1960,65,Male,Divorced,Contract,31658,789,199515,131578,24,0,rented ,2,1,No,Active,0
+LN71429,14/11/1974,51,Male,Single,,141585,631,119444,101952,24,0,rented ,2,1,No,Closed,0
+LN70770,34130,40,Female,Widowed,Self-Employed,26258,688,123056,81274,12,1,Company Provided,2,1,No,Active,0
+LN70177,36931,24,Female,Divorced,Salaried,81358,792,311022,302124,60,1,Rented,3,0,No,Active,0
+LN70445,29043,46,Female,Widowed,Salaried,23104,732,131366,119173,36,0,Family Owned,2,0,No,Closed,0
+LN71506,36991,24,Female,Divorced,,29962,757,178015,164455,24,1,RENTED,1,1,No,Closed,0
+LN70201,18/05/1994,31,Female,Divorced,Self-Employed,47984,0,176437,122638,48,1,Company Provided,2,0,No,Closed,0
+LN70470,26/06/1989,36,Male,Widowed,,39006,702,147279,134186,36,0, Owned,2,1,No,Closed,0
+LN71238,35866,27,Male,Widowed,Salaried,55964,687,566294,472564,24,1,Family Owned,2,1,No,Active,0
+LN71255,25/05/1966,59,Female,Married,Self-Employed,36746,776,256611,171919,84,0,Rented,3,0,No,Closed,0
+LN70566,14/06/1970,55,Male,Single,,22190,614,85900,67088,120,0,Family Owned,2,1,No,Active,0
+LN71392,15/04/1995,30,Male,Divorced,Salaried,52883,0,78041,72438,48,1,owned,2,8,Yes,NPA,1
+LN70325,36194,26,Male,Divorced,,111840,776,395853,367371,120,1,Company Provided,2,1,No,Closed,0
+LN70614,16/12/1998,27,Male,Widowed,,24884,739,106519,64797,24,1,Company Provided,2,8,Yes,Restructured,1
+LN71496,31269,40,Female,Single,,134820,0,172166,140979,12,1,Company Provided,3,6,Yes,NPA,1
+LN95068,32935,35,Male,Divorced,Salaried,17984,733,762742,507363,12,1,RENTED,1,7,Yes,Written Off,1
+LN70104,26/03/2003,22,Female,Widowed,,29695,846,36928,29694,48,1,Rented,3,0,No,Closed,0
+LN70275,24390,59,Male,Single,Salaried,54726,692,226200,168726,84,0,RENTED,1,0,No,Closed,0
+LN71203,20/04/1980,45,Female,Widowed,Contract,45312,587,90110,79007,60,0,Rented,1,1,No,Closed,0
+LN71069,28981,46,Male,Single,,26049,0,103471,96827,12,2,Owned,1,3,Yes,Written Off,1
+LN70647,29/07/2000,25,Female,Widowed,,22163,752,291388,274528,12,0,Company Provided,2,1,No,Active,0
+LN70202,31509,39,Male,Single,Contract,23674,602,36403,29908,48,2,Owned,1,1,No,Closed,0
+LN70845,23/05/1999,26,Male,Divorced,Self-Employed,97354,792,230822,187546,120,1,Rented,1,0,No,Closed,0
+LN70156,27156,51,Male,Married,Salaried,9800000,781,543850,463226,12,2,RENTED,2,6,No,Restructured,1
+LN71009,37958,22,Female,Single,Salaried,32855,684,176115,123602,84,2,Rented,2,0,No,Active,0
+LN70957,32699,36,Female,Widowed,Self-Employed,51708,775,81294,49206,48,2,Company Provided,1,4,No,Written Off,1
+LN71281,20/09/1982,43,Male,Married,Salaried,25830,726,549187,353476,12,1,Owned,3,6,No,Written Off,1
+LN70974,20/07/1994,31,Female,Married,,32039,776,90729,61489,84,0,RENTED,3,0,No,Closed,0
+LN71582,19/01/1997,28,Female,Single,,67428,0,682442,420183,24,0,Company Provided,2,2,Yes,Restructured,1
+LN70552,19/11/1991,34,Male,Married,Salaried,26450,777,79561,69265,12,0,Owned,3,1,No,Closed,0
+LN70259,24873,57,Female,Widowed,Self-Employed,42210,688,810650,488469,12,1,rented ,2,1,No,Closed,0
+LN70155,33452,34,Male,Married,Self-Employed,57813,619,718553,526001,120,0,Rented,2,0,No,Closed,0
+LN71471,22291,64,Male,Widowed,Salaried,10695,716,326206,206454,84,1,Company Provided,3,1,No,Active,0
+LN71520,24/11/1991,34,Female,Widowed,Self-Employed,25977,824,96789,87442,24,1,Company Provided,1,1,No,Closed,0
+LN70099,28/05/1969,56,Female,Single,Self-Employed,39946,739,162318,105638,84,2,Owned,2,1,No,Closed,0
+LN70581,36894,24,Male,Divorced,,28566,0,271438,184735,48,0,Owned,2,1,No,Closed,0
+LN71363,29/06/1988,31,Female,Married,Salaried,19295,762,88786,82232,84,1,Rented,2,3,Yes,NPA,1
+LN70873,29171,46,Female,Widowed,Self-Employed,55586,778,84480,64168,120,0,Rented,2,0,No,Closed,0
+LN70481,28/02/1991,34,Male,Widowed,,75070,721,150350,134245,48,2,owned,2,1,No,Active,0
+LN70168,36047,27,Male,Single,Contract,38511,687,220503,149794,120,0,Family Owned,2,0,No,Closed,0
+LN71293,35310,29,Male,Married,,48826,0,864543,773859,120,1,Family Owned,1,0,No,Closed,0
+LN71504,26/01/1969,56,Male,Married,Salaried,11789,0,301576,288879,120,1,owned,2,0,No,Closed,0
+LN71592,13/11/1999,26,Female,Widowed,Self-Employed,57283,609,111958,87207,120,1,Owned,1,0,No,Active,0
+LN70356,28/07/1990,35,Female,Married,Self-Employed,80821,831,1482606,1072634,24,0,Owned,3,6,Yes,Written Off,1
+LN70582,28919,46,Female,Married,,182401,791,557956,356746,24,2,Company Provided,1,1,No,Active,0
+LN70960,29/03/2003,22,Female,Widowed,Salaried,52822,730,196916,122165,24,1,Family Owned,2,0,No,Closed,0
+LN71139,32332,37,Male,Married,Salaried,69919,785,381011,373587,48,1,Family Owned,1,1,No,Closed,0
+LN71361,20/04/1982,43,Male,Divorced,Contract,68964,623,140811,119781,60,1,Owned,2,1,No,Closed,0
+LN70316,27669,50,Female,Divorced,Salaried,71401,718,154990,107025,24,2,Rented,3,0,No,Active,0
+LN71586,13/04/1971,54,Female,Single,Salaried,129254,721,677886,426010,24,2,Company Provided,1,3,No,Written Off,1
+LN95056,35557,28,Female,Single,Salaried,17200,664,108909,106008,36,2,Owned,2,0,No,Active,0
+LN70929,30/04/1971,54,Female,Divorced,,18022,770,125616,125233,12,1,Company Provided,2,1,No,Closed,0
+LN70602,14/03/1974,51,Male,Widowed,Self-Employed,31746,737,210979,205977,12,1,Owned,1,0,No,Active,0
+LN70514,32086,38,Female,Single,Salaried,28019,715,68017,45330,12,0,Rented,3,0,No,Active,0
+LN71134,13/12/1965,60,Male,Widowed,Self-Employed,69343,833,46628,32217,84,1,Rented,2,0,No,Closed,0
+LN70683,26/07/1981,44,Female,Divorced,Salaried,24952,631,418511,416660,12,0,Company Provided,2,3,No,Written Off,1
+LN71577,21/06/1961,64,Female,Single,Salaried,148801,680,135380,82416,36,0,Owned,2,1,No,Closed,0
+LN70650,17/05/1989,36,Female,Divorced,Salaried,35675,642,443777,338074,36,1,Family Owned,2,1,No,Closed,0
+LN71381,21/09/2002,23,Female,Single,,47671,607,123042,114385,120,1,RENTED,2,1,No,Active,0
+LN71401,21/01/1975,50,Male,Widowed,Salaried,23014,0,253315,174778,60,1,Family Owned,2,1,No,Closed,0
+LN70137,25/09/1961,64,Male,Widowed,,15588,602,239221,154650,60,1,Company Provided,1,0,No,Active,0
+LN71455,25/04/1993,32,Female,Married,Salaried,30134,737,206458,151100,48,0,Rented,2,1,No,Active,0
+LN70931,17/10/1988,37,Male,Divorced,Salaried,41542,778,255988,224380,24,0,Owned,1,0,No,Active,0
+LN71380,26/03/1994,31,Male,Single,Salaried,78625,701,425992,285175,24,1,Rented,3,0,No,Active,0
+LN70187,24/08/1983,42,Male,Married,,37151,540,86679,60623,36,1,Rented,2,0,No,Active,0
+LN71494,24476,58,Male,Widowed,Salaried,44039,646,86585,71470,24,1,Family owned,3,0,No,Active,0
+LN71112,22039,65,Male,Single,Salaried,72300,712,152859,146198,12,1,Company Provided,3,0,No,Active,0
+LN70672,22961,63,Female,Married,,64762,747,614170,410919,60,0, Owned,2,1,No,Closed,0
+LN70701,24/09/1980,59,Male,Divorced,,13197,810,467649,437801,48,2,Owned,2,6,No,Restructured,1
+LN70484,25/10/1978,47,Male,Married,,233668,784,172221,119241,24,0,Owned,1,1,No,Active,0
+LN71058,28/09/1986,39,Female,Widowed,Self-Employed,44533,0,63785,38512,12,0,RENTED,2,1,No,Closed,0
+LN71325,31/12/1978,47,Female,Widowed,Contract,28456,0,114998,74971,60,1,Family Owned,1,2,Yes,Restructured,1
+LN70291,13/09/1997,28,Male,Married,Contract,21464,671,345895,298728,84,2,Family Owned,1,6,Yes,Restructured,1
+LN70713,22/01/1992,33,Male,Divorced,Salaried,40951,708,264667,232288,36,0,Owned,2,0,No,Closed,0
+LN71118,13/12/1981,44,Female,Single,,170269,576,278648,244294,84,1,Rented,2,3,Yes,Written Off,1
+LN71053,15/11/1985,40,Male,Single,Salaried,25184,0,189767,184472,120,2,Rented,2,0,No,Active,0
+LN71156,14/11/1987,38,Female,Divorced,Contract,97036,621,113614,94787,12,0,Company Provided,2,0,No,Closed,0
+LN70513,22/02/1975,50,Female,Single,Self-Employed,57784,688,148989,115214,36,1,Owned,2,0,No,Active,0
+LN70927,24262,59,Female,Married,Contract,78796,790,236401,185459,12,1,Family Owned,1,0,No,Closed,0
+LN70915,29323,45,Female,Divorced,,25595,711,193626,124435,48,1,Company Provided,2,0,No,Closed,0
+LN70816,31/10/1991,34,Male,Single,Self-Employed,37942,685,172368,152832,60,1,Rented,2,0,No,Active,0
+LN70690,30/10/1990,35,Male,Divorced,,37288,655,623559,599003,12,0,Family Owned,1,0,No,Active,0
+LN71137,31/08/2001,24,Male,Married,Salaried,214552,732,222224,138653,48,2,Rented,1,1,No,Active,0
+LN70242,24/09/1969,56,Male,Divorced,Self-Employed,38344,698,233627,156653,12,1,Family Owned,3,0,No,Active,0
+LN70839,32631,36,Female,Widowed,,28523,718,359183,341902,24,0,RENTED,2,0,No,Active,0
+LN71236,23994,60,Female,Married,Salaried,42696,694,368607,239817,36,0,owned,2,0,No,Active,0
+LN70998,29379,45,Male,Widowed,Contract,47164,0,350017,297918,24,0,Family Owned,2,0,No,Active,0
+LN70241,36474,26,Male,Single,Contract,37164,604,64911,45115,48,1,Company Provided,2,1,No,Closed,0
+LN70730,14/11/1975,50,Male,Divorced,Contract,103140,740,370201,298156,24,1,RENTED,1,1,No,Active,0
+LN70268,28/12/1976,49,Female,Widowed,Salaried,24561,787,116912,108534,48,2,RENTED,1,0,No,Active,0
+LN71066,31392,40,Female,Single,Salaried,30259,651,100859,65079,12,2,Company Provided,1,1,No,Closed,0
+LN71045,28497,47,Female,Single,,51995,785,62334,44890,24,1,Family Owned,2,0,No,Closed,0
+LN71261,22/02/1980,45,Female,Married,Salaried,46515,0,608304,454585,48,0,Family Owned,1,1,No,Closed,0
+LN71086,16/06/1961,64,Female,Single,,75119,691,533886,513926,48,2,Rented,2,1,No,Active,0
+LN71050,23/02/1966,59,Male,Single,Self-Employed,69983,792,440645,428666,84,1,RENTED,2,1,No,Active,0
+LN70980,15/06/1997,28,Male,Widowed,Salaried,16835,562,299268,267092,12,0,Owned,1,7,No,NPA,1
+LN71412,14/03/1972,53,Male,Divorced,Salaried,17980,0,334822,293779,48,1,Owned,1,1,No,Closed,0
+LN71101,24514,58,Male,Divorced,,19130,733,341230,211248,36,0,Company Provided,1,1,No,Active,0
+LN71163,29961,43,Male,Married,,20450,747,117552,116434,84,0,Family Owned,2,1,No,Active,0
+LN71253,37294,23,Female,Widowed,Contract,26057,777,4850645,4251732,120,1,rented ,2,4,Yes,NPA,1
+LN71409,30/08/1975,50,Female,Married,Self-Employed,25484,601,168487,127474,48,0,Company Provided,2,0,No,Active,0
+LN71465,34521,31,Male,Married,,75070,622,203903,147099,36,1,Owned,3,1,No,Closed,0
+LN70817,28918,46,Female,Married,Self-Employed,64642,551,97549,80476,24,0,Rented,2,0,No,Active,0
+LN70648,20/06/1980,45,Female,Married,,50576,615,570724,463839,48,1,Family Owned,2,5,Yes,NPA,1
+LN70023,18/03/1997,28,Male,Married,Salaried,78305,822,341444,259949,12,1,Company Provided,2,0,No,Closed,0
+LN70171,27/07/1995,30,Female,Married,Self-Employed,44723,828,133785,131571,12,1,owned,1,0,No,Active,0
+LN71286,19/05/1975,50,Female,Widowed,Contract,106530,801,151861,136552,120,0,Rented,2,1,No,Active,0
+LN71136,20/11/1993,32,Female,Single,Contract,20482,697,152400,133395,36,2,Owned,1,1,No,Closed,0
+LN71367,25/12/1966,59,Female,Divorced,Salaried,84298,738,665621,558897,48,0,Rented,1,0,No,Active,0
+LN71360,33339,34,Male,Divorced,Salaried,16349,684,90559,63940,84,2,Owned,1,0,No,Active,0
+LN70042,37196,24,Female,Widowed,Salaried,13484,0,450574,311781,84,1,rented ,3,6,Yes,Restructured,1
+LN70212,29317,45,Female,Married,Salaried,30327,0,230323,150905,36,1,Owned,3,1,No,Closed,0
+LN95021,15/11/1971,54,Male,Married,Salaried,62247,859,146873,107663,60,1,Family Owned,2,1,No,Active,0
+LN71323,26065,54,Female,Divorced,Salaried,120357,684,285635,208419,24,0,Rented,1,0,No,Closed,0
+LN70142,22411,64,Male,Married,Salaried,8000,824,667003,600040,48,0,RENTED,2,1,No,Closed,0
+LN71423,29/05/1982,43,Female,Divorced,Self-Employed,17334,705,70412,66714,84,3,Owned,2,0,No,Active,0
+LN71062,31/08/1990,35,Female,Widowed,,59866,827,59891,49670,36,1,Company Provided,3,1,No,Active,0
+LN70339,22/06/1987,38,Male,Widowed,Contract,57402,631,170497,130279,24,0,Rented,3,0,No,Active,0
+LN70082,34677,31,Male,Widowed,,53599,643,809893,623498,36,0,Company Provided,2,3,Yes,NPA,1
+LN95057,30/07/1981,44,Male,Married,,133655,769,353640,320698,48,0,Owned,2,1,No,Closed,0
+LN70721,25972,54,Female,Single,Salaried,54869,821,150407,118097,36,2,Rented,1,1,No,Active,0
+LN95026,30/01/1965,60,Male,Married,Salaried,105737,622,94036,90898,24,0,Owned,1,1,No,Closed,0
+LN71383,23/09/1965,60,Male,Single,,41202,0,701177,485948,24,1,Owned,2,8,Yes,Written Off,1
+LN71285,24880,57,Female,Divorced,Self-Employed,19834,824,342083,289683,48,2,Company Provided,2,0,No,Active,0
+LN70128,23/01/1970,55,Female,Divorced,Contract,167394,663,136562,93146,12,1,Family Owned,2,1,No,Closed,0
+LN70086,16/10/1987,38,Male,Divorced,Contract,73868,672,121030,85022,120,0,Owned,1,1,No,Active,0
+LN70657,26/01/1970,55,Female,Divorced,Salaried,73724,603,309384,234219,84,0,Family Owned,1,1,No,Active,0
+LN70277,23896,60,Male,Widowed,Salaried,21169,731,122345,109622,24,1,RENTED,2,1,No,Active,0
+LN71440,29/07/1984,41,Female,Divorced,Salaried,25999,666,269343,228881,48,0,Rented,3,1,No,Closed,0
+LN70216,18/03/1993,32,Male,Married,Contract,33181,0,121885,104107,12,0,Rented,1,0,No,Closed,0
+LN70748,15/12/1976,49,Male,Widowed,,48091,861,607928,587813,60,1,Company Provided,3,1,No,Closed,0
+LN70569,19/04/1995,30,Female,Widowed,,30729,799,322610,211803,36,2,Family Owned,2,4,Yes,Written Off,1
+LN71501,35776,28,Female,Single,Salaried,47839,795,237479,181646,120,2,Family Owned,1,0,No,Active,0
+LN71222,37141,24,Female,Married,Self-Employed,90662,0,736274,712749,48,0,Family owned,1,0,No,Active,0
+LN70321,19/06/1966,59,Female,Divorced,,44254,775,176657,166531,48,1,Family Owned,1,1,No,Closed,0
+LN70417,23625,61,Male,Widowed,Self-Employed,28344,0,76030,72654,84,1,Company Provided,1,1,No,Closed,0
+LN70597,28257,48,Female,Married,,29411,641,242368,175021,84,0,Rented,2,8,No,Written Off,1
+LN70435,35492,28,Male,Widowed,,111153,783,294535,179552,36,1,Company Provided,2,0,No,Closed,0
+LN70885,26456,64,Female,Single,Salaried,8000,0,257249,235593,24,1,Company Provided,1,1,No,Active,0
+LN71233,23443,61,Female,Divorced,Salaried,12319,0,388756,350854,84,1,Owned,2,2,Yes,Restructured,1
+LN71472,30/12/1962,63,Female,Married,Salaried,42035,0,731796,600631,60,0,Owned,2,0,No,Closed,0
+LN70792,35410,29,Male,Married,Contract,52843,667,67921,64708,84,3,Company Provided,3,1,No,Active,0
+LN70480,24/06/1970,55,Male,Married,Salaried,130743,681,284261,245652,60,0,Family Owned,2,1,No,Closed,0
+LN70220,23/08/1968,57,Female,Widowed,Salaried,31876,702,293066,243472,84,1,Family Owned,2,2,No,Restructured,1
+LN95028,32912,35,Male,Divorced,Salaried,33096,649,227150,224514,24,0,Family Owned,1,1,No,Closed,0
+LN71299,34977,30,Female,Single,Contract,15528,0,165005,113582,48,0,Company Provided,2,0,No,Closed,0
+LN71481,15/04/1964,61,Female,Married,Salaried,26049,686,389433,329560,36,0,Owned,1,1,No,Closed,0
+LN70977,28/06/1992,33,Male,Single,Salaried,24216,680,434545,385131,12,0,Company Provided,3,7,No,NPA,1
+LN70795,24567,58,Male,Married,Salaried,51720,496,371706,305894,36,0,Company Provided,3,0,No,Closed,0
+LN70396,31/12/1999,26,Female,Divorced,Contract,119751,755,121667,101761,12,0,Company Provided,2,0,No,Active,0
+LN70178,30/06/1999,26,Male,Widowed,Salaried,38878,618,719966,633740,36,2,rented ,1,0,No,Active,0
+LN70924,27708,50,Female,Divorced,,134136,544,64211,61739,24,2,owned,2,1,No,Active,0
+LN71017,20/04/1972,53,Male,Divorced,Salaried,50190,757,63114,57685,48,2, Owned,2,1,No,Active,0
+LN70460,25/11/1981,44,Female,Widowed,,99529,0,146465,94770,12,1,Owned,2,4,No,Written Off,1
+LN71030,23686,61,Female,Widowed,,54779,737,717804,598723,12,0,owned,2,0,No,Active,0
+LN71575,27120,51,Male,Divorced,Contract,64532,732,125993,121286,120,3,Rented,2,0,No,Active,0
+LN70867,15/02/1975,50,Male,Divorced,Contract,60581,676,79838,75063,84,3,Family Owned,3,3,Yes,Written Off,1
+LN71309,36529,25,Female,Married,Salaried,33523,688,264402,250673,48,1,Family Owned,2,1,No,Active,0
+LN70378,22/09/1980,45,Male,Divorced,,69264,578,99524,67580,84,2,Owned,1,4,Yes,Written Off,1
+LN70362,28491,47,Male,Married,Contract,65367,0,324853,255187,36,0,Rented,2,0,No,Active,0
+LN70835,28/06/1962,63,Female,Married,Salaried,120120,881,249347,178006,60,0,Family Owned,1,1,No,Closed,0
+LN71524,31/05/1985,40,Female,Widowed,Salaried,22131,757,155153,131316,60,2,Rented,3,1,No,Closed,0
+LN70560,25/02/1974,51,Female,Single,Salaried,34797,719,92243,81613,120,0,Company Provided,2,1,No,Active,0
+LN70172,22/04/1963,62,Male,Divorced,Salaried,30430,767,423893,324194,60,3,Company Provided,1,1,No,Active,0
+LN70123,27/06/1989,32,Female,Single,Salaried,83006,849,432897,340739,48,0,rented ,3,1,No,Closed,0
+LN71141,26363,53,Female,Married,Contract,70022,710,262805,232522,60,1,RENTED,2,0,No,Active,0
+LN70744,37480,23,Male,Widowed,Salaried,49202,774,118211,98646,120,2,Family owned,1,1,No,Closed,0
+LN71145,26/09/1995,30,Male,Widowed,,60477,772,207626,202792,48,0,Company Provided,2,0,No,Closed,0
+LN70214,21/12/2000,25,Female,Single,,52297,0,414851,369551,60,0,RENTED,3,0,No,Closed,0
+LN70452,18/11/1961,64,Male,Widowed,Contract,51974,670,188482,184013,24,1,Company Provided,1,0,No,Closed,0
+LN70447,13/09/1969,56,Female,Single,Self-Employed,57424,819,363995,248545,36,1,Owned,2,1,No,Closed,0
+LN70808,33793,33,Male,Single,Salaried,70690,714,73759,68105,48,2,Family Owned,3,1,No,Closed,0
+LN70758,14/04/1961,64,Male,Divorced,Contract,47969,738,498655,451509,60,0,Company Provided,1,0,No,Closed,0
+LN71348,17/10/1990,35,Female,Divorced,,66357,716,416231,376002,12,0,Owned,2,0,No,Closed,0
+LN70252,37964,22,Female,Single,Salaried,30805,0,433790,429690,36,0,RENTED,1,0,No,Closed,0
+LN71456,14/08/1981,44,Male,Divorced,Salaried,30437,729,419209,397114,48,1,Family Owned,3,1,No,Closed,0
+LN70403,31199,40,Female,Married,,15076,860,681405,488896,84,1,Rented,2,1,No,Closed,0
+LN70819,15/01/1995,30,Male,Divorced,Self-Employed,149289,733,125548,101390,36,1,Owned,2,1,No,Closed,0
+LN71350,15/01/1960,65,Male,Single,Self-Employed,57847,575,146812,118145,60,0,rented ,1,3,No,Restructured,1
+LN70357,29/05/1961,64,Female,Divorced,Self-Employed,32277,630,83436,56219,24,1,Family Owned,1,0,No,Closed,0
+LN71295,18/06/1986,39,Female,Widowed,Self-Employed,133499,572,228738,217396,84,2,Owned,2,0,No,Closed,0
+LN70434,24269,59,Female,Divorced,,67114,654,726342,634596,120,1, Owned,2,1,No,Active,0
+LN70803,24228,59,Male,Married,,31801,731,210362,149953,60,0,Family Owned,2,3,Yes,Written Off,1
+LN70636,24/10/1983,54,Male,Divorced,Salaried,21086,747,151663,115941,120,0,Owned,1,1,No,Active,0
+LN70010,33249,34,Female,Divorced,Salaried,50117,637,348894,281695,36,2,RENTED,1,1,No,Closed,0
+LN70829,28586,47,Male,Single,,17635,698,282107,219995,84,0,Family Owned,2,2,Yes,NPA,1
+LN70054,29016,46,Female,Widowed,Contract,30527,612,160230,141257,36,1,Company Provided,2,1,No,Active,0
+LN71223,24/06/1985,40,Male,Divorced,Salaried,51961,657,247695,239755,36,0,Family Owned,2,0,No,Closed,0
+LN71031,28920,46,Female,Single,Salaried,85708,612,106246,69888,84,1,Family Owned,1,4,Yes,NPA,1
+LN70354,27/06/1994,31,Female,Single,Contract,18263,639,68969,56492,36,0,Company Provided,2,0,No,Active,0
+LN70140,24206,59,Male,Widowed,Contract,21176,726,254629,241074,24,1,Owned,2,1,No,Closed,0
+LN70002,22007,65,Male,Widowed,Self-Employed,15003,685,224219,180367,36,1,Company Provided,1,1,No,Active,0
+LN70990,15/11/1995,30,Male,Divorced,Contract,35820,680,210816,137171,84,0,Family Owned,2,1,No,Closed,0
+LN70642,31/07/1975,50,Female,Single,Contract,34779,680,288149,246060,24,1, Owned,2,1,No,Closed,0
+LN70906,31605,39,Female,Single,Salaried,43012,658,310448,270681,24,2,owned,1,3,Yes,Written Off,1
+LN70205,13/04/2000,25,Female,Single,,122995,637,491049,484509,120,2,Family Owned,2,0,No,Closed,0
+LN71038,24/11/1982,43,Female,Single,Salaried,38921,0,184421,116731,120,0,Rented,1,0,No,Active,0
+LN71321,20/04/1961,64,Female,Single,Contract,56085,798,785706,574647,36,0,Rented,1,0,No,Active,0
+LN71487,29352,45,Female,Widowed,Self-Employed,76135,0,1036735,831022,12,2,Company Provided,2,6,Yes,Restructured,1
+LN70152,30359,42,Male,Widowed,Salaried,40464,696,1214931,1037533,60,0,Company Provided,2,1,No,Active,0
+LN70800,13/12/1976,49,Male,Married,Salaried,49493,694,691162,480092,84,1,Company Provided,2,1,No,Active,0
+LN70865,16/02/1971,54,Male,Married,Salaried,15614,735,247703,176297,48,1,Family Owned,3,0,No,Active,0
+LN71304,27434,50,Female,Divorced,Salaried,48004,732,176156,115973,84,0,Owned,2,1,No,Active,0
+LN71447,25209,56,Female,Divorced,Salaried,57559,686,1689805,1620101,84,0,Owned,3,0,No,Active,0
+LN70184,29899,44,Female,Married,Salaried,26984,759,379904,364071,36,0,Rented,2,3,Yes,NPA,1
+LN70192,18/11/2002,23,Female,Widowed,,42175,611,167178,163537,24,0,Rented,1,1,No,Closed,0
+LN70797,21/07/1997,28,Male,Divorced,Salaried,83559,618,316040,265569,120,1, Owned,1,1,No,Closed,0
+LN70419,23/10/2002,23,Male,Divorced,Salaried,65056,752,158032,130510,48,0,Rented,3,0,No,Active,0
+LN70561,31/08/1978,47,Male,Divorced,Salaried,8000,637,217995,196206,120,0,Company Provided,1,1,No,Closed,0
+LN71365,29/01/1961,64,Male,Divorced,Self-Employed,32708,726,144530,93853,120,0,Owned,2,0,No,Closed,0
+LN70476,25699,55,Female,Married,Self-Employed,37472,729,306128,203238,12,1,Company Provided,1,1,No,Active,0
+LN70716,37105,24,Female,Married,Salaried,67133,729,52881,35764,48,1,Company Provided,2,1,No,Closed,0
+LN71174,27953,49,Male,Divorced,,102459,808,309011,269235,24,0,Owned,2,0,No,Active,0
+LN70809,34556,31,Female,Single,Contract,22743,724,36444,36359,48,2,Company Provided,2,0,No,Closed,0
+LN70418,34977,30,Male,Divorced,,151378,762,354955,317211,120,0,Owned,1,0,No,Closed,0
+LN70776,14/09/1978,47,Female,Single,,43562,754,384458,346389,84,2,Family owned,1,0,No,Active,0
+LN95073,14/11/1987,38,Female,Divorced,Contract,97036,621,113614,94787,12,0,Company Provided,2,0,No,Closed,0
+LN71543,28/05/2002,23,Male,Married,Salaried,22792,722,92581,70922,84,0,Family Owned,1,0,No,Active,0
+LN70702,25452,56,Female,Widowed,Self-Employed,62955,0,162983,145022,60,0,Owned,1,1,No,Active,0
+LN70454,29284,45,Female,Single,Salaried,35047,807,112158,71049,60,0,Rented,2,0,No,Closed,0
+LN70962,24/03/1981,54,Female,Single,,115265,556,197479,167805,48,1,Company Provided,2,1,No,Closed,0
+LN71517,27406,50,Female,Married,,11749,737,308491,298952,60,1,Company Provided,2,0,No,Active,0
+LN71185,15/02/1980,45,Male,Single,Salaried,83122,769,375255,292656,84,0,Company Provided,2,1,No,Closed,0
+LN70586,13/10/1989,36,Female,Married,,12480,685,162877,109583,24,0,Family Owned,2,1,No,Active,0
+LN71019,28584,47,Female,Single,Salaried,40366,633,337556,312042,48,1,Owned,3,0,No,Active,0
+LN71168,24847,57,Female,Divorced,Contract,81936,797,43774,30013,12,2,Rented,2,1,No,Active,0
+LN71193,23106,62,Female,Widowed,Salaried,112594,797,92314,88154,36,2,Owned,2,0,No,Closed,0
+LN70928,31/01/1997,28,Male,Married,Salaried,37828,719,65616,63237,84,1,Rented,2,1,No,Active,0
+LN95030,17/06/1970,51,Female,Married,Salaried,27551,754,583171,499816,24,2,Company Provided,2,0,No,Active,0
+LN71551,19/05/1995,30,Female,Married,Contract,22255,664,322923,215244,36,2,RENTED,2,2,Yes,Written Off,1
+LN71404,35623,28,Male,Divorced,,74993,0,38720,36461,84,0,Owned,1,1,No,Closed,0
+LN71399,27825,49,Female,Divorced,Contract,9648,735,149068,125831,36,1,Owned,3,0,No,Closed,0
+LN70381,26605,53,Male,Widowed,,193459,0,57088,51774,48,1,Family owned,3,1,No,Active,0
+LN70570,35799,27,Male,Widowed,Salaried,23960,784,426072,396701,48,0,Rented,2,0,No,Active,0
+LN71171,20/07/1971,54,Male,Divorced,Contract,71055,783,1054999,912778,36,0,Company Provided,1,0,No,Closed,0
+LN70911,29556,45,Male,Widowed,Salaried,27862,594,610573,546049,60,1,Company Provided,2,1,No,Closed,0
+LN70679,28/02/1972,53,Male,Widowed,Salaried,61568,687,243787,153518,36,1,Owned,1,0,No,Active,0
+LN71497,26/02/1968,57,Male,Widowed,Self-Employed,65356,746,113576,105565,12,0,Company Provided,2,1,No,Active,0
+LN71480,27/01/1995,30,Male,Married,Salaried,159437,655,54071,46458,84,0,Rented,1,1,No,Active,0
+LN71244,35228,29,Female,Divorced,,24503,801,426694,258915,84,1,Family Owned,3,1,No,Closed,0
+LN70174,15/01/1960,65,Female,Widowed,Salaried,104675,731,225883,195666,60,0,Family Owned,2,0,No,Closed,0
+LN71291,28/05/1973,52,Female,Widowed,Contract,27927,579,249291,245505,12,0,Company Provided,1,8,Yes,Restructured,1
+LN71099,23012,62,Male,Divorced,Salaried,108390,614,159554,134610,24,2,Company Provided,2,6,Yes,Restructured,1
+LN70483,27041,51,Male,Married,Salaried,43898,650,248908,212220,120,0,Owned,1,0,No,Active,0
+LN70659,29/11/1968,57,Female,Widowed,,20063,623,156925,135816,36,1,Owned,3,0,No,Active,0
+LN70834,19/04/1960,65,Female,Widowed,Salaried,32782,742,796070,598293,48,1, Owned,1,1,No,Active,0
+LN71436,35370,29,Male,Widowed,Contract,41562,847,483656,417317,120,3,Company Provided,2,1,No,Closed,0
+LN70767,22/10/1979,46,Male,Widowed,Salaried,34173,776,212498,177670,36,3,Owned,2,0,No,Active,0
+LN70006,32428,37,Male,Divorced,,0,714,297961,252591,60,3,Company Provided,2,0,No,Closed,0
+LN71250,25/10/1978,47,Male,Single,,40828,791,83210,83083,12,0,Family Owned,2,1,No,Closed,0
+LN71239,26/01/1980,45,Female,Single,Salaried,29470,777,214224,208693,60,1,Company Provided,2,1,No,Closed,0
+LN70098,17/04/1994,31,Male,Single,Salaried,75042,0,431809,276938,84,1,Company Provided,3,0,No,Active,0
+LN71272,24177,59,Female,Widowed,Contract,107192,835,137836,106576,120,2,Company Provided,2,0,No,Closed,0
+LN70788,30/07/2000,25,Female,Single,Salaried,102859,747,201620,176479,24,0,Family Owned,2,1,No,Closed,0
+LN70105,30225,43,Female,Single,,72544,732,241539,180947,60,1,Owned,2,0,No,Closed,0
+LN70756,26/01/1998,27,Male,Widowed,Salaried,119587,749,1093606,1055743,60,1,Company Provided,2,0,No,Active,0
+LN70951,33699,26,Female,Widowed,Salaried,152351,623,179263,110004,120,0,Rented,2,1,No,Closed,0
+LN70761,33704,33,Male,Single,Salaried,72984,588,307862,234511,24,1,Family Owned,1,1,No,Closed,0
+LN70118,20/12/1982,43,Male,Widowed,Self-Employed,86449,738,294373,178041,84,0,Company Provided,1,0,No,Closed,0
+LN70206,23294,62,Female,Single,Salaried,32230,715,90479,55618,84,2,Company Provided,3,1,No,Closed,0
+LN70112,23/06/1965,60,Male,Widowed,,34750,530,451118,443782,24,1,Owned,2,1,No,Active,0
+LN70528,29/05/1967,58,Female,Single,Contract,63032,779,72656,58301,48,2,Family Owned,1,1,No,Active,0
+LN70304,25787,55,Female,Divorced,Salaried,39189,0,156709,106283,36,0,Owned,1,0,No,Active,0
+LN95049,14/08/1982,43,Female,Widowed,Salaried,38529,769,317752,273493,12,2,Company Provided,1,0,No,Active,0
+LN70019,34155,32,Female,Divorced,Contract,48319,600,61581,47523,36,0,Family Owned,2,0,No,Closed,0
+LN70426,23078,62,Female,Widowed,Salaried,39791,824,509959,442620,60,2,Company Provided,2,1,No,Closed,0
+LN70742,14/10/1997,38,Female,Divorced,Self-Employed,27967,900,268761,251683,120,0,Owned,1,0,No,Active,0
+LN71417,19/12/1992,33,Female,Single,Salaried,44785,689,141457,138403,12,0,Company Provided,1,3,Yes,Written Off,1
+LN71406,28/10/1987,38,Male,Married,Self-Employed,23582,715,148092,115066,84,1,Owned,1,1,No,Closed,0
+LN70007,15/07/1963,62,Male,Single,Contract,40533,710,140652,91173,84,0,Rented,1,0,No,Closed,0
+LN70994,18/03/1967,58,Male,Widowed,Self-Employed,35911,723,947202,919670,84,3,Company Provided,1,1,No,Active,0
+LN70841,23/07/1999,26,Male,Married,Self-Employed,34404,0,217237,143910,36,1, Owned,3,1,No,Active,0
+LN71184,20/03/1987,38,Female,Married,Salaried,96022,624,62741,54695,120,0,RENTED,2,0,No,Active,0
+LN70351,29439,45,Female,Widowed,Self-Employed,33470,613,148926,89888,24,1,Family Owned,2,0,No,Closed,0
+LN71070,23/08/2000,25,Male,Divorced,,236520,579,1004282,747897,48,0,Rented,1,0,No,Active,0
+LN70634,32632,36,Male,Widowed,Self-Employed,22757,527,193388,149191,24,2,Family Owned,2,1,No,Active,0
+LN70423,36192,26,Female,Single,Salaried,47980,647,341978,298760,12,0,Owned,2,1,No,Active,0
+LN71334,26/04/1972,44,Female,Single,Salaried,39092,755,982819,799981,84,0,RENTED,1,0,No,Active,0
+LN71574,22/07/1968,57,Male,Married,,73670,697,281820,227141,120,3,Family Owned,2,0,No,Closed,0
+LN71490,36375,26,Female,Married,,76378,0,100171,83055,48,3,Rented,2,1,No,Active,0
+LN70450,31/07/1999,26,Female,Married,Self-Employed,22000000,820,203560,159392,60,2,Owned,2,0,No,Closed,0
+LN71387,19/12/2001,24,Male,Married,,80540,634,94683,74411,60,1,Company Provided,1,6,Yes,NPA,1
+LN71317,24/04/1977,48,Female,Divorced,Self-Employed,67670,719,234937,150246,36,2,Family owned,2,1,No,Closed,0
+LN95051,29/06/1988,31,Female,Married,Salaried,19295,762,88786,82232,84,1,Rented,2,3,Yes,NPA,1
+LN71241,28193,48,Female,Single,Salaried,9405,739,166545,117153,12,0,Owned,1,2,No,Restructured,1
+LN71400,33155,35,Female,Divorced,Salaried,12870,632,81800,57215,84,1,rented ,3,1,No,Active,0
+LN71147,22/11/1980,45,Female,Widowed,,56246,723,69992,58761,60,1, Owned,2,0,No,Active,0
+LN71572,16/09/1989,36,Male,Married,,21397,644,44031,36250,120,0,Rented,3,1,No,Closed,0
+LN70199,18/07/1993,32,Male,Single,,56532,689,499399,433404,12,1,Company Provided,2,0,No,Active,0
+LN70422,33725,33,Male,Single,Salaried,118819,0,363897,314465,36,1,Company Provided,1,0,No,Active,0
+LN71026,30111,43,Male,Divorced,Salaried,9494,691,130019,127666,36,0,Company Provided,2,0,No,Closed,0
+LN70941,37170,24,Male,Widowed,Salaried,54847,701,202561,182893,24,0,Family Owned,2,0,No,Closed,0
+LN71418,28/10/1994,31,Female,Married,Salaried,45774,633,286746,199775,84,2,Family Owned,1,1,No,Closed,0
+LN70559,27823,49,Female,Single,Self-Employed,43580,766,625906,519922,48,0,Company Provided,3,4,No,Written Off,1
+LN70735,22/02/1993,32,Male,Single,,24554,0,206628,188859,24,1,Company Provided,1,0,No,Active,0
+LN70028,32336,39,Female,Single,,92024,629,259102,258145,84,1,Owned,1,1,No,Active,0
+LN70988,31483,39,Female,Divorced,Contract,55099,0,132277,119852,12,2,RENTED,2,0,No,Active,0
+LN70712,23745,60,Male,Widowed,Salaried,50503,842,167496,151351,120,1,Company Provided,1,0,No,Active,0
+LN70533,23/04/2002,23,Female,Widowed,Contract,37136,700,341184,304380,84,0,Rented,1,1,No,Closed,0
+LN70685,20/08/1994,31,Female,Divorced,,47888,486,97459,59519,48,0,Rented,2,0,No,Closed,0
+LN71044,13/01/1976,49,Female,Widowed,Contract,38159,612,120479,117630,12,1,Owned,1,0,No,Active,0
+LN71055,29963,43,Female,Married,,48575,688,78005,64569,24,1,Company Provided,2,0,No,Closed,0
+LN70598,36169,26,Male,Single,Salaried,44023,809,102736,64293,48,0,Company Provided,2,1,No,Active,0
+LN70575,23052,62,Female,Married,Salaried,29523,675,281772,258623,48,1,Rented,2,1,No,Active,0
+LN70491,28/09/1963,62,Female,Divorced,Contract,41995,658,295903,231868,84,1,rented ,2,0,No,Closed,0
+LN70347,31810,34,Female,Married,Salaried,35072,568,221845,163741,12,0, Owned,1,0,No,Active,0
+LN71500,31936,38,Male,Single,,106494,699,376819,344064,84,0,Rented,1,0,No,Active,0
+LN71105,17/08/1965,60,Female,Married,,23100,651,189973,125242,12,0,Family Owned,2,5,No,NPA,1
+LN70494,28/11/1975,50,Female,Single,Salaried,46637,734,409100,250747,60,0,Family Owned,1,0,No,Active,0
+LN71405,16/05/1987,38,Male,Married,Salaried,50127,893,36348,27208,12,0, Owned,1,0,No,Active,0
+LN71033,25/11/1970,55,Male,Divorced,Salaried,8000,674,46733,44074,60,1,Company Provided,2,0,No,Active,0
+LN70322,29/06/1974,51,Female,Widowed,,54337,706,286641,208239,60,0,Owned,1,1,No,Closed,0
+LN70410,28/08/1974,51,Female,Widowed,,54556,756,168261,155814,120,2,Family Owned,3,0,No,Closed,0
+LN70170,16/07/1990,35,Female,Single,,41695,720,201638,161735,12,0,Owned,1,0,No,Active,0
+LN70827,16/01/1995,30,Male,Divorced,Contract,43617,711,385687,284716,84,0,Rented,1,1,No,Active,0
+LN70949,32085,38,Male,Divorced,Salaried,27365,797,105684,97076,12,1,Rented,2,0,No,Active,0
+LN70964,25/09/1966,59,Male,Widowed,,53037,646,362672,359045,48,1,Family Owned,2,1,No,Active,0
+LN70563,19/07/1960,65,Male,Married,,23338,696,143277,107854,12,0,Family Owned,2,1,No,Active,0
+LN70777,31360,40,Female,Married,Salaried,118522,836,228330,209206,12,0,Family owned,3,0,No,Active,0
+LN70440,16/09/1970,55,Male,Single,,87489,670,25000,16749,36,1, Owned,1,1,No,Closed,0
+LN70349,32361,37,Male,Married,Salaried,36162,758,246786,192491,24,2,Owned,1,1,No,Closed,0
+LN71126,27525,50,Female,Divorced,Contract,35594,816,415923,355808,36,1,Company Provided,3,1,No,Closed,0
+LN70270,27799,49,Female,Single,Self-Employed,81974,830,198172,134583,24,0,Owned,2,1,No,Active,0
+LN71554,23997,72,Male,Widowed,Contract,43592,582,236114,180129,24,0,Family Owned,2,7,Yes,NPA,1
+LN71339,27/01/1998,27,Female,Divorced,Self-Employed,72470,610,40987,34584,48,0,Company Provided,1,1,No,Active,0
+LN71378,23/05/1993,32,Female,Single,,57481,900,103184,96353,12,1,Owned,2,0,No,Closed,0
+LN71373,20/01/1962,63,Female,Widowed,Salaried,35368,594,193053,119100,84,1,Company Provided,1,1,No,Closed,0
+LN70143,13/08/1990,35,Female,Single,Salaried,10673,719,487473,307268,84,0,Company Provided,2,1,No,Closed,0
+LN71085,33941,33,Female,Married,Self-Employed,36140,690,48786,37459,84,1,Family Owned,3,1,No,Closed,0
+LN70269,16/12/1980,45,Male,Married,Contract,35823,793,66131,48816,12,0,Owned,1,0,No,Closed,0
+LN70620,27/11/1992,33,Male,Widowed,Self-Employed,116618,811,1446757,1096132,12,1,Family owned,1,1,No,Closed,0
+LN70667,25329,56,Male,Divorced,Salaried,111730,811,550259,369349,60,2,Company Provided,1,1,No,Active,0
+LN70458,17/08/1983,42,Male,Married,Contract,40895,0,367265,278534,24,1,Family Owned,2,4,Yes,Restructured,1
+LN70115,32367,37,Female,Married,,54724,745,505114,391693,36,0,RENTED,2,0,No,Closed,0
+LN70828,19/10/1981,44,Female,Divorced,Salaried,32461,739,435643,267423,36,1,Family owned,1,0,No,Closed,0
+LN71109,27030,51,Male,Single,Contract,54592,750,172622,124139,12,0,Rented,1,1,No,Active,0
+LN70048,15/10/1995,30,Female,Widowed,,54601,642,217005,171483,36,1,Family owned,2,8,Yes,Restructured,1
+LN71384,27678,50,Female,Married,Salaried,31592,764,54947,51074,48,0,Family Owned,1,1,No,Active,0
+LN70851,14/07/1980,49,Female,Married,Contract,84764,607,164383,131509,36,1, Owned,3,0,No,Closed,0
+LN70136,28/02/1972,53,Female,Single,Contract,40376,0,674682,423394,120,2,Owned,2,1,No,Closed,0
+LN70986,30/03/1975,50,Male,Single,Salaried,17834,719,221496,171686,120,1,Company Provided,3,1,No,Active,0
+LN70133,31/10/2001,15,Male,Divorced,Contract,21591,857,39030,25319,60,2,owned,2,1,No,Closed,0
+LN70361,29566,45,Female,Married,Salaried,29570,763,83942,59906,24,0,Company Provided,2,1,No,Active,0
+LN71364,31/08/1993,32,Female,Married,,67317,738,200673,195373,120,0,Family Owned,2,1,No,Active,0
+LN70451,17/11/1961,64,Female,Single,Salaried,62135,716,431529,382991,12,1,Owned,2,1,No,Closed,0
