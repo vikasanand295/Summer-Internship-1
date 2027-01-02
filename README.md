@@ -24,8 +24,8 @@ data analysis and practical projects at Bluemind Solutions Private Limited, Myso
 - NumPy
 - Pandas
 - Scikit-learn
-- Jupyter Notebook
-
+- FAISS
+- LLMs
 ## Projects
 
 Project repositories will be linked here as they are published.
