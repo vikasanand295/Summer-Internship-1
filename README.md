@@ -1,4 +1,4 @@
-# AI/ML Internship 2026
+# AI/ML Internship August 2026
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
@@ -9,10 +9,7 @@
 
 This repository documents my four-week AI/ML internship,
 covering hands-on exercises, machine learning algorithms,
-data analysis and practical projects.
-
-I am publishing my internship work day by day to document
-my learning journey and strengthen my understanding of AI/ML.
+data analysis and practical projects at Bluemind Solutions Private Limited, Mysore.
 
 ## Internship Overview
 
