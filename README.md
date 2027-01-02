@@ -32,6 +32,7 @@ my learning journey and strengthen my understanding of AI/ML.
 ## Projects
 
 Project repositories will be linked here as they are published.
+(RAG MODEL (Q/A ASSISTANT)
 
 ## Author
 
