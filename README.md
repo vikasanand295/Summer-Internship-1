@@ -36,6 +36,7 @@ Project repositories will be linked here as they are published.
 **Vikas Anand**
 
 Artificial Intelligence & Machine Learning Student
+Mysore University School Of Engineering, University of Mysore, Mysore. 
 
 [GitHub](https://github.com/vikasanand295)
 
